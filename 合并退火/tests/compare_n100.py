@@ -85,14 +85,11 @@ if __name__ == '__main__':
     log("3. 运行分支定界（BNB）...")
     from branch_and_bound import solve_bnb_iterative
 
-    # 转换 QUBO → Ising（BNB用 s in {-1,+1}）
-    # E_qubo = x^T J x + h^T x, x∈{0,1}
-    # E_ising = s^T J_ising s + h_ising^T s, s∈{-1,+1}
-    # 推导：x=(s+1)/2，代入后比较系数得：
-    #   J_ising[i,j] = J[i,j] / 4
-    #   h_ising[i]   = sum_j J[i,j] / 4 + h[i] / 2
-    J_ising = J / 4.0
-    h_ising = np.sum(J, axis=1) / 4.0 + h / 2.0
+    # 转换 QUBO → Ising（BNB 用 s in {-1,+1}，能量 0.5*s^T J s + h*s）
+    # E_qubo = x^T J x + h^T x, x∈{0,1}; 代入 x=(s+1)/2：
+    #   J_ising = J/2，h_ising = rowsum(J)/2 + h/2
+    J_ising = J / 2.0
+    h_ising = np.sum(J, axis=1) / 2.0 + h / 2.0
 
     t0 = time.time()
     s_bnb, e_bnb_ising, nodes, t_bnb = solve_bnb_iterative(

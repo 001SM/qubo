@@ -232,8 +232,10 @@ def cleanup_free_ids(bits, h, Q, free_ids, max_flips=3000, tol=1e-9):
 # ══════════════════════════════════════════════════════════════
 
 def origin_obj(inst, x):
-    v = float(inst.c @ x) + inst.obj_const
-    return -v if not inst.minimize else v
+    v = float(inst.c @ x)
+    if not inst.minimize:
+        v = -v
+    return v + inst.obj_const
 
 
 def main():

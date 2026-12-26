@@ -351,7 +351,7 @@ def sa_iterative_v5(
         print(f"{'='*60}")
 
     result_bits = np.array([all_fixed.get(i, 0) for i in range(n_total)])
-    final_energy = float(result_bits @ quadratic_orig @ result_bits + linear_orig @ result_bits)
+    final_energy = float(result_bits @ np.triu(quadratic_orig, 1) @ result_bits + linear_orig @ result_bits)
 
     return SAIterResult(
         method="SA-v5-fixed_n+high_conf+hamilton_boost",

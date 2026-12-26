@@ -513,7 +513,7 @@ def solve_bruteforce(linear: np.ndarray, quadratic: np.ndarray) -> Tuple[np.ndar
     best_bits = None
     for bits_int in range(1 << n):
         bits = np.array([(bits_int >> (n - 1 - i)) & 1 for i in range(n)], dtype=int)
-        energy = float(bits @ quadratic @ bits + linear @ bits)
+        energy = float(bits @ np.triu(quadratic, 1) @ bits + linear @ bits)
         if energy < best_energy:
             best_energy = energy
             best_bits = bits
@@ -543,7 +543,7 @@ def solve_classical(
     def energy(bits_cont):
         """连续松弛的能量函数：bits_cont ∈ [0,1]^n, round 后计算 QUBO 能量"""
         bits = np.round(bits_cont).astype(int)
-        return float(bits @ quadratic @ bits + linear @ bits)
+        return float(bits @ np.triu(quadratic, 1) @ bits + linear @ bits)
 
     bounds = [(0.0, 1.0)] * n
     result = differential_evolution(
@@ -558,7 +558,7 @@ def solve_classical(
     )
     best_cont = result.x
     best_bits = np.round(best_cont).astype(int)
-    best_energy = float(best_bits @ quadratic @ best_bits + linear @ best_bits)
+    best_energy = float(best_bits @ np.triu(quadratic, 1) @ best_bits + linear @ best_bits)
     return best_bits, best_energy
 
 

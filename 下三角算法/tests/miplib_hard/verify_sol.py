@@ -148,13 +148,23 @@ def main():
         if t == "E":
             lo = hi = R
             if rg:
-                lo, hi = (R, R + abs(rg)) if rg > 0 else (R - abs(rg), R)
+                lo, hi = (R, R + rg) if rg > 0 else (R + rg, R)
         elif t == "L":
-            hi = R
-            lo = R - abs(rg) if rg else float("-inf")
+            # ≤ R：正 range 放宽下界到 R-rg；负 range 放宽上界到 R-rg（=R+|rg|）
+            if rg and rg < 0:
+                hi = R - rg
+                lo = float("-inf")
+            else:
+                hi = R
+                lo = R - abs(rg) if rg else float("-inf")
         else:  # G
-            lo = R
-            hi = R + abs(rg) if rg else float("inf")
+            # ≥ R：正 range 放宽上界到 R+rg；负 range 放宽下界到 R+rg（=R-|rg|）
+            if rg and rg < 0:
+                lo = R + rg
+                hi = float("inf")
+            else:
+                lo = R
+                hi = R + abs(rg) if rg else float("inf")
         viol = max(0.0, v - hi) + max(0.0, lo - v)
         if viol > a.tol:
             nbad += 1

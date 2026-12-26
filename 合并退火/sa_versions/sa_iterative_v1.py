@@ -483,7 +483,9 @@ def sa_iterative_v1(
 
     # 用原始矩阵计算最终能量
     result_bits = np.array([all_fixed.get(i, 0) for i in range(n_total)])
-    final_energy = float(result_bits @ quadratic_orig @ result_bits + linear_orig @ result_bits)
+    # 统一单计口径：图/消元/SA 内部均按上三角（成对计一次），
+    # 上报能量也按上三角，避免对称输入下二次项双计（argmin 与搜索目标不一致）。
+    final_energy = float(result_bits @ np.triu(quadratic_orig, 1) @ result_bits + linear_orig @ result_bits)
 
     return SAIterResult(
         method="SA-v1-basic",

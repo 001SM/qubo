@@ -10,9 +10,9 @@ from branch_and_bound import solve_bnb, solve_bnb_iterative
 from itertools import product
 
 def energy(s, J, h):
-    """Ising energy: s in {-1, +1}"""
+    """Ising energy: s in {-1, +1}，与 solve_bnb_iterative 一致（0.5*s^T J s + h*s）"""
     s2 = s.astype(np.float64)
-    return float(np.dot(s2.T, np.dot(J, s2))) + float(np.dot(h, s2))
+    return float(0.5 * np.dot(s2.T, np.dot(J, s2))) + float(np.dot(h, s2))
 
 def brute_force(J, h):
     """暴力枚举所有 2^N 种赋值，返回最优能量"""

@@ -92,9 +92,10 @@ def main():
         lhs = inst.lhs_init(x_orig)
         vv = inst.viol(lhs)
         nbad = int((vv > inst.tol).sum())
-        obj_val = float(inst.c @ x_orig) + inst.obj_const
+        obj_val = float(inst.c @ x_orig)
         if not inst.minimize:
             obj_val = -obj_val
+        obj_val = obj_val + inst.obj_const
         ref = solu.get(name)
         gap = None
         if ref and ref[1]:
