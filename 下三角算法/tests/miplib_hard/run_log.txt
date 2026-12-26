@@ -1,0 +1,295 @@
+[08:11:43] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=30s/实例, instances=['s1234']） =====
+[08:11:43] ── s1234: 解析 s1234.mps
+[08:11:43]   [error] s1234 装配失败: 'fx'
+[08:11:43] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:11:43]   {"name": "s1234", "error": "'fx'"}
+[08:11:54] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=30s/实例, instances=['s1234']） =====
+[08:11:54] ── s1234: 解析 s1234.mps
+[08:11:55]   n=0 (raw 2945) m=8418 nnz=44641 parse=0.2s obj_const=0 minimize=True cmax=1
+[08:12:04] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=30s/实例, instances=['s1234']） =====
+[08:12:04] ── s1234: 解析 s1234.mps
+[08:12:05]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.1s obj_const=0 minimize=True cmax=2
+[08:12:16]   [warn] s1234 修复阶段未达可行（total_v=1496），继续优化阶段（罚权压制）
+[08:12:18]   s1234 it=0.1M flips=0.0M T=2.43 lam=40 viol=106 best_feas=None
+[08:12:21]   s1234 it=0.2M flips=0.0M T=1.47 lam=80 viol=70.8 best_feas=None
+[08:12:23]   s1234 it=0.3M flips=0.0M T=0.893 lam=160 viol=68 best_feas=None
+[08:12:25]   s1234 it=0.4M flips=0.0M T=0.541 lam=320 viol=67.8 best_feas=None
+[08:12:28]   s1234 it=0.5M flips=0.0M T=0.328 lam=640 viol=67.7 best_feas=None
+[08:12:30]   s1234 it=0.6M flips=0.0M T=0.199 lam=1.28e+03 viol=67.7 best_feas=None
+[08:12:33]   s1234 it=0.7M flips=0.0M T=0.121 lam=2.56e+03 viol=67.7 best_feas=None
+[08:12:35]   s1234 it=0.8M flips=0.0M T=0.0733 lam=5.12e+03 viol=67.7 best_feas=None
+[08:12:35]   [done] s1234: 未找到可行解 viol=None wall=30s
+[08:12:35] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:12:35]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "obj": null, "best_known": 29.0, "flips": 27629, "wall_s": 30, "repair_ok": false}
+[08:14:11] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=60s/实例, instances=['s1234']） =====
+[08:14:11] ── s1234: 解析 s1234.mps
+[08:14:12]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.1s obj_const=0 minimize=True cmax=2
+[08:14:33]   s1234 WalkSAT修复: 可行=False 翻转=121840 viol=14.37 耗时=21.0s
+[08:14:48]   s1234 周期1 lam=8 viol=65.9 best_feas=None 翻转=0.0M elapsed=36s
+[08:15:03]   s1234 周期2 lam=8 viol=66.7 best_feas=None 翻转=0.1M elapsed=51s
+[08:15:12]   s1234 周期3 lam=16 viol=54 best_feas=None 翻转=0.1M elapsed=60s
+[08:15:12]   [done] s1234: 未找到可行解 viol=None wall=60s
+[08:15:12] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:15:12]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "obj": null, "best_known": 29.0, "flips": 135231, "wall_s": 60, "repair_ok": false}
+[08:17:25] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=90s/实例, instances=['s1234']） =====
+[08:17:25] ── s1234: 解析 s1234.mps
+[08:17:26]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.3s obj_const=0 minimize=True cmax=2
+[08:17:26]   LP松弛: obj=0 取整初值=有 耗时=0.1s
+[08:17:57]   s1234 WalkSAT修复: 可行=False 翻转=193212 viol=100.6 耗时=31.5s
+[08:18:15]   s1234 周期1 lam=8 viol=68.7 best_feas=None 翻转=0.0M elapsed=49s
+[08:18:33]   s1234 周期2 lam=8 viol=67.8 best_feas=None 翻转=0.0M elapsed=67s
+[08:18:52]   s1234 周期3 lam=8 viol=60 best_feas=None 翻转=0.1M elapsed=86s
+[08:18:56]   s1234 周期4 lam=16 viol=58.8 best_feas=None 翻转=0.1M elapsed=90s
+[08:18:56]   [done] s1234: 未找到可行解 viol=None wall=90s
+[08:18:56] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:18:56]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "obj": null, "best_known": 29.0, "flips": 68192, "wall_s": 90, "repair_ok": false}
+[08:20:16] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=120s/实例, instances=['s1234', 'pythago7824']） =====
+[08:20:16] ── s1234: 解析 s1234.mps
+[08:20:17]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.4s obj_const=0 minimize=True cmax=2
+[08:20:17]   LP松弛: obj=0 取整初值=有 耗时=0.1s
+[08:20:59]   s1234 WalkSAT修复: 可行=False 最好viol=2.786 耗时=42.0s
+[08:21:20]   s1234 周期1 lam=8 viol=116 best_feas=None 翻转=0.0M elapsed=63s
+[08:21:42]   s1234 周期2 lam=8 viol=57.5 best_feas=None 翻转=0.0M elapsed=85s
+[08:22:03]   s1234 周期3 lam=8 viol=59 best_feas=None 翻转=0.0M elapsed=106s
+[08:22:17]   s1234 周期4 lam=8 viol=65.7 best_feas=None 翻转=0.1M elapsed=120s
+[08:22:17]   [done] s1234: 未找到可行解 viol=None wall=120s
+[08:22:17] ── pythago7824: 解析 pythago7824.mps
+[08:22:18]   n=3740 (raw 3740) m=14652 nnz=43956 parse=0.2s obj_const=0 minimize=True cmax=0
+[08:22:22]   LP松弛: obj=0 取整初值=有 耗时=3.5s
+[08:23:04]   pythago7824 WalkSAT修复: 可行=False 最好viol=20 耗时=42.0s
+[08:23:25]   pythago7824 周期1 lam=4 viol=19.5 best_feas=None 翻转=0.1M elapsed=63s
+[08:23:47]   pythago7824 周期2 lam=4 viol=21 best_feas=None 翻转=0.1M elapsed=85s
+[08:24:08]   pythago7824 周期3 lam=4 viol=21 best_feas=None 翻转=0.2M elapsed=107s
+[08:24:22]   pythago7824 周期4 lam=4 viol=15.5 best_feas=None 翻转=0.2M elapsed=120s
+[08:24:22]   [done] pythago7824: 未找到可行解 viol=None wall=120s
+[08:24:22] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:24:22]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "obj": null, "best_known": 29.0, "flips": 59969, "wall_s": 120, "repair_ok": false}
+[08:24:22]   {"name": "pythago7824", "n": 3740, "m": 14652, "nnz": 43956, "obj": null, "best_known": 0.0, "flips": 227197, "wall_s": 120, "repair_ok": false}
+[08:24:56] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=150s/实例, instances=['s1234', 'pythago7824', 'reblock354']） =====
+[08:24:56] ── s1234: 解析 s1234.mps
+[08:24:56]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.2s obj_const=0 minimize=True cmax=2
+[08:24:56]   LP松弛: obj=0 取整初值=有 耗时=0.1s
+[08:25:49]   s1234 WalkSAT修复: 可行=False 最好viol=2.786 耗时=52.5s
+[08:26:47]   s1234 周期1 lam=2e+03 viol=2.79 best_feas=None 翻转=0.0M elapsed=111s
+[08:27:26]   s1234 周期2 lam=2e+03 viol=2.76 best_feas=None 翻转=0.0M elapsed=150s
+[08:27:26]   [done] s1234: 未找到可行解 viol=None wall=150s
+[08:27:26] ── pythago7824: 解析 pythago7824.mps
+[08:27:28]   n=3740 (raw 3740) m=14652 nnz=43956 parse=0.4s obj_const=0 minimize=True cmax=0
+[08:27:33]   LP松弛: obj=0 取整初值=有 耗时=4.4s
+[08:28:25]   pythago7824 WalkSAT修复: 可行=False 最好viol=20 耗时=52.5s
+[08:29:25]   pythago7824 周期1 lam=1e+03 viol=17 best_feas=None 翻转=0.0M elapsed=112s
+[08:30:03]   pythago7824 周期2 lam=1e+03 viol=17 best_feas=None 翻转=0.1M elapsed=150s
+[08:30:03]   [done] pythago7824: 未找到可行解 viol=None wall=150s
+[08:30:03] ── reblock354: 解析 reblock354.mps
+[08:30:04]   n=3540 (raw 3540) m=19906 nnz=52901 parse=0.3s obj_const=0 minimize=True cmax=1.599e+05
+[08:30:05]   LP松弛: obj=-332821 取整初值=有 耗时=0.1s
+[08:30:05]   reblock354 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[08:30:13]   reblock354 周期1 补修复成功 obj=-3.39864e+07
+[08:30:13]   reblock354 周期1 lam=1.6e+08 viol=0.00938 best_feas=-33986362.276634775 翻转=0.0M elapsed=9s
+[08:30:20]   reblock354 周期2 补修复成功 obj=-3.39866e+07
+[08:30:20]   reblock354 周期2 lam=1.6e+08 viol=0.0177 best_feas=-33986586.859623194 翻转=0.0M elapsed=15s
+[08:30:26]   reblock354 周期3 补修复成功 obj=-3.48504e+07
+[08:30:26]   reblock354 周期3 lam=1.6e+08 viol=0.0197 best_feas=-34850391.467432424 翻转=0.0M elapsed=21s
+[08:30:33]   reblock354 周期4 补修复成功 obj=-3.44105e+07
+[08:30:33]   reblock354 周期4 lam=1.6e+08 viol=0.0147 best_feas=-34852838.63535439 翻转=0.0M elapsed=28s
+[08:30:41]   reblock354 周期5 补修复成功 obj=-3.51059e+07
+[08:30:41]   reblock354 周期5 lam=1.6e+08 viol=0.0192 best_feas=-35105881.16422191 翻转=0.0M elapsed=36s
+[08:30:47]   reblock354 周期6 补修复成功 obj=-3.48743e+07
+[08:30:47]   reblock354 周期6 lam=1.6e+08 viol=0.0198 best_feas=-35105881.16422191 翻转=0.0M elapsed=42s
+[08:30:54]   reblock354 周期7 补修复成功 obj=-3.53636e+07
+[08:30:54]   reblock354 周期7 lam=1.6e+08 viol=0.00684 best_feas=-35363601.15605562 翻转=0.0M elapsed=49s
+[08:31:00]   reblock354 周期8 补修复成功 obj=-3.44908e+07
+[08:31:00]   reblock354 周期8 lam=1.6e+08 viol=0.0354 best_feas=-35363601.15605562 翻转=0.0M elapsed=56s
+[08:31:07]   reblock354 周期9 补修复成功 obj=-3.44975e+07
+[08:31:07]   reblock354 周期9 lam=1.6e+08 viol=0.0405 best_feas=-35363601.15605562 翻转=0.0M elapsed=62s
+[08:31:13]   reblock354 周期10 补修复成功 obj=-3.46245e+07
+[08:31:13]   reblock354 周期10 lam=1.6e+08 viol=0.0283 best_feas=-35363601.15605562 翻转=0.0M elapsed=69s
+[08:31:20]   reblock354 周期11 补修复成功 obj=-3.50982e+07
+[08:31:20]   reblock354 周期11 lam=1.6e+08 viol=0.0203 best_feas=-35363601.15605562 翻转=0.1M elapsed=76s
+[08:31:32]   reblock354 周期12 补修复成功 obj=-3.50435e+07
+[08:31:32]   reblock354 周期12 lam=1.6e+08 viol=0.0122 best_feas=-35363601.15605562 翻转=0.1M elapsed=87s
+[08:31:42]   reblock354 周期13 补修复成功 obj=-3.56275e+07
+[08:31:42]   reblock354 周期13 lam=1.6e+08 viol=0.0252 best_feas=-35627472.63282083 翻转=0.1M elapsed=98s
+[08:31:54]   reblock354 周期14 补修复成功 obj=-3.52899e+07
+[08:31:54]   reblock354 周期14 lam=1.6e+08 viol=0.0243 best_feas=-35627472.63282083 翻转=0.1M elapsed=109s
+[08:32:05]   reblock354 周期15 补修复成功 obj=-3.53544e+07
+[08:32:05]   reblock354 周期15 lam=1.6e+08 viol=0.0109 best_feas=-35627472.63282083 翻转=0.1M elapsed=120s
+[08:32:13]   reblock354 周期16 补修复成功 obj=-3.58319e+07
+[08:32:13]   reblock354 周期16 lam=1.6e+08 viol=0.0167 best_feas=-35831882.67482923 翻转=0.1M elapsed=128s
+[08:32:19]   reblock354 周期17 补修复成功 obj=-3.55041e+07
+[08:32:19]   reblock354 周期17 lam=1.6e+08 viol=0.0298 best_feas=-35832515.110314734 翻转=0.1M elapsed=135s
+[08:32:26]   reblock354 周期18 补修复成功 obj=-3.58725e+07
+[08:32:26]   reblock354 周期18 lam=1.6e+08 viol=0.035 best_feas=-35872531.07213327 翻转=0.1M elapsed=142s
+[08:32:32]   reblock354 周期19 补修复成功 obj=-3.57227e+07
+[08:32:32]   reblock354 周期19 lam=1.6e+08 viol=0.039 best_feas=-35872531.07213327 翻转=0.1M elapsed=148s
+[08:32:35]   reblock354 周期20 lam=1.6e+09 viol=0.0276 best_feas=-35872531.07213327 翻转=0.1M elapsed=150s
+[08:32:35]   [done] reblock354: 可行解 obj=-3.58725e+07 best_known=-39280175.0 gap=8.675% flips=0.1M wall=150s
+[08:32:35] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:32:35]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "obj": null, "best_known": 29.0, "flips": 4672, "wall_s": 150, "repair_ok": false}
+[08:32:35]   {"name": "pythago7824", "n": 3740, "m": 14652, "nnz": 43956, "obj": null, "best_known": 0.0, "flips": 70755, "wall_s": 150, "repair_ok": false}
+[08:32:35]   {"name": "reblock354", "n": 3540, "m": 19906, "nnz": 52901, "obj": -35872531.07213327, "best_known": -39280175.0, "gap_pct": 8.675225932335401, "flips": 89968, "wall_s": 150, "repair_ok": true}
+[08:36:02] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=90s/实例, instances=['ds', 'tbfp-bigm']） =====
+[08:36:02] ── ds: 解析 ds.mps
+[08:36:07]   n=67732 (raw 67732) m=656 nnz=1024059 parse=3.3s obj_const=0 minimize=True cmax=8.26
+[08:36:14]   LP松弛: obj=57.2346 取整初值=有 耗时=6.9s
+[08:36:55]   ds WalkSAT修复: 可行=False 最好viol=259 耗时=40.5s
+[08:37:10]   ds 周期1 lam=8.26e+03 viol=71 best_feas=None 翻转=0.0M elapsed=56s
+[08:37:25]   ds 周期2 lam=8.26e+03 viol=71 best_feas=None 翻转=0.0M elapsed=71s
+[08:37:41]   ds 周期3 lam=8.26e+03 viol=71 best_feas=None 翻转=0.0M elapsed=87s
+[08:37:44]   ds 周期4 lam=8.26e+04 viol=1.37e+04 best_feas=None 翻转=0.0M elapsed=90s
+[08:37:44]   [done] ds: 未找到可行解 viol=None wall=90s
+[08:37:44] ── tbfp-bigm: 解析 tbfp-bigm.mps
+[08:37:44]   [error] tbfp-bigm 装配失败: tbfp-bigm: 2 个非二进制自由变量，跳过
+[08:37:44] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:37:44]   {"name": "ds", "n": 67732, "m": 656, "nnz": 1024059, "obj": null, "best_known": 93.52, "flips": 14276, "wall_s": 90, "repair_ok": false}
+[08:37:44]   {"name": "tbfp-bigm", "error": "tbfp-bigm: 2 个非二进制自由变量，跳过"}
+[08:38:31] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=100s/实例, instances=['ds', 'neos-4954274-beardy']） =====
+[08:38:31] ── ds: 解析 ds.mps
+[08:38:36]   n=67732 (raw 67732) m=656 nnz=1024059 parse=3.2s obj_const=0 minimize=True cmax=8.26
+[08:38:44]   LP松弛: obj=57.2346 取整初值=有 耗时=7.5s
+[08:39:29]   ds WalkSAT修复: 可行=False 最好viol=92 耗时=45.0s
+[08:39:45]   ds 周期1 lam=8.26e+03 viol=77 best_feas=None 翻转=0.0M elapsed=61s
+[08:40:01]   ds 周期2 lam=8.26e+03 viol=75 best_feas=None 翻转=0.0M elapsed=78s
+[08:40:18]   ds 周期3 lam=8.26e+03 viol=75 best_feas=None 翻转=0.0M elapsed=94s
+[08:40:24]   ds 周期4 lam=8.26e+03 viol=75 best_feas=None 翻转=0.0M elapsed=100s
+[08:40:24]   [done] ds: 未找到可行解 viol=None wall=100s
+[08:40:24] ── neos-4954274-beardy: 解析 neos-4954274-beardy.mps
+[08:40:27]   n=12865 (raw 12865) m=17359 nnz=140082 parse=0.4s obj_const=0 minimize=True cmax=703.1
+[08:40:27]   LP松弛: FAIL 取整初值=无 耗时=0.2s
+[08:41:12]   neos-4954274-beardy WalkSAT修复: 可行=False 最好viol=21.37 耗时=45.0s
+[08:41:53]   neos-4954274-beardy 周期1 lam=7.03e+05 viol=18.8 best_feas=None 翻转=0.0M elapsed=86s
+[08:42:07]   neos-4954274-beardy 周期2 lam=7.03e+05 viol=16.5 best_feas=None 翻转=0.0M elapsed=100s
+[08:42:07]   [done] neos-4954274-beardy: 未找到可行解 viol=None wall=100s
+[08:42:07] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:42:07]   {"name": "ds", "n": 67732, "m": 656, "nnz": 1024059, "obj": null, "best_known": 93.52, "flips": 10887, "wall_s": 100, "repair_ok": false}
+[08:42:07]   {"name": "neos-4954274-beardy", "n": 12865, "m": 17359, "nnz": 140082, "obj": null, "best_known": 20946.48, "flips": 9796, "wall_s": 100, "repair_ok": false}
+[08:44:08] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=40s/实例, instances=['reblock354']） =====
+[08:44:08] ── reblock354: 解析 reblock354.mps
+[08:44:11]   n=3540 (raw 3540) m=19906 nnz=52901 parse=0.4s obj_const=0 minimize=True cmax=1.599e+05
+[08:44:11]   LP松弛: obj=-332821 取整初值=有 耗时=0.1s
+[08:44:39]   CBC基线(20s): status=OptimizationStatus.FEASIBLE obj=-36393068.784685574 解=有
+[08:44:39]   reblock354 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[08:44:46]   reblock354 周期1 补修复成功 obj=-3.65176e+07
+[08:44:46]   reblock354 周期1 lam=1.6e+08 viol=0.0274 best_feas=-36517601.99144162 翻转=0.0M elapsed=7s
+[08:44:52]   reblock354 周期2 补修复成功 obj=-3.60319e+07
+[08:44:52]   reblock354 周期2 lam=1.6e+08 viol=0.0138 best_feas=-36517601.99144162 翻转=0.0M elapsed=13s
+[08:44:59]   reblock354 周期3 补修复成功 obj=-3.58782e+07
+[08:44:59]   reblock354 周期3 lam=1.6e+08 viol=0.019 best_feas=-36517601.99144162 翻转=0.0M elapsed=20s
+[08:45:06]   reblock354 周期4 补修复成功 obj=-3.61865e+07
+[08:45:06]   reblock354 周期4 lam=1.6e+08 viol=0.0218 best_feas=-36517601.99144162 翻转=0.0M elapsed=27s
+[08:45:13]   reblock354 周期5 补修复成功 obj=-3.61696e+07
+[08:45:13]   reblock354 周期5 lam=1.6e+08 viol=0.0307 best_feas=-36517601.99144162 翻转=0.0M elapsed=34s
+[08:45:19]   reblock354 周期6 lam=1.6e+09 viol=0.0258 best_feas=-36517601.99144162 翻转=0.0M elapsed=40s
+[08:45:19]   [done] reblock354: 可行解 obj=-3.65176e+07 best_known=-39280175.0 gap=7.033% flips=0.0M wall=40s
+[08:45:19] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[08:45:19]   {"name": "reblock354", "n": 3540, "m": 19906, "nnz": 52901, "lp": -332821.3440489661, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": -36393068.784685574, "obj": -36517601.99144162, "best_known": -39280175.0, "gap_pct": 7.03299567417502, "flips": 26003, "wall_s": 40, "repair_ok": true}
+[08:45:29] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=300s/实例, instances=['s1234', 'reblock354', 'pythago7824', 'neos-4954274-beardy', 'ds']） =====
+[08:45:29] ── s1234: 解析 s1234.mps
+[08:45:30]   n=2945 (raw 2945) m=8418 nnz=44641 parse=0.3s obj_const=0 minimize=True cmax=2
+[08:45:30]   LP松弛: obj=0 取整初值=有 耗时=0.0s
+[08:47:51]   CBC基线(120s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[08:50:06]   s1234 WalkSAT修复: 可行=False 最好viol=1 耗时=135.0s
+[08:52:00]   s1234 周期1 lam=2e+03 viol=1 best_feas=None 翻转=0.0M elapsed=249s
+[08:52:51]   s1234 周期2 lam=2e+03 viol=1 best_feas=None 翻转=0.0M elapsed=300s
+[08:52:51]   [done] s1234: 未找到可行解 wall=300s
+[08:52:51] ── reblock354: 解析 reblock354.mps
+[08:52:53]   n=3540 (raw 3540) m=19906 nnz=52901 parse=0.3s obj_const=0 minimize=True cmax=1.599e+05
+[08:52:53]   LP松弛: obj=-332821 取整初值=有 耗时=0.1s
+[08:55:02]   CBC基线(120s): status=OptimizationStatus.FEASIBLE obj=-37793253.46700346 解=有
+[08:55:02]   reblock354 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[08:55:16]   reblock354 周期1 补修复成功 obj=-3.66621e+07
+[08:55:16]   reblock354 周期1 lam=1.6e+08 viol=0.0372 best_feas=-37793253.467003495 翻转=0.0M elapsed=14s
+[08:55:28]   reblock354 周期2 补修复成功 obj=-3.58204e+07
+[08:55:28]   reblock354 周期2 lam=1.6e+08 viol=0.0218 best_feas=-37793253.467003495 翻转=0.0M elapsed=26s
+[08:55:39]   reblock354 周期3 补修复成功 obj=-3.60515e+07
+[08:55:39]   reblock354 周期3 lam=1.6e+08 viol=0.00985 best_feas=-37793253.467003495 翻转=0.0M elapsed=37s
+[08:55:47]   reblock354 周期4 补修复成功 obj=-3.59142e+07
+[08:55:47]   reblock354 周期4 lam=1.6e+08 viol=0.0147 best_feas=-37793253.467003495 翻转=0.0M elapsed=45s
+[08:55:57]   reblock354 周期5 补修复成功 obj=-3.70808e+07
+[08:55:57]   reblock354 周期5 lam=1.6e+08 viol=0.0201 best_feas=-37793253.467003495 翻转=0.0M elapsed=55s
+[08:56:07]   reblock354 周期6 补修复成功 obj=-3.57976e+07
+[08:56:07]   reblock354 周期6 lam=1.6e+08 viol=0.0294 best_feas=-37793253.467003495 翻转=0.0M elapsed=65s
+[08:56:17]   reblock354 周期7 补修复成功 obj=-3.52959e+07
+[08:56:17]   reblock354 周期7 lam=1.6e+08 viol=0.0196 best_feas=-37793253.467003495 翻转=0.0M elapsed=75s
+[08:56:26]   reblock354 周期8 补修复成功 obj=-3.64057e+07
+[08:56:26]   reblock354 周期8 lam=1.6e+08 viol=0.00718 best_feas=-37793253.467003495 翻转=0.0M elapsed=84s
+[08:56:36]   reblock354 周期9 补修复成功 obj=-3.68859e+07
+[08:56:36]   reblock354 周期9 lam=1.6e+08 viol=0.0285 best_feas=-37802108.20756008 翻转=0.0M elapsed=94s
+[08:56:46]   reblock354 周期10 补修复成功 obj=-3.67446e+07
+[08:56:46]   reblock354 周期10 lam=1.6e+08 viol=0.0136 best_feas=-37846512.01396351 翻转=0.0M elapsed=104s
+[08:56:56]   reblock354 周期11 补修复成功 obj=-3.63239e+07
+[08:56:56]   reblock354 周期11 lam=1.6e+08 viol=0.0279 best_feas=-37856903.81336518 翻转=0.0M elapsed=114s
+[08:57:05]   reblock354 周期12 补修复成功 obj=-3.62323e+07
+[08:57:05]   reblock354 周期12 lam=1.6e+08 viol=0.022 best_feas=-37856903.81336518 翻转=0.1M elapsed=123s
+[08:57:16]   reblock354 周期13 补修复成功 obj=-3.52883e+07
+[08:57:16]   reblock354 周期13 lam=1.6e+08 viol=0.0158 best_feas=-37859906.42367606 翻转=0.1M elapsed=134s
+[08:57:25]   reblock354 周期14 补修复成功 obj=-3.66126e+07
+[08:57:25]   reblock354 周期14 lam=1.6e+08 viol=0.0297 best_feas=-37860113.07828292 翻转=0.1M elapsed=143s
+[08:57:35]   reblock354 周期15 补修复成功 obj=-3.66987e+07
+[08:57:35]   reblock354 周期15 lam=1.6e+08 viol=0.0284 best_feas=-37860113.07828292 翻转=0.1M elapsed=153s
+[08:57:45]   reblock354 周期16 补修复成功 obj=-3.60228e+07
+[08:57:45]   reblock354 周期16 lam=1.6e+08 viol=0.0152 best_feas=-37860113.07828292 翻转=0.1M elapsed=163s
+[08:57:56]   reblock354 周期17 补修复成功 obj=-3.63652e+07
+[08:57:56]   reblock354 周期17 lam=1.6e+08 viol=0.0192 best_feas=-37867555.1468209 翻转=0.1M elapsed=174s
+[08:58:05]   reblock354 周期18 补修复成功 obj=-3.70012e+07
+[08:58:05]   reblock354 周期18 lam=1.6e+08 viol=0.0196 best_feas=-37867555.1468209 翻转=0.1M elapsed=183s
+[08:58:15]   reblock354 周期19 补修复成功 obj=-3.6293e+07
+[08:58:15]   reblock354 周期19 lam=1.6e+08 viol=0.0314 best_feas=-37867555.1468209 翻转=0.1M elapsed=193s
+[08:58:24]   reblock354 周期20 补修复成功 obj=-3.62687e+07
+[08:58:24]   reblock354 周期20 lam=1.6e+08 viol=0.0256 best_feas=-37867555.1468209 翻转=0.1M elapsed=202s
+[08:58:35]   reblock354 周期21 补修复成功 obj=-3.58579e+07
+[08:58:35]   reblock354 周期21 lam=1.6e+08 viol=0.012 best_feas=-37867555.1468209 翻转=0.1M elapsed=213s
+[08:58:45]   reblock354 周期22 补修复成功 obj=-3.63324e+07
+[08:58:45]   reblock354 周期22 lam=1.6e+08 viol=0.0191 best_feas=-37867601.3258006 翻转=0.1M elapsed=223s
+[08:58:55]   reblock354 周期23 补修复成功 obj=-3.66987e+07
+[08:58:55]   reblock354 周期23 lam=1.6e+08 viol=0.0198 best_feas=-37873289.17350024 翻转=0.1M elapsed=233s
+[08:59:05]   reblock354 周期24 补修复成功 obj=-3.69828e+07
+[08:59:05]   reblock354 周期24 lam=1.6e+08 viol=0.013 best_feas=-37892575.38288568 翻转=0.1M elapsed=243s
+[08:59:15]   reblock354 周期25 补修复成功 obj=-3.64439e+07
+[08:59:15]   reblock354 周期25 lam=1.6e+08 viol=0.0228 best_feas=-37893764.921532266 翻转=0.1M elapsed=253s
+[08:59:24]   reblock354 周期26 补修复成功 obj=-3.66005e+07
+[08:59:24]   reblock354 周期26 lam=1.6e+08 viol=0.0232 best_feas=-37893764.921532266 翻转=0.1M elapsed=262s
+[08:59:33]   reblock354 周期27 补修复成功 obj=-3.60495e+07
+[08:59:33]   reblock354 周期27 lam=1.6e+08 viol=0.011 best_feas=-37893764.921532266 翻转=0.1M elapsed=271s
+[08:59:42]   reblock354 周期28 补修复成功 obj=-3.68409e+07
+[08:59:42]   reblock354 周期28 lam=1.6e+08 viol=0.0202 best_feas=-37895600.3693448 翻转=0.1M elapsed=280s
+[08:59:51]   reblock354 周期29 补修复成功 obj=-3.65535e+07
+[08:59:51]   reblock354 周期29 lam=1.6e+08 viol=0.0265 best_feas=-37895600.3693448 翻转=0.1M elapsed=289s
+[09:00:01]   reblock354 周期30 补修复成功 obj=-3.61993e+07
+[09:00:01]   reblock354 周期30 lam=1.6e+08 viol=0.0235 best_feas=-37895600.3693448 翻转=0.1M elapsed=299s
+[09:00:02]   reblock354 周期31 lam=1.6e+09 viol=0.0751 best_feas=-37895600.3693448 翻转=0.1M elapsed=300s
+[09:00:02]   [done] reblock354: 可行解 obj=-3.78956e+07 best_known=-39280175.0 gap=3.525% flips=0.1M wall=300s
+[09:00:02] ── pythago7824: 解析 pythago7824.mps
+[09:00:04]   n=3740 (raw 3740) m=14652 nnz=43956 parse=0.3s obj_const=0 minimize=True cmax=0
+[09:00:09]   LP松弛: obj=0 取整初值=有 耗时=5.3s
+[09:02:21]   CBC基线(120s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[09:04:36]   pythago7824 WalkSAT修复: 可行=False 最好viol=7 耗时=135.0s
+[09:06:31]   pythago7824 周期1 lam=1e+03 viol=6.5 best_feas=None 翻转=0.0M elapsed=250s
+[09:07:21]   pythago7824 周期2 lam=1e+03 viol=5.5 best_feas=None 翻转=0.1M elapsed=300s
+[09:07:21]   [done] pythago7824: 未找到可行解 wall=300s
+[09:07:21] ── neos-4954274-beardy: 解析 neos-4954274-beardy.mps
+[09:07:24]   n=12865 (raw 12865) m=17359 nnz=140082 parse=0.5s obj_const=0 minimize=True cmax=703.1
+[09:07:24]   LP松弛: FAIL 取整初值=无 耗时=0.1s
+[09:09:33]   CBC基线(120s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[09:11:48]   neos-4954274-beardy WalkSAT修复: 可行=False 最好viol=21.37 耗时=135.0s
+[09:12:24]   neos-4954274-beardy 周期1 lam=7.03e+05 viol=20.8 best_feas=None 翻转=0.0M elapsed=171s
+[09:14:15]   neos-4954274-beardy 周期2 lam=7.03e+05 viol=16.5 best_feas=None 翻转=0.0M elapsed=282s
+[09:14:33]   neos-4954274-beardy 周期3 lam=7.03e+05 viol=16.5 best_feas=None 翻转=0.0M elapsed=300s
+[09:14:33]   [done] neos-4954274-beardy: 未找到可行解 wall=300s
+[09:14:33] ── ds: 解析 ds.mps
+[09:14:38]   n=67732 (raw 67732) m=656 nnz=1024059 parse=2.7s obj_const=0 minimize=True cmax=8.26
+[09:14:46]   LP松弛: obj=57.2346 取整初值=有 耗时=7.6s
+[09:16:55]   CBC基线(120s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[09:19:10]   ds WalkSAT修复: 可行=False 最好viol=92 耗时=135.0s
+[09:19:46]   ds 周期1 lam=8.26e+03 viol=71 best_feas=None 翻转=0.0M elapsed=171s
+[09:20:22]   ds 周期2 lam=8.26e+03 viol=67 best_feas=None 翻转=0.0M elapsed=207s
+[09:20:58]   ds 周期3 lam=8.26e+03 viol=67 best_feas=None 翻转=0.0M elapsed=243s
+[09:21:34]   ds 周期4 lam=8.26e+03 viol=67 best_feas=None 翻转=0.0M elapsed=280s
+[09:21:55]   ds 周期5 lam=8.26e+03 viol=67 best_feas=None 翻转=0.0M elapsed=300s
+[09:21:55]   [done] ds: 未找到可行解 wall=300s
+[09:21:55] ===== 全部完成，结果写入 D:\玻色\tests\miplib_hard\results.md =====
+[09:21:55]   {"name": "s1234", "n": 2945, "m": 8418, "nnz": 44641, "lp": 0.0, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "obj": null, "best_known": 29.0, "gap_pct": null, "flips": 3610, "wall_s": 300, "repair_ok": false}
+[09:21:55]   {"name": "reblock354", "n": 3540, "m": 19906, "nnz": 52901, "lp": -332821.3440489661, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": -37793253.46700346, "obj": -37895600.3693448, "best_known": -39280175.0, "gap_pct": 3.524868793622226, "flips": 131844, "wall_s": 300, "repair_ok": true}
+[09:21:55]   {"name": "pythago7824", "n": 3740, "m": 14652, "nnz": 43956, "lp": 0.0, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "obj": null, "best_known": 0.0, "gap_pct": null, "flips": 71535, "wall_s": 300, "repair_ok": false}
+[09:21:55]   {"name": "neos-4954274-beardy", "n": 12865, "m": 17359, "nnz": 140082, "lp": null, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "obj": null, "best_known": 20946.48, "gap_pct": null, "flips": 15267, "wall_s": 300, "repair_ok": false}
+[09:21:55]   {"name": "ds", "n": 67732, "m": 656, "nnz": 1024059, "lp": 57.2345652594389, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "obj": null, "best_known": 93.52, "gap_pct": null, "flips": 48051, "wall_s": 300, "repair_ok": false}

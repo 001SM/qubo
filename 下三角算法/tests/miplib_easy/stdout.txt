@@ -1,0 +1,807 @@
+[09:29:02] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=300s/实例, instances=['mod010', 'cap6000', 'qap10', 'neos-1516309', 'ab71-20-100']） =====
+[09:29:02] ── mod010: 解析 mod010.mps
+[09:29:03]   n=2655 (raw 2655) m=146 nnz=11203 parse=0.0s obj_const=0 minimize=True cmax=266
+[09:29:03]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:29:03]   官方解校验: 报出obj=6548.0 复算obj=6548 违反行数=0/146 总违约=5.55e-16
+Coin0001I At line 15 NAME          mod010
+Coin0001I At line 16 ROWS
+Coin0001I At line 164 COLUMNS
+Coin0001I At line 7945 RHS
+Coin0001I At line 8019 BOUNDS
+Coin0001I At line 10675 ENDATA
+Coin0002I Problem mod010 has 146 rows, 2655 columns and 11203 elements
+Coin0008I mod010 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 144 (-2) rows, 2572 (-83) columns and 9326 (-1877) elements
+Clp1000I sum of infeasibilities 0.000366552 - average 2.5455e-06, 1761 fixed columns
+Coin0506I Presolve 125 (-19) rows, 809 (-1763) columns and 2598 (-6728) elements
+Clp0029I End of values pass after 809 iterations
+Clp0014I Perturbing problem by 0.001% of 1.0000001 - largest nonzero change 2.9576128e-05 ( 0.0014788064%) - largest zero change 2.8834042e-05
+Clp0000I Optimal - objective value 6532.0833
+Clp0000I Optimal - objective value 6532.0833
+Coin0511I After Postsolve, objective 6532.0833, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0014I Perturbing problem by 0.001% of 1 - largest nonzero change 2.9394864e-05 ( 0.0014697432%) - largest zero change 2.9522154e-05
+Clp0000I Optimal - objective value 6532.0833
+Clp0000I Optimal - objective value 6532.0833
+Clp0000I Optimal - objective value 6532.0833
+Coin0511I After Postsolve, objective 6532.0833, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 6532.083333 - 0 iterations time 0.292, Presolve 0.01, Idiot 0.28
+
+Starting MIP optimization
+Cgl0003I 33 fixed, 0 tightened bounds, 0 strengthened rows, 0 substitutions
+Cgl0004I processed model has 145 rows, 2622 columns (2622 integer (2622 of which binary)) and 11027 elements
+Coin3009W Conflict graph built in 0.055 seconds, density: 1.651%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 0.028
+Cbc0038I Initial state - 37 integers unsatisfied sum - 16.8333
+Cbc0038I Pass   1: suminf.    0.00000 (0) obj. 6780 iterations 233
+Cbc0038I Solution found of 6780
+Cbc0038I Before mini branch and bound, 2579 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 145 rows 2622 columns, reduced to 0 rows 0 columns
+Cbc0038I Mini branch and bound improved solution from 6780 to 6777 (0.36 seconds)
+Cbc0038I Round again with cutoff of 6751.61
+Cbc0038I Reduced cost fixing fixed 535 variables on major pass 2
+Cbc0038I Pass   2: suminf.    3.12307 (21) obj. 6751.61 iterations 41
+Cbc0038I Pass   3: suminf.    1.54093 (23) obj. 6751.61 iterations 161
+Cbc0038I Pass   4: suminf.    5.60000 (13) obj. 6684.6 iterations 337
+Cbc0038I Pass   5: suminf.    1.99941 (9) obj. 6751.61 iterations 192
+Cbc0038I Pass   6: suminf.    1.09903 (6) obj. 6751.61 iterations 168
+Cbc0038I Pass   7: suminf.    0.80000 (4) obj. 6626.6 iterations 340
+Cbc0038I Solution found of 6627
+Cbc0038I Before mini branch and bound, 2549 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 145 rows 2622 columns, reduced to 19 rows 25 columns
+Cbc0038I Mini branch and bound improved solution from 6627 to 6622 (0.46 seconds)
+Cbc0038I Round again with cutoff of 6603.22
+Cbc0038I Reduced cost fixing fixed 1173 variables on major pass 3
+Cbc0038I Pass   8: suminf.   13.90341 (40) obj. 6603.22 iterations 98
+Cbc0038I Pass   9: suminf.    5.31012 (30) obj. 6603.22 iterations 127
+Cbc0038I Pass  10: suminf.    7.00000 (19) obj. 6592.75 iterations 197
+Cbc0038I Pass  11: suminf.    5.98115 (24) obj. 6603.22 iterations 102
+Cbc0038I Pass  12: suminf.    5.52225 (30) obj. 6603.22 iterations 56
+Cbc0038I Pass  13: suminf.    5.49109 (32) obj. 6603.22 iterations 33
+Cbc0038I Pass  14: suminf.    8.00000 (27) obj. 6600.75 iterations 207
+Cbc0038I Pass  15: suminf.    5.31728 (22) obj. 6603.22 iterations 164
+Cbc0038I Pass  16: suminf.    7.80347 (22) obj. 6603.22 iterations 169
+Cbc0038I Pass  17: suminf.    5.25162 (21) obj. 6603.22 iterations 173
+Cbc0038I Pass  18: suminf.    4.81136 (30) obj. 6603.22 iterations 23
+Cbc0038I Pass  19: suminf.    9.25000 (22) obj. 6548 iterations 192
+Cbc0038I Pass  20: suminf.    8.60000 (24) obj. 6557.4 iterations 77
+Cbc0038I Pass  21: suminf.    6.88838 (23) obj. 6603.22 iterations 125
+Cbc0038I Pass  22: suminf.    6.24761 (25) obj. 6603.22 iterations 122
+Cbc0038I Pass  23: suminf.    6.25058 (25) obj. 6603.22 iterations 102
+Cbc0038I Pass  24: suminf.    5.99894 (23) obj. 6603.22 iterations 78
+Cbc0038I Pass  25: suminf.    8.70000 (25) obj. 6556.1 iterations 151
+Cbc0038I Pass  26: suminf.    7.06250 (23) obj. 6591 iterations 94
+Cbc0038I Pass  27: suminf.    6.35714 (32) obj. 6584.77 iterations 70
+Cbc0038I Pass  28: suminf.    6.37278 (24) obj. 6603.22 iterations 138
+Cbc0038I Pass  29: suminf.    5.02186 (33) obj. 6603.22 iterations 92
+Cbc0038I Pass  30: suminf.    4.81136 (30) obj. 6603.22 iterations 32
+Cbc0038I Pass  31: suminf.    0.00000 (0) obj. 6567 iterations 240
+Cbc0038I Solution found of 6567
+Cbc0038I Before mini branch and bound, 2509 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 145 rows 2622 columns, reduced to 42 rows 72 columns
+Cbc0038I Mini branch and bound improved solution from 6567 to 6554 (0.74 seconds)
+Cbc0038I Round again with cutoff of 6546.73
+Cbc0038I Reduced cost fixing fixed 1875 variables on major pass 4
+Cbc0038I Pass  32: suminf.   12.00000 (24) obj. 6545 iterations 31
+Cbc0038I Pass  33: suminf.   10.00000 (20) obj. 6544.5 iterations 84
+Cbc0038I Pass  34: suminf.    9.56999 (22) obj. 6546.73 iterations 76
+Cbc0038I Pass  35: suminf.    5.73460 (14) obj. 6546.73 iterations 49
+Cbc0038I Pass  36: suminf.    5.37915 (14) obj. 6546.73 iterat[09:29:05]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=6548.0 解=有
+[09:29:05]   mod010 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:29:37]   mod010 周期4 lam=1.66e+04 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=32s
+[09:30:00]   mod010 周期8 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=55s
+[09:30:23]   mod010 周期12 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=78s
+[09:30:46]   mod010 周期16 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=101s
+[09:31:09]   mod010 周期20 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=125s
+[09:31:32]   mod010 周期24 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=147s
+[09:31:55]   mod010 周期28 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=170s
+[09:32:18]   mod010 周期32 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=194s
+[09:32:42]   mod010 周期36 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=217s
+[09:33:05]   mod010 周期40 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=240s
+[09:33:28]   mod010 周期44 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=263s
+[09:33:51]   mod010 周期48 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=286s
+[09:34:05]   [done] mod010: 可行解 obj=6548 best_known=6548.0 gap=0.000% flips=0.0M wall=300s
+[09:34:05] ── cap6000: 解析 cap6000.mps
+[09:34:05]   n=6000 (raw 6000) m=2176 nnz=48243 parse=0.1s obj_const=0 minimize=True cmax=9.111e+04
+[09:34:05]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:34:05]   官方解校验: 报出obj=-2451377.0 复算obj=-2.45138e+06 违反行数=0/2176 总违约=0
+ions 38
+Cbc0038I Pass  37: suminf.    5.37915 (14) obj. 6546.73 iterations 9
+Cbc0038I Pass  38: suminf.    6.80871 (19) obj. 6546.73 iterations 80
+Cbc0038I Pass  39: suminf.    5.73460 (14) obj. 6546.73 iterations 72
+Cbc0038I Pass  40: suminf.    5.23422 (13) obj. 6546.73 iterations 97
+Cbc0038I Pass  41: suminf.    5.00000 (15) obj. 6546.73 iterations 92
+Cbc0038I Pass  42: suminf.    5.00000 (10) obj. 6544.5 iterations 86
+Cbc0038I Pass  43: suminf.    5.00000 (10) obj. 6544.5 iterations 57
+Cbc0038I Pass  44: suminf.    5.00000 (10) obj. 6544.5 iterations 26
+Cbc0038I Pass  45: suminf.    5.00000 (10) obj. 6544.5 iterations 63
+Cbc0038I Pass  46: suminf.    5.23422 (13) obj. 6546.73 iterations 86
+Cbc0038I Pass  47: suminf.    5.30997 (14) obj. 6546.73 iterations 135
+Cbc0038I Pass  48: suminf.    5.00000 (12) obj. 6546.73 iterations 92
+Cbc0038I Pass  49: suminf.    5.00000 (12) obj. 6546.73 iterations 46
+Cbc0038I Pass  50: suminf.    5.00000 (10) obj. 6545 iterations 58
+Cbc0038I Pass  51: suminf.    5.54986 (14) obj. 6546.73 iterations 121
+Cbc0038I Pass  52: suminf.    5.13747 (17) obj. 6546.73 iterations 140
+Cbc0038I Pass  53: suminf.    6.06250 (15) obj. 6544.88 iterations 101
+Cbc0038I Pass  54: suminf.    6.00000 (15) obj. 6546.73 iterations 79
+Cbc0038I Pass  55: suminf.    6.00000 (14) obj. 6546.73 iterations 76
+Cbc0038I Pass  56: suminf.    5.13747 (14) obj. 6546.73 iterations 87
+Cbc0038I Pass  57: suminf.    5.13747 (17) obj. 6546.73 iterations 47
+Cbc0038I Pass  58: suminf.    5.14175 (27) obj. 6546.73 iterations 21
+Cbc0038I Pass  59: suminf.    5.14175 (27) obj. 6546.73 iterations 7
+Cbc0038I Pass  60: suminf.    5.14302 (25) obj. 6546.73 iterations 9
+Cbc0038I Pass  61: suminf.    8.20896 (26) obj. 6546.73 iterations 130
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 2534 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 145 rows 2622 columns, reduced to 25 rows 40 columns
+Cbc0038I Mini branch and bound did not improve solution (1.10 seconds)
+Cbc0038I After 1.10 seconds - Feasibility pump exiting with objective of 6554 - took 0.79 seconds
+Cbc0012I Integer solution of 6554 found by feasibility pump after 0 iterations and 0 nodes (1.10 seconds)
+Cbc0038I Full problem 145 rows 2622 columns, reduced to 49 rows 140 columns
+Cbc0012I Integer solution of 6548 found by greedy equality after 0 iterations and 0 nodes (1.18 seconds)
+Cbc0031I 2 added rows had average density of 24
+Cbc0013I At root node, 4 cuts changed objective from 6532.0833 to 6547.25 in 2 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 158 column cuts (158 active)  in 0.011 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 1 row cuts average 24.0 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 1 row cuts average 24.0 elements, 0 column cuts (0 active)  in 0.011 seconds - new frequency is 1
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 2 row cuts average 5.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is 1
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 3 row cuts average 141.3 elements, 0 column cuts (0 active)  in 0.005 seconds - new frequency is 1
+Cbc0001I Search completed - best objective 6548, took 54 iterations and 0 nodes (1.26 seconds)
+Cbc0035I Maximum depth 0, 2153 variables fixed on reduced cost
+Total time (CPU seconds):       1.30   (Wallclock seconds):       1.30
+
+Coin0001I At line 1 NAME           cap6000
+Coin0001I At line 2 ROWS
+Coin0001I At line 2180 COLUMNS
+Coin0001I At line 32208 RHS
+Coin0001I At line 33210 BOUNDS
+Coin0001I At line 39211 ENDATA
+Coin0002I Problem cap6000 has 2176 rows, 6000 columns and 48243 elements
+Coin0008I cap6000 read with 0 errors
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 2095 (-81) rows, 5911 (-89) columns and 17908 (-30335) elements
+Clp1000I sum of infeasibilities 3.95844e-05 - average 1.88947e-08, 5787 fixed columns
+Coin0506I Presolve 0 (-2095) rows, 0 (-5911) columns and 0 (-17908) elements
+Clp0000I Optimal - objective value -1203956
+Clp0000I Optimal - objective value -1203956
+Coin0511I After Postsolve, objective -1203956, infeasibilities - dual 42277 (15), primal 0 (0)
+Coin0512I Presolved model was optimal, full model needs cleaning up
+Clp0006I 0  Obj -1203956 Dual inf 1.1349794e+08 (5637)
+Clp0014I Perturbing problem by 0.001% of 1.2373763 - largest nonzero change 2.9846787e-05 ( 0.0017407025%) - largest zero change 2.9988748e-05
+Clp0000I Optimal - objective value -2451537.3
+Clp0000I Optimal - objective value -2451537.3
+Clp0000I Optimal - objective value -2451537.3
+Coin0511I After Postsolve, objective -2451537.3, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective -2451537.325 - 0 iterations time 0.142, Presolve 0.01, Idiot 0.12
+
+Starting MIP optimization
+Cgl0003I 46 fixed, 0 tightened bounds, 0 strengthened rows, 0 substitutions
+Cgl0004I processed model has 1954 rows, 5865 columns (5865 integer (5865 of which binary)) and 17534 elements
+Coin3009W Conflict graph built in 0.003 seconds, density: 0.017%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 0.35
+Cbc0038I Initial state - 2 integers unsatisfied sum - 0.417858
+Cbc0038I Pass   1: suminf.    0.02047 (1) obj. -2.44686e+06 iterations 156
+Cbc0038I Pass   2: suminf.    0.26613 (1) obj. -2.37857e+06 iterations 5
+Cbc0038I Solution found of -2.35432e+06
+Cbc0038I Rounding solution of -2.36746e+06 is better than previous of -2.35432e+06
+
+Cbc0038I Before mini branch and bound, 5861 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1954 rows 5865 columns, reduced to 2 rows 4 columns
+Cbc0038I Mini branch and bound improved solution from -2.36746e+06 to -2.4428e+06 (0.48 seconds)
+Cbc0038I Round again with cutoff of -2.44368e+06
+Cbc0038I Reduced cost fixing fixed 1796 variables on major pass 2
+Cbc0038I Pass   3: suminf.    0.02047 (1) obj. -2.44686e+06 iterations 0
+Cbc0038I Pass   4: suminf.    0.18644 (1) obj. -2.44662e+06 iterations 5
+Cbc0038I Pass   5: suminf.    0.25962 (3) obj. -2.44368e+06 iterations 141
+Cbc0038I Pass   6: suminf.    0.18453 (3) obj. -2.44368e+06 iterations 37
+Cbc0038I Pass   7: suminf.    0.53694 (3) obj. -2.44368e+06 iterations 92
+Cbc0038I Pass   8: suminf.    0.53694 (3) obj. -2.44368e+06 iterations 0
+Cbc0038I Pass   9: suminf.    0.57302 (3) obj. -2.44368e+06 iterations 32
+Cbc0038I Pass  10: suminf.    0.57302 (3) obj. -2.44368e+06 iterations 0
+Cbc0038I Pass  11: suminf.    0.89615 (3) obj. -2.44368e+06 iterations 46
+Cbc0038I Pass  12: suminf.    0.58858 (3) obj. -2.44368e+06 iterations 93
+Cbc0038I Pass  13: suminf.    0.53535 (3) obj. -2.44368e+06 iterations 75
+Cbc0038I Pass  14: suminf.    0.55661 (2) obj. -2.44368e+06 iterations 30
+Cbc0038I Pass  15: suminf.    0.50864 (3) obj. -2.44368e+06 iterations 21
+Cbc0038I Pass  16: suminf.    0.63922 (3) obj. -2.44368e+06 iterations 46
+Cbc0038I Pass  17: suminf.    1.32091 (3) obj. -2.44368e+06 iterations 100
+Cbc0038I Pass  18: suminf.    0.72300 (3) obj. -2.44368e+06 iterations 107
+Cbc0038I Pass  19: suminf.    0.75901 (3) obj. -2.44368e+06 iterations 46
+Cbc0038I Pass  20: suminf.    0.86126 (3) obj. -2.44368e+06 iterations 89
+Cbc0038I Pass  21: suminf.    0.77081 (3) obj. -2.44368e+06 iterations 29
+Cbc0038I Pass  22: suminf.    0.61952 (3) obj. -2.44368e+06 iterations 32
+Cbc0038I Pass  23: suminf.    0.61952 (3) obj. -2.44368e+06 iterations 0
+Cbc0038I Pass  24: suminf.    0.54390 (3) obj. -2.44368e+06 iterations 42
+Cbc0038I Pass  25: suminf.    0.54390 (3) obj. -2.44368e+06 iterations 0
+Cbc0038I Pass  26: suminf.    0.69287 (3) obj. -2.44368e+06 iterations 46
+Cbc0038I Pass  27: suminf.    1.23980 (3) obj. -2.44368e+06 iterations 102
+Cbc0038I Pass  28: suminf.    0.90116 (3) obj. -2.44368e+06 iterations 78
+Cbc0038I Pass  29: suminf.    0.76386 (3) obj. -2.44368e+06 iterations 84
+Cbc0038I Pass  30: suminf.    0.72205 (3) obj. -2.44368e+06 iterations 39
+Cbc0038I Pass  31: suminf.    0.69561 (3) obj. -2.44368e+06 iterations 49
+Cbc0038I Pass  32: suminf.    0.67053 (3) obj. -2.44368e+06 iterations 6
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 5787 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1954 rows 5865 columns, reduced to 4 rows 78 columns
+Cbc0038I Mini branch and bound improved solution from -2.4428e+06 to -2.4509e+06 (0.62 seconds)
+Cbc0038I Round again with cutoff of -2.45103e+06
+Cbc0038I Reduced cost fixing fixed 5269 variables on major pass 3
+Cbc0038I Pass  32: suminf.    0.37735 (2) obj. -2.45103e+06 iterations 2
+Cbc0038I Pass  33: suminf.    0.67438 (2) obj. -2.45103e+06 iterations 27
+Cbc0038I Pass  34: suminf.    0.66507 (2) obj. -2.45103e+06 iterations 22
+Cbc0038I Pass  35: suminf.    0.96442 (3) obj. -2.45103e+06 iterations 131
+Cbc0038I Pass  36: suminf.    0.76196 (2) obj. -2.45103e+06 iterations 100
+Cbc0038I Pass  37: suminf.    0.86354 (3) obj. -2.45103e+06 iterations 54
+Cbc0038I Pass  38: suminf.    0.86354 (3) obj. -2.45103e+06 iterations 10
+Cbc0038I Pass  39: suminf.    0.81856 (2) obj. -2.45113e+06 iterations 65
+Cbc0038I Pass  40: suminf.    1.08619 (3) obj. -2.45103e+06 iterations 109
+Cbc0038I Pass  41: suminf.    1.08619 (3) obj. -2.45103e+06 iterations 11
+Cbc0038I Pass  42: suminf.    0.90163 (2) obj. -2.45112e+06 iterations 110
+Cbc0038I Pass  43: suminf.    0.86099 (3) obj. -2.45103e+06 iterations 51
+Cbc0038I Pass  44: suminf.    0.90163 (2) obj. -2.45112e+06 iterations 52
+Cbc0038I Pass  45: suminf.    0.95946 (3) obj. -2.45103e+06 iterations 106
+Cbc0038I Pass  46: suminf.    0.95946 (3) obj. -2.45103e+06 iterations 1
+Cbc0038I Pass  47: suminf.    0.61842 (2) obj. -2.45129e+06 iterations 100
+Cbc0038I Pass  48: suminf.    0.56991 (2) obj. -2.45103e+06 iterations 2
+Cbc0038I Pass  49: suminf.    0.86550 (3) obj. -2.45103e+06 iterations 54
+Cbc0038I Pass  50: suminf.    0.86550 (3) obj. -2.45103e+06 iterations 10
+Cbc0038I Pass  51: suminf.    0.61842 (2) obj. -2.45129e+06 iterations 65
+Cbc0038I Pass  52: suminf.    1.12593 (3) obj. -2.45103e+06 iterations 114
+Cbc0038I Pass  53: suminf.    1.05025 (3) obj. -2.45103e+06 iterations 22
+Cbc0038I Pass  54: suminf.    0.90826 (3) obj. -2.45103e+06 iterations 22
+Cbc0038I Pass  55: suminf.    0.90826 (3) obj. -2.45103e+06 iterations 7
+Cbc0038I Pass  56: suminf.    0.50477 (2) obj. -2.45115e+06 iterations 89
+Cbc0038I Pass  57: suminf.    0.47560 (2) obj. -2.45103e+06 iterations 2
+Cbc0038I Pass  58: suminf.    0.79279 (3) obj. -2.45103e+06 iterations 54
+Cbc0038I Pass  59: suminf.    0.95499 (3) obj. -2.45103e+06 iterations 58
+Cbc0038I Pass  60: suminf.    0.50614 (3) obj. -2.45103e+06 iterations 133
+Cbc0038I Pass  61: suminf.    0.82418 (3) obj. -2.45103e+06 iterations 54
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 5844 integers at bound fixed and 0 continuous
+Cbc0038I Mini branch and bound did not improve solution (0.75 seconds)
+Cbc0038I After 0.75 seconds - Feasibility pump exiting with objective of -2.4509e+06 - took 0.31 seconds
+Cbc0012I Integer solution of -2450898 found by feasibility pump after 0 iterations and 0 nodes (0.75 seconds)
+Cbc0038I Full problem 1954 rows 5865 columns, reduced to 2 rows 9 columns
+Cbc0031I 3 added rows had average density of 5861
+Cbc0013I At root node, 3 cuts changed objective from -2451537.3 to -2451536.1 in 3 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 13 column cuts (13 active)  in 0.004 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.014 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.004 seconds - new frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 3 row cuts average 5861.0 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is 1
+Cbc0010I After 0 nodes, 1 on tree, -2450898 best solution, best possible -2451536.1 (0.84 seconds)
+Cbc0012I Integer solution of -2451036 found by rounding after 20 iterations and 5 nodes (0.92 seconds)
+Cbc0012I Integer solution of -2451132 found by rounding after 36 iterations and 10 nodes (0.98 seconds)
+Cbc0012I Integer solution of -2451133 found by rounding after 59 iter[09:34:07]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=-2451265.0 解=有
+[09:34:07]   cap6000 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:34:21]   cap6000 周期1 补修复成功 obj=-2.29055e+06
+[09:34:21]   cap6000 周期1 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.0M elapsed=14s
+[09:34:31]   cap6000 周期2 补修复成功 obj=-2.26729e+06
+[09:34:31]   cap6000 周期2 lam=9.11e+07 viol=0.00969 best_feas=-2451265.0 翻转=0.0M elapsed=24s
+[09:34:43]   cap6000 周期3 补修复成功 obj=-2.29939e+06
+[09:34:43]   cap6000 周期3 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.1M elapsed=36s
+[09:34:54]   cap6000 周期4 补修复成功 obj=-2.30729e+06
+[09:34:54]   cap6000 周期4 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.1M elapsed=47s
+[09:35:06]   cap6000 周期5 补修复成功 obj=-2.26157e+06
+[09:35:06]   cap6000 周期5 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.1M elapsed=59s
+[09:35:18]   cap6000 周期6 补修复成功 obj=-2.3033e+06
+[09:35:18]   cap6000 周期6 lam=9.11e+07 viol=0.0118 best_feas=-2451265.0 翻转=0.1M elapsed=71s
+[09:35:26]   cap6000 周期7 补修复成功 obj=-2.28639e+06
+[09:35:26]   cap6000 周期7 lam=9.11e+07 viol=0.0101 best_feas=-2451265.0 翻转=0.1M elapsed=79s
+[09:35:33]   cap6000 周期8 补修复成功 obj=-2.29215e+06
+[09:35:33]   cap6000 周期8 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.2M elapsed=86s
+[09:35:39]   cap6000 周期9 补修复成功 obj=-2.29867e+06
+[09:35:39]   cap6000 周期9 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.2M elapsed=93s
+[09:35:46]   cap6000 周期10 补修复成功 obj=-2.27558e+06
+[09:35:46]   cap6000 周期10 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.2M elapsed=99s
+[09:35:52]   cap6000 周期11 补修复成功 obj=-2.29262e+06
+[09:35:52]   cap6000 周期11 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.2M elapsed=106s
+[09:35:59]   cap6000 周期12 补修复成功 obj=-2.26118e+06
+[09:35:59]   cap6000 周期12 lam=9.11e+07 viol=0.0103 best_feas=-2451265.0 翻转=0.2M elapsed=112s
+[09:36:05]   cap6000 周期13 补修复成功 obj=-2.28415e+06
+[09:36:05]   cap6000 周期13 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.3M elapsed=119s
+[09:36:12]   cap6000 周期14 补修复成功 obj=-2.30686e+06
+[09:36:12]   cap6000 周期14 lam=9.11e+07 viol=0.0103 best_feas=-2451265.0 翻转=0.3M elapsed=125s
+[09:36:18]   cap6000 周期15 补修复成功 obj=-2.3011e+06
+[09:36:18]   cap6000 周期15 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.3M elapsed=132s
+[09:36:25]   cap6000 周期16 补修复成功 obj=-2.29382e+06
+[09:36:25]   cap6000 周期16 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.3M elapsed=138s
+[09:36:31]   cap6000 周期17 补修复成功 obj=-2.30926e+06
+[09:36:31]   cap6000 周期17 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.4M elapsed=144s
+[09:36:38]   cap6000 周期18 补修复成功 obj=-2.28106e+06
+[09:36:38]   cap6000 周期18 lam=9.11e+07 viol=0.0112 best_feas=-2451265.0 翻转=0.4M elapsed=151s
+[09:36:44]   cap6000 周期19 补修复成功 obj=-2.27495e+06
+[09:36:44]   cap6000 周期19 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.4M elapsed=157s
+[09:36:51]   cap6000 周期20 补修复成功 obj=-2.29723e+06
+[09:36:51]   cap6000 周期20 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.4M elapsed=164s
+[09:36:57]   cap6000 周期21 补修复成功 obj=-2.28699e+06
+[09:36:57]   cap6000 周期21 lam=9.11e+07 viol=0.0097 best_feas=-2451265.0 翻转=0.4M elapsed=170s
+[09:37:04]   cap6000 周期22 补修复成功 obj=-2.28221e+06
+[09:37:04]   cap6000 周期22 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.5M elapsed=177s
+[09:37:10]   cap6000 周期23 补修复成功 obj=-2.27876e+06
+[09:37:10]   cap6000 周期23 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.5M elapsed=183s
+[09:37:17]   cap6000 周期24 补修复成功 obj=-2.31024e+06
+[09:37:17]   cap6000 周期24 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.5M elapsed=190s
+[09:37:23]   cap6000 周期25 补修复成功 obj=-2.3066e+06
+[09:37:23]   cap6000 周期25 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.5M elapsed=196s
+[09:37:30]   cap6000 周期26 补修复成功 obj=-2.27482e+06
+[09:37:30]   cap6000 周期26 lam=9.11e+07 viol=0.0113 best_feas=-2451265.0 翻转=0.5M elapsed=203s
+[09:37:36]   cap6000 周期27 补修复成功 obj=-2.28289e+06
+[09:37:36]   cap6000 周期27 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.6M elapsed=209s
+[09:37:43]   cap6000 周期28 补修复成功 obj=-2.27485e+06
+[09:37:43]   cap6000 周期28 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.6M elapsed=216s
+[09:37:49]   cap6000 周期29 补修复成功 obj=-2.29651e+06
+[09:37:49]   cap6000 周期29 lam=9.11e+07 viol=0.012 best_feas=-2451265.0 翻转=0.6M elapsed=222s
+[09:37:56]   cap6000 周期30 补修复成功 obj=-2.2953e+06
+[09:37:56]   cap6000 周期30 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.6M elapsed=229s
+[09:38:02]   cap6000 周期31 补修复成功 obj=-2.31252e+06
+[09:38:02]   cap6000 周期31 lam=9.11e+07 viol=0.0109 best_feas=-2451265.0 翻转=0.6M elapsed=235s
+[09:38:12]   cap6000 周期32 补修复成功 obj=-2.31094e+06
+[09:38:12]   cap6000 周期32 lam=9.11e+07 viol=0.0106 best_feas=-2451265.0 翻转=0.7M elapsed=245s
+[09:38:22]   cap6000 周期33 补修复成功 obj=-2.2675e+06
+[09:38:22]   cap6000 周期33 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.7M elapsed=255s
+[09:38:31]   cap6000 周期34 补修复成功 obj=-2.29597e+06
+[09:38:31]   cap6000 周期34 lam=9.11e+07 viol=0.0121 best_feas=-2451265.0 翻转=0.7M elapsed=265s
+[09:38:42]   cap6000 周期35 补修复成功 obj=-2.30459e+06
+[09:38:42]   cap6000 周期35 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.7M elapsed=275s
+[09:38:51]   cap6000 周期36 补修复成功 obj=-2.28806e+06
+[09:38:51]   cap6000 周期36 lam=9.11e+07 viol=0.0116 best_feas=-2451265.0 翻转=0.7M elapsed=285s
+[09:39:01]   cap6000 周期37 补修复成功 obj=-2.28933e+06
+[09:39:01]   cap6000 周期37 lam=9.11e+07 viol=0.0105 best_feas=-2451265.0 翻转=0.8M elapsed=294s
+[09:39:07]   cap6000 周期38 lam=9.11e+08 viol=0.0109 best_feas=-2451265.0 翻转=0.8M elapsed=300s
+[09:39:07]   [done] cap6000: 可行解 obj=-2.45126e+06 best_known=-2451377.0 gap=0.005% flips=0.8M wall=300s
+[09:39:07] ── qap10: 解析 qap10.mps
+[09:39:07]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.1s obj_const=0 minimize=True cmax=100
+[09:39:07]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:39:07]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+ations and 18 nodes (1.01 seconds)
+Cbc0038I Full problem 1954 rows 5865 columns, reduced to 3 rows 10 columns
+Cbc0012I Integer solution of -2451156 found by rounding after 147 iterations and 45 nodes (1.26 seconds)
+Cbc0038I Full problem 1957 rows 5865 columns, reduced to 40 rows 302 columns
+Cbc0044I Reduced cost fixing - 40 rows, 302 columns - restarting search
+Cbc0012I Integer solution of -2451156 found by Previous solution after 0 iterations and 0 nodes (1.29 seconds)
+Cbc0038I Full problem 40 rows 302 columns, reduced to 4 rows 14 columns
+Cbc0012I Integer solution of -2451265 found by RINS after 0 iterations and 0 nodes (1.30 seconds)
+Cbc0031I 6 added rows had average density of 196.66667
+Cbc0013I At root node, 6 cuts changed objective from -2451537.3 to -2451438.4 in 5 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 4 column cuts (4 active)  in 0.000 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 11 row cuts average 176.1 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 5 row cuts average 301.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1
+Cbc0014I Cut generator 10 (Stored from first) - 2 row cuts average 301.0 elements, 0 column cuts (0 active)
+Cbc0011I Exiting as integer gap of 173.39701 less than 1e-10 or 0.01%
+Cbc0001I Search completed - best objective -2451265, took 22 iterations and 0 nodes (1.31 seconds)
+Cbc0035I Maximum depth 0, 131 variables fixed on reduced cost
+Cbc0038I Probing was tried 5 times and created 4 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I Gomory was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I Knapsack was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I Clique was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I OddWheel was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.001 seconds)
+Cbc0038I MixedIntegerRounding2 was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I FlowCover was tried 5 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I TwoMirCuts was tried 5 times and created 11 cuts of which 0 were active after adding rounds of cuts (0.002 seconds)
+Cbc0038I ZeroHalf was tried 5 times and created 5 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0038I Stored from first was tried 5 times and created 2 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Cbc0012I Integer solution of -2451265 found by Reduced search after 181 iterations and 50 nodes (1.32 seconds)
+Cbc0001I Search completed - best objective -2451265, took 181 iterations and 50 nodes (1.32 seconds)
+Cbc0032I Strong branching done 262 times (645 iterations), fathomed 0 nodes and fixed 0 variables
+Cbc0035I Maximum depth 15, 6031 variables fixed on reduced cost
+Total time (CPU seconds):       1.38   (Wallclock seconds):       1.39
+
+Coin0001I At line 1 NAME          qap10
+Coin0001I At line 2 ROWS
+Coin0001I At line 1824 COLUMNS
+Coin0001I At line 24077 RHS
+Coin0001I At line 24098 ENDATA
+Coin0002I Problem qap10 has 1820 rows, 4150 columns and 18200 elements
+Coin0008I qap10 read with 0 errors
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 1820 (0) rows, 4150 (0) columns and 18200 (0) elements
+Clp1000I sum of infeasibilities 7.86454e-05 - average 4.32117e-08, 689 fixed columns
+Coin0506I Presolve 1820 (0) rows, 3461 (-689) columns and 15444 (-2756) elements
+Clp0006I 0  Obj 332.80552 Dual inf 3294800 (2174)
+Clp0029I End of values pass after 3461 iterations
+Clp0014I Perturbing problem by 0.001% of 1 - largest nonzero change 0 ( 0%) - largest zero change 2.99148e-05
+Clp0006I 4336  Obj 332.56435 Dual inf 0.00326148 (1)
+Clp0000I Optimal - objective value 332.56623
+Clp0000I Optimal - objective value 332.56623
+Coin0511I After Postsolve, objective 332.56623, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 332.56623 Dual inf 1.1151473 (1)
+Clp0014I Perturbing problem by 0.001% of 1 - largest nonzero change 2.8696192e-05 ( 0.0028696192%) - largest zero change 2.9734592e-05
+Clp0000I Optimal - objective value 332.56623
+Clp0000I Optimal - objective value 332.56623
+Clp0000I Optimal - objective value 332.56623
+Clp0032I Optimal objective 332.5662277 - 0 iterations time 1.472, Idiot 1.45
+
+Starting MIP optimization
+Cgl0004I processed model has 1567 rows, 4112 columns (4112 integer (4112 of which binary)) and 15632 elements
+Coin3009W Conflict graph built in 0.010 seconds, density: 0.201%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 0.051
+Cbc0038I Initial state - 1222 integers unsatisfied sum - 54.9085
+Cbc0038I Pass   1: suminf.    0.00000 (0) obj. 500 iterations 17053
+Cbc0038I Solution found of 500
+Cbc0038I Before mini branch and bound, 2858 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1567 rows 4112 columns, reduced to 1234 rows 1146 columns
+Cbc0038I Mini branch and bound did not improve solution (8.18 seconds)
+Cbc0038I Round again with cutoff of 481.457
+Cbc0038I Pass   2: suminf.   20.36878 (417) obj. 481.457 iterations 4500
+Cbc0038I Pass   3: suminf.   10.36243 (38) obj. 481.457 iterations 5984
+Cbc0038I Pass   4: suminf.    0.00000 (0) obj. 432 iterations 4281
+Cbc0038I Solution found of 432
+Cbc0038I Before mini branch and bound, 1951 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1567 rows 4112 columns, reduced to 1515 rows 2077 columns - 46 fixed gives 0, 0 - ok now
+Cbc0038I Full problem 1567 rows 4112 columns, reduced to 0 rows 0 columns
+Cbc0038I Mini branch and bound did not improve solution (15.60 seconds)
+Cbc0038I Round again with cutoff of 410.513
+Cbc0038I Pass   5: suminf.   51.99949 (776) obj. 410.513 iterations 5791
+Cbc0038I Pass   6: suminf.    4.83169 (78) obj. 410.513 iterations 21947
+Cbc0038I Pass   7: suminf.    1.78091 (112) obj. 410.513 iterations 7968
+Cbc0038I Pass   8: suminf.    1.78091 (112) obj. 410.513 iterations 1205
+Cbc0038I Pass   9: suminf.    1.92253 (1453) obj. 410.513 iterations 4377
+Cbc0038I Pass  10: suminf.    1.78091 (112) obj. 410.513 iterations 4393
+Cbc0038I Pass  11: suminf.    1.90772 (1409) obj. 410.513 iterations 3380
+Cbc0038I No solution found this major pass
+Cbc0038I After 40.45 seconds - Feasibility pump exiting with objective of 432 - took 39.93 seconds
+Cbc0012I Integer solution of 432 found by feasibility pump after 0 iterations and 0 nodes (40.45 seconds)
+Cbc0038I Full problem 1567 rows 4112 columns, reduced to 1221 rows 1131 columns
+Cbc0031I 2 added rows had average density of 59.5
+Cbc0013I At root node, 2 cuts changed objective from 332.56623 to 332.56623 in 2 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.062 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.150 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.021 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.097 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.656 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.230 seconds - new frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 2 row cuts average 59.5 elements, 0 column cuts (0 active)  in 0.400 seconds - new frequency is 1
+Cbc0010I After 0 nodes, 1 on tree, 432 best solution, best possible 332.56623 (43.98 seconds)
+Cbc0010I After 1 nodes, 2 on tree, 432 best solution, best possible 332.56623 (54.82 seconds)
+Cbc0010I After 2 nodes, 3 on tree, 432 best solution, best possible 332.56623 (59.93 seconds)
+Cbc0020I Exiting on maximum time
+Cbc0005I Partial search - best objective 432 (best possible 332.56623), took 37960 iterations and 3 nodes (66.12 seconds)
+Cbc0032I Strong branching done 38 times (2358 iterations)[09:40:15]   CBC基线(60s): status=OptimizationStatus.FEASIBLE obj=432.0 解=有
+[09:40:15]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:40:47]   qap10 周期4 lam=6.25e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=32s
+[09:41:17]   qap10 周期8 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=62s
+[09:41:47]   qap10 周期12 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=92s
+[09:42:17]   qap10 周期16 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=123s
+[09:42:49]   qap10 周期20 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=154s
+[09:43:18]   qap10 周期24 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=184s
+[09:43:47]   qap10 周期28 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=212s
+[09:44:16]   qap10 周期32 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=241s
+[09:44:49]   qap10 周期36 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=274s
+[09:45:15]   qap10 周期40 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=300s
+[09:45:15]   [done] qap10: 可行解 obj=432 best_known=339.9999999983871 gap=27.059% flips=0.0M wall=300s
+[09:45:15] ── neos-1516309: 解析 neos-1516309.mps
+[09:45:15]   n=4500 (raw 4500) m=489 nnz=30400 parse=0.1s obj_const=0 minimize=True cmax=3700
+[09:45:15]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:45:15]   官方解校验: 报出obj=35954.0 复算obj=35954 违反行数=0/489 总违约=0
+, fathomed 0 nodes and fixed 0 variables
+Cbc0035I Maximum depth 3, 0 variables fixed on reduced cost
+Total time (CPU seconds):       66.17   (Wallclock seconds):       66.17
+
+Coin0001I At line 1 NAME          neos-1516309
+Coin0001I At line 2 ROWS
+Coin0001I At line 493 COLUMNS
+Coin0001I At line 35396 RHS
+Coin0001I At line 35886 BOUNDS
+Coin0001I At line 40387 ENDATA
+Coin0002I Problem neos-1516309 has 489 rows, 4500 columns and 30400 elements
+Coin0008I neos-1516309 read with 0 errors
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 480 (-9) rows, 4200 (-300) columns and 28900 (-1500) elements
+Clp1000I sum of infeasibilities 1.37908e-05 - average 2.87308e-08, 3102 fixed columns
+Coin0506I Presolve 303 (-177) rows, 1082 (-3118) columns and 7790 (-21110) elements
+Clp0006I 0  Obj 33443.182 Dual inf 1.569533e+08 (1082)
+Clp0029I End of values pass after 1082 iterations
+Clp0014I Perturbing problem by 0.001% of 1.0231048 - largest nonzero change 2.7465099e-05 ( 0.0013732549%) - largest zero change 2.5735924e-05
+Clp0000I Optimal - objective value 33432.333
+Clp0000I Optimal - objective value 33432.333
+Coin0511I After Postsolve, objective 33432.333, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 33432.333 Dual inf 200150 (400)
+Clp0014I Perturbing problem by 0.001% of 1.0025641 - largest nonzero change 2.9635409e-05 ( 0.0014817705%) - largest zero change 2.8834042e-05
+Clp0000I Optimal - objective value 33432.333
+Clp0000I Optimal - objective value 33432.333
+Clp0000I Optimal - objective value 33432.333
+Coin0511I After Postsolve, objective 33432.333, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 33432.33333 - 0 iterations time 0.292, Presolve 0.01, Idiot 0.28
+
+Starting MIP optimization
+Cgl0004I processed model has 480 rows, 4200 columns (4200 integer (4200 of which binary)) and 28900 elements
+Coin3009W Conflict graph built in 0.011 seconds, density: 0.382%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty: 439 orbits (84 useful covering 4200 variables), 294 generators, group size: inf - sparse size 109162 - took 1.201 seconds
+Cbc0038I Initial state - 30 integers unsatisfied sum - 13.5
+Cbc0038I Pass   1: suminf.    8.00000 (19) obj. 36495.9 iterations 106
+Cbc0038I Pass   2: suminf.    5.50000 (11) obj. 38606.5 iterations 11
+Cbc0038I Pass   3: suminf.    5.50000 (11) obj. 38606.5 iterations 2
+Cbc0038I Pass   4: suminf.    0.50000 (1) obj. 40964 iterations 18
+Cbc0038I Solution found of 39124
+Cbc0038I Rounding solution of 38324 is better than previous of 39124
+
+Cbc0038I Before mini branch and bound, 4148 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 480 rows 4200 columns, reduced to 77 rows 49 columns
+Cbc0038I Mini branch and bound improved solution from 38324 to 36384 (1.37 seconds)
+Cbc0038I Round again with cutoff of 36087.9
+Cbc0038I Pass   5: suminf.    8.12673 (22) obj. 36087.9 iterations 11
+Cbc0038I Pass   6: suminf.    4.25349 (12) obj. 36087.9 iterations 14
+Cbc0038I Pass   7: suminf.    3.27057 (12) obj. 36087.9 iterations 19
+Cbc0038I Pass   8: suminf.    2.19769 (7) obj. 36087.9 iterations 2
+Cbc0038I Pass   9: suminf.    2.19769 (7) obj. 36087.9 iterations 11
+Cbc0038I Pass  10: suminf.    3.07845 (8) obj. 36087.9 iterations 19
+Cbc0038I Pass  11: suminf.    2.33333 (7) obj. 35857.3 iterations 25
+Cbc0038I Pass  12: suminf.    2.19769 (7) obj. 36087.9 iterations 17
+Cbc0038I Pass  13: suminf.    5.61956 (19) obj. 36087.9 iterations 117
+Cbc0038I Pass  14: suminf.    4.66828 (14) obj. 36087.9 iterations 56
+Cbc0038I Pass  15: suminf.    2.56152 (8) obj. 36087.9 iterations 3
+Cbc0038I Pass  16: suminf.    2.24475 (7) obj. 36087.9 iterations 5
+Cbc0038I Pass  17: suminf.    3.99831 (8) obj. 36087.9 iterations 15
+Cbc0038I Pass  18: suminf.    3.00169 (8) obj. 36087.9 iterations 6
+Cbc0038I Pass  19: suminf.    2.33333 (7) obj. 35307.3 iterations 29
+Cbc0038I Pass  20: suminf.    2.00000 (4) obj. 35874 iterations 2
+Cbc0038I Pass  21: suminf.    1.52459 (4) obj. 36087.9 iterations 9
+Cbc0038I Pass  22: suminf.    0.13514 (7) obj. 36087.9 iterations 24
+Cbc0038I Pass  23: suminf.    0.13514 (7) obj. 36087.9 iterations 0
+Cbc0038I Pass  24: suminf.    2.50000 (5) obj. 35754 iterations 29
+Cbc0038I Pass  25: suminf.    2.50000 (5) obj. 35754 iterations 5
+Cbc0038I Pass  26: suminf.    2.12053 (5) obj. 36087.9 iterations 16
+Cbc0038I Pass  27: suminf.    2.12053 (5) obj. 36087.9 iterations 10
+Cbc0038I Pass  28: suminf.    2.50000 (5) obj. 35754 iterations 32
+Cbc0038I Pass  29: suminf.    2.02373 (7) obj. 36087.9 iterations 29
+Cbc0038I Pass  30: suminf.    2.02373 (7) obj. 36087.9 iterations 3
+Cbc0038I Pass  31: suminf.    3.45249 (7) obj. 36087.9 iterations 17
+Cbc0038I Pass  32: suminf.    2.27624 (7) obj. 36087.9 iterations 14
+Cbc0038I Pass  33: suminf.    2.02373 (7) obj. 36087.9 iterations 11
+Cbc0038I Pass  34: suminf.    2.02373 (7) obj. 36087.9 iterations 5
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 4093 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 480 rows 4200 columns, reduced to 101 rows 77 columns
+Cbc0038I Mini branch and bound improved solution from 36384 to 35954 (1.51 seconds)
+Cbc0038I Round again with cutoff of 35448.9
+Cbc0038I Reduced cost fixing fixed 100 variables on major pass 3
+Cbc0038I Pass  34: suminf.    7.90473 (22) obj. 35448.9 iterations 2
+Cbc0038I Pass  35: suminf.    4.52330 (10) obj. 35448.9 iterations 26
+Cbc0038I Pass  36: suminf.    3.69474 (8) obj. 35448.9 iterations 8
+Cbc0038I Pass  37: suminf.    3.55993 (11) obj. 35448.9 iterations 26
+Cbc0038I Pass  38: suminf.    4.67720 (11) obj. 35448.9 iterations 13
+Cbc0038I Pass  39: suminf.    4.66082 (11) obj. 35448.9 iterations 3
+Cbc0038I Pass  40: suminf.    3.19289 (8) obj. 35448.9 iterations 19
+Cbc0038I Pass  41: suminf.    2.98436 (11) obj. 3[09:45:17]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=35954.0 解=有
+[09:45:17]   neos-1516309 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:45:47]   neos-1516309 周期4 lam=2.31e+05 viol=0 best_feas=35954.0 翻转=0.0M elapsed=30s
+[09:47:53]   neos-1516309 周期6 lam=1.16e+05 viol=0.133 best_feas=35954.0 翻转=0.0M elapsed=156s
+[09:49:50]   neos-1516309 周期7 lam=1.16e+05 viol=1.27 best_feas=35954.0 翻转=0.0M elapsed=273s
+[09:50:17]   neos-1516309 周期8 lam=1.16e+05 viol=0.267 best_feas=35954.0 翻转=0.0M elapsed=300s
+[09:50:17]   [done] neos-1516309: 可行解 obj=35954 best_known=35954.0 gap=0.000% flips=0.0M wall=300s
+[09:50:17] ── ab71-20-100: 解析 ab71-20-100.mps
+[09:50:18]   n=6689 (raw 6689) m=6380 nnz=41961 parse=0.4s obj_const=0 minimize=True cmax=4.154e+09
+[09:50:18]   LP松弛: obj=0 取整初值=有 耗时=0.1s
+[09:50:18]   官方解校验: 报出obj=-10420305975.0 复算obj=-1.04203e+10 违反行数=0/6380 总违约=0
+5448.9 iterations 9
+Cbc0038I Pass  42: suminf.    4.95923 (11) obj. 35448.9 iterations 15
+Cbc0038I Pass  43: suminf.    4.74725 (12) obj. 35448.9 iterations 12
+Cbc0038I Pass  44: suminf.    3.78196 (8) obj. 35448.9 iterations 16
+Cbc0038I Pass  45: suminf.    3.78196 (8) obj. 35448.9 iterations 0
+Cbc0038I Pass  46: suminf.    3.27481 (8) obj. 35448.9 iterations 17
+Cbc0038I Pass  47: suminf.    3.17533 (9) obj. 35448.9 iterations 14
+Cbc0038I Pass  48: suminf.    3.04125 (11) obj. 35448.9 iterations 4
+Cbc0038I Pass  49: suminf.    3.04125 (11) obj. 35448.9 iterations 13
+Cbc0038I Pass  50: suminf.    5.42522 (12) obj. 35448.9 iterations 22
+Cbc0038I Pass  51: suminf.    5.10439 (12) obj. 35448.9 iterations 1
+Cbc0038I Pass  52: suminf.    4.33333 (14) obj. 35112.3 iterations 28
+Cbc0038I Pass  53: suminf.    3.21267 (14) obj. 35448.9 iterations 18
+Cbc0038I Pass  54: suminf.    3.21267 (14) obj. 35448.9 iterations 0
+Cbc0038I Pass  55: suminf.    6.39189 (14) obj. 35448.9 iterations 22
+Cbc0038I Pass  56: suminf.    2.78152 (8) obj. 35448.9 iterations 18
+Cbc0038I Pass  57: suminf.    2.27655 (7) obj. 35448.9 iterations 10
+Cbc0038I Pass  58: suminf.    2.78152 (8) obj. 35448.9 iterations 15
+Cbc0038I Pass  59: suminf.    7.38305 (23) obj. 35448.9 iterations 127
+Cbc0038I Pass  60: suminf.    6.40172 (18) obj. 35448.9 iterations 53
+Cbc0038I Pass  61: suminf.    4.32808 (12) obj. 35448.9 iterations 2
+Cbc0038I Pass  62: suminf.    3.96795 (12) obj. 35448.9 iterations 12
+Cbc0038I Pass  63: suminf.    3.96795 (12) obj. 35448.9 iterations 1
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 4091 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 480 rows 4200 columns, reduced to 105 rows 76 columns
+Cbc0038I Mini branch and bound did not improve solution (1.65 seconds)
+Cbc0038I After 1.65 seconds - Feasibility pump exiting with objective of 35954 - took 0.34 seconds
+Cbc0012I Integer solution of 35954 found by feasibility pump after 0 iterations and 0 nodes (1.65 seconds)
+Cbc0038I Full problem 480 rows 4200 columns, reduced to 57 rows 34 columns
+Cbc0031I 7 added rows had average density of 341.14286
+Cbc0013I At root node, 9 cuts changed objective from 33432.333 to 35954 in 2 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.034 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 7 row cuts average 464.3 elements, 0 column cuts (0 active)  in 0.004 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.004 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.005 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.000 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 9 row cuts average 377.8 elements, 0 column cuts (0 active)  in 0.009 seconds - new frequency is -100
+Cbc0014I Cut generator 8 (ZeroHalf) - 7 row cuts average 410.4 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is 1
+Cbc0045I Orbital branching succeeded 0 times - average extra   0.000, fixing (3, 334.000)
+Cbc0001I Search completed - best objective 35954, took 30 iterations and 0 nodes (1.77 seconds)
+Cbc0035I Maximum depth 0, 1250 variables fixed on reduced cost
+Total time (CPU seconds):       1.79   (Wallclock seconds):       1.79
+
+Coin0001I At line 1 NAME          ab71-20-100
+Coin0001I At line 2 ROWS
+Coin0001I At line 6384 COLUMNS
+Coin0001I At line 54603 RHS
+Coin0001I At line 54729 BOUNDS
+Coin0001I At line 61419 ENDATA
+Coin0002I Problem ab71-20-100 has 6380 rows, 6689 columns and 41961 elements
+Coin0008I ab71-20-100 read with 0 errors
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 6374 (-6) rows, 6687 (-2) columns and 41955 (-6) elements
+Clp0030I 30 infeas 0.00023882239, obj -1.0879617e+10 - mu 2.1502391e-13, its 105, 1004 interior
+Clp1000I sum of infeasibilities 0.000109524 - average 1.71667e-08, 5654 fixed columns
+Coin0506I Presolve 801 (-5579) rows, 899 (-5790) columns and 3281 (-38680) elements
+Clp0006I 0  Obj -1.0879596e+10 Primal inf 4.9397181e-05 (27) Dual inf 2.7402978e+14 (695)
+Clp0029I End of values pass after 899 iterations
+Clp0014I Perturbing problem by 0.001% of 1.0000001 - largest nonzero change 2.2459183e-05 ( 0.0011229592%) - largest zero change 2.9976734e-05
+Clp0000I Optimal - objective value -1.0887479e+10
+Clp0000I Optimal - objective value -1.0887479e+10
+Coin0511I After Postsolve, objective -1.0887479e+10, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj -1.0887479e+10 Dual inf 1.3658041e+10 (235)
+Clp0014I Perturbing problem by 0.001% of 1 - largest nonzero change 2.4432558e-05 ( 0.0014234546%) - largest zero change 2.9996244e-05
+Clp0000I Optimal - objective value -1.088777e+10
+Clp0000I Optimal - objective value -1.088777e+10
+Clp0000I Optimal - objective value -1.088777e+10
+Clp0032I Optimal objective -1.088776966e+10 - 0 iterations time 0.822, Idiot 0.78
+
+Starting MIP optimization
+Cgl0003I 0 fixed, 0 tightened bounds, 1307 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 403 tightened bounds, 410 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 118 tightened bounds, 101 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 65 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 55 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 43 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 35 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 22 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 19 strengthened rows, 0 substitutions
+Cgl0004I processed model has 5643 rows, 6166 columns (6166 integer (6166 of which binary)) and 40411 elements
+Coin3009W Conflict graph built in 0.269 seconds, density: 3.587%
+Cgl0015I Clique Strengthening extended 1733 cliques, 1917 were dominated
+Cbc0045I Nauty: 18675 orbits (568 useful covering 1793 variables), 624 generators, group size: 6.92254e+277 - sparse size 165052 - took 23.268 seconds
+Cbc0038I Initial state - 201 integers unsatisfied sum - 29.1038
+Cbc0038I Solution found of -1.78003e+09
+Cbc0038I Before mini branch and bound, 5965 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 5459 rows 6166 columns, reduced to 253 rows 198 columns
+Cbc0038I Mini branch and bound improved solution from -1.78003e+09 to -9.20921e+09 (29.66 seconds)
+Cbc0038I Round again with cutoff of -9.36592e+09
+Cbc0038I Pass   1: (30.41 seconds) suminf.    6.44462 (95) obj. -9.36592e+09 iterations 1593
+Cbc0038I Pass   2: (30.59 seconds) suminf.    7.14877 (57) obj. -9.36592e+09 iterations 461
+Cbc0038I Pass   3: (30.75 seconds) suminf.    4.46619 (73) obj. -9.36592e+09 iterations 445
+Cbc0038I Pass   4: (30.90 seconds) suminf.    5.34731 (40) obj. -9.36592e+09 iterations 375
+Cbc0038I Pass   5: (31.02 seconds) suminf.    4.19406 (68) obj. -9.36592e+09 iterations 339
+Cbc0038I Pass   6: (31.12 seconds) suminf.    4.50901 (63) obj. -9.36592e+09 iterations 378
+Cbc0038I Pass   7: (31.24 seconds) suminf.    3.99789 (52) obj. -9.36592e+09 iterations 346
+Cbc0038I Pass   8: (31.36 seconds) suminf.    4.47227 (39) obj. -9.36592e+09 iterations 411
+Cbc0038I Pass   9: (31.56 seconds) suminf.   10.76401 (103) obj. -9.36592e+09 iterations 647
+Cbc0038I Pass  10: (31.83 seconds) suminf.    4.67415 (50) obj. -9.36592e+09 iterations 821
+Cbc0038I Pass  11: (32.00 seconds) suminf.    5.18534 (23) obj. -9.36592e+09 iterations 543
+Cbc0038I Pass  12: (32.10 seconds) suminf.    4.39910 (43) obj. -9.36592e+09 iterations 235
+Cbc0038I Pass  13: (32.20 seconds) suminf.    5.99149 (32) obj. -9.36592e+09 iterations 349
+Cbc0038I Pass  14: (32.27 seconds) suminf.    4.77594 (56) obj. -9.36592e+09 iterations 220
+Cbc0038I Pass  15: (32.46 seconds) suminf.    4.53425 (17) obj. -9.36592e+09 iterations 523
+Cbc0038I Pass  16: (32.55 seconds) suminf.    4.35947 (27) obj. -9.36592e+09 iterations 248
+Cbc0038I Pass  17: (32.63 seconds) suminf.    5.30375 (42) obj. -9.36592e+09 iterations 232
+Cbc0038I Pass  18: (32.74 seconds) suminf.    3.93177 (85) obj. -9.36592e+09 iterations 380
+Cbc0038I Pass  19: (32.82 seconds) suminf.    3.79641 (93) obj. -9.36592e+09 iterations 165
+Cbc0038I Pass  20: (32.93 seconds) suminf.    5.51797 (23) obj. -9.36592e+09 iterations 283
+Cbc0038I Pass  21: (32.99 seconds) suminf.    4.82068 (65) obj. -9.36592e+09 iterations 134
+Cbc0038I Pass  22: (33.21 seconds) suminf.    6.09946 (38) obj. -9.36592e+09 iterations 576
+Cbc0038I Pass  23: (33.29 seconds) suminf.    4.63385 (61) obj. -9.36592e+09 iterations 192
+Cbc0038I Pass  24: (33.38 seconds) suminf.    5.35229 (54) obj. -9.36592e+09 iterations 291
+Cbc0038I Pass  25: (33.60 seconds) suminf.    4.22948 (68) obj. -9.36592e+09 iterations 424
+Cbc0038I Pass  26: (33.69 seconds) suminf.    4.02578 (68) obj. -9.36592e+09 iterations 222
+Cbc0038I Pass  27: (33.80 seconds) suminf.    3.09888 (90) obj. -9.36592e+09 iterations 245
+Cbc0038I Pass  28: (33.97 seconds) suminf.    5.16292 (63) obj. -9.36592e+09 iterations 407
+Cbc0038I Pass  29: (34.08 seconds) suminf.    3.98921 (77) obj. -9.36592e+09 iterations 267
+Cbc0038I Pass  30: (34.31 seconds) suminf.    6.05912 (66) obj. -9.36592e+09 iterations 589
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 5588 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 5459 rows 6166 columns, reduced to 616 rows 572 columns
+Cbc0038I Mini branch and bound improved solution from -9.20921e+09 to -9.73635e+09 (42.72 seconds)
+Cbc0038I Round again with cutoff of -9.94433e+09
+Cbc0038I Reduced cost fixing fixed 4 variables on major pass 3
+Cbc0038I Pass  30: (42.89 seconds) suminf.    8.16038 (101) obj. -9.94433e+09 iterations 295
+Cbc0038I Pass  31: (43.10 seconds) suminf.    9.23257 (76) obj. -9.94433e+09 iterations 648
+Cbc0038I Pass  32: (43.24 seconds) suminf.    8.11584 (111) obj. -9.94433e+09 iterations 365
+Cbc0038I Pass  33: (43.44 seconds) suminf.    9.36044 (112) obj. -9.94433e+09 iterations 595
+Cbc0038I Pass  34: (43.56 seconds) suminf.    8.44470 (84) obj. -9.94433e+09 iterations 374
+Cbc0038I Pass  35: (43.78 seconds) suminf.    9.05039 (56) obj. -9.94433e+09 iterations 542
+Cbc0038I Pass  36: (43.93 seconds) suminf.    8.17845 (102) obj. -9.94433e+09 iterations 285
+Cbc0038I Pass  37: (44.38 seconds) suminf.    8.22899 (101) obj. -9.94433e+09 iterations 418
+Cbc0038I Pass  38: (44.62 seconds) suminf.    7.28397 (106) obj. -9.94433e+09 iterations 376
+Cbc0038I Pass  39: (44.72 seconds) suminf.    6.80659 (97) obj. -9.94433e+09 iterations 152
+Cbc0038I Pass  40: (45.09 seconds) suminf.    7.53642 (94) obj. -9.94433e+09 iterations 590
+Cbc0038I Pass  41: (45.39 seconds) suminf.    6.48242 (95) obj. -9.94433e+09 iterations 401
+Cbc0038I Pass  42: (45.53 seconds) suminf.    7.99349 (111) obj. -9.94433e+09 iterations 449
+Cbc0038I Pass  43: (45.76 seconds) suminf.    5.99485 (99) obj. -9.94433e+09 iterations 586
+Cbc0038I Pass  44: (45.95 seconds) suminf.    6.73863 (84) obj. -9.94433e+09 iterations 453
+Cbc0038I Pass  45: (46.06 seconds) suminf.    6.18057 (118) obj. -9.94433e+09 iterations 317
+Cbc0038I Pass  46: (46.14 seconds) suminf.    5.99956 (109) obj. -9.94433e+09 iterations 209
+Cbc0038I Pass  47: (46.20 seconds) suminf.    5.69867 (117) obj. -9.94433e+09 iterations 88
+Cbc0038I Pass  48: (46.26 seconds) suminf.    5.58269 (131) obj. -9.94433e+09 iterations 180
+Cbc0038I Pass  49: (46.70 seconds) suminf.    9.28005 (128) obj. -9.94433e+09 iterations 1103
+Cbc0038I Pass  50: (46.85 seconds) suminf.    8.20223 (97) obj. -9.94433e+09 iterations 469
+Cbc0038I Pass  51: (47.01 seconds) suminf.    6.75437 (124) obj. -9.94433e+09 iterations 312
+Cbc0038I Pass  52: (47.21 seconds) suminf.    9.24072 (118) obj. -9.94433e+09 iterations 447
+Cbc0038I Pass  53: (47.41 seconds) suminf.    6.96357 (125) obj. -9.94433e+09 iterations 361
+Cbc0038I Pass  54: (47.77 seconds) suminf.   13.54382 (108) obj. -9.94433e+09 iterations 835
+Cbc0038I Pass  55: (48.19 seconds) suminf.    8.10013 (95) obj. -9.94433e+09 iterations 882
+Cbc0038I Pass  56: (48.44 seconds) suminf.    9.11589 (121) obj. -9.94433e+09 iterations 649
+Cbc0038I Pass  57: (48.60 seconds) suminf.    8.28913 (91) obj. -9.94433e+09 iterations 319
+Cbc0038I Pass  58: (48.75 seconds) suminf.   10.24503 (95) obj. -9.94433e+09 iterations 395
+Cbc0038I Pass  59: (49.00 seconds) suminf.    8.50508 (104) obj. -9.94433e+09 iterations 440
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 5522 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 5459 rows 6166 columns, reduced to 675 rows 640 columns
+Cbc0038I Mini branch and bound improved solution from -9.73635e+09 to -9.89761e+09 (56.60 seconds)
+Cbc0038I Round again with cutoff of -1.01939e+10
+Cbc0038I Reduced cost fixing fixed 69 variables on major pass 4
+Cbc0038I Pass  59: (56.78 seconds) suminf.    9.88216 (123) obj. -1.01939e+10 iterations 181
+Cbc0038I Pass  60: (57.10 seconds) suminf.   11.07630 (47) obj. -1.01939e+10 iterations 805
+Cbc0038I Pass  61: (57.30 seconds) suminf.    9.29804 (136) obj. -1.01939e+10 iterations 548
+Cbc0038I Pass  62: (57.49 seconds[09:51:20]   CBC基线(60s): status=OptimizationStatus.FEASIBLE obj=-9897609181.0 解=有
+[09:51:20]   ab71-20-100 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:52:45]   ab71-20-100 周期4 lam=2.6e+11 viol=0 best_feas=-9897609181.0 翻转=0.0M elapsed=85s
+[09:55:00]   ab71-20-100 周期8 lam=4.15e+10 viol=0 best_feas=-9968341181.0 翻转=0.0M elapsed=220s
+[09:56:20]   [done] ab71-20-100: 可行解 obj=-9.97554e+09 best_known=-10420305975.0 gap=4.268% flips=0.0M wall=300s
+[09:56:20] ===== 全部完成，结果写入 D:\玻色\tests\miplib_easy\results.md =====
+[09:56:20]   {"name": "mod010", "n": 2655, "m": 146, "nnz": 11203, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": 6548.0, "sol_obj": 6548.0, "obj": 6548.0, "best_known": 6548.0, "gap_pct": 0.0, "flips": 0, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "cap6000", "n": 6000, "m": 2176, "nnz": 48243, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": -2451265.0, "sol_obj": -2451377.0, "obj": -2451265.0, "best_known": -2451377.0, "gap_pct": 0.0045688606852393576, "flips": 789368, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 432.0, "sol_obj": 339.9999999983871, "obj": 432.0, "best_known": 339.9999999983871, "gap_pct": 27.058823530014497, "flips": 0, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "neos-1516309", "n": 4500, "m": 489, "nnz": 30400, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": 35954.0, "sol_obj": 35954.0, "obj": 35954.0, "best_known": 35954.0, "gap_pct": 0.0, "flips": 2661, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "ab71-20-100", "n": 6689, "m": 6380, "nnz": 41961, "lp": 0.0, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": -9897609181.0, "sol_obj": -10420305975.0, "obj": -9975541214.0, "best_known": -10420305975.0, "gap_pct": 4.268250491560062, "flips": 20319, "wall_s": 300, "repair_ok": true}
+) suminf.   10.45095 (125) obj. -1.01939e+10 iterations 565
+Cbc0038I Pass  63: (57.66 seconds) suminf.    8.90283 (119) obj. -1.01939e+10 iterations 421
+Cbc0038I Pass  64: (57.83 seconds) suminf.    9.99729 (111) obj. -1.01939e+10 iterations 383
+Cbc0038I Pass  65: (57.96 seconds) suminf.    9.33739 (115) obj. -1.01939e+10 iterations 305
+Cbc0038I Pass  66: (58.12 seconds) suminf.    9.58249 (136) obj. -1.01939e+10 iterations 439
+Cbc0038I Pass  67: (58.24 seconds) suminf.    8.67772 (132) obj. -1.01939e+10 iterations 330
+Cbc0038I Pass  68: (58.31 seconds) suminf.    8.42484 (150) obj. -1.01939e+10 iterations 139
+Cbc0038I Pass  69: (58.53 seconds) suminf.    8.37330 (108) obj. -1.01939e+10 iterations 637
+Cbc0038I Pass  70: (58.73 seconds) suminf.    6.92228 (138) obj. -1.01939e+10 iterations 615
+Cbc0038I Pass  71: (58.81 seconds) suminf.    6.04522 (134) obj. -1.01939e+10 iterations 316
+Cbc0038I Pass  72: (58.93 seconds) suminf.    5.69095 (156) obj. -1.01939e+10 iterations 371
+Cbc0038I Pass  73: (59.26 seconds) suminf.    7.56964 (110) obj. -1.01939e+10 iterations 936
+Cbc0038I Pass  74: (59.45 seconds) suminf.    6.01262 (111) obj. -1.01939e+10 iterations 510
+Cbc0038I Pass  75: (59.64 seconds) suminf.    5.89176 (66) obj. -1.01939e+10 iterations 595
+Cbc0038I Pass  76: (59.77 seconds) suminf.    5.19073 (118) obj. -1.01939e+10 iterations 419
+Cbc0038I Pass  77: (59.91 seconds) suminf.    4.76608 (130) obj. -1.01939e+10 iterations 360
+Cbc0038I Pass  78: (60.14 seconds) suminf.    9.30874 (131) obj. -1.01939e+10 iterations 647
+Cbc0038I No solution found this major pass
+Cbc0038I After 60.14 seconds - Feasibility pump exiting with objective of -9.89761e+09 - took 31.56 seconds
+Cbc0012I Integer solution of -9.8976092e+09 found by feasibility pump after 0 iterations and 0 nodes (60.15 seconds)
+Cbc0020I Exiting on maximum time
+Cbc0005I Partial search - best objective -9.8976092e+09 (best possible -1.0776258e+10), took 0 iterations and 0 nodes (60.16 seconds)
+Cbc0035I Maximum depth 0, 4 variables fixed on reduced cost
+Total time (CPU seconds):       60.37   (Wallclock seconds):       60.38
+

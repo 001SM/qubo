@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 280, in <module>
+    main()
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 235, in main
+    log(f"  [汇总] {n}: SA最优={val:.8g} 纸面={bk}({bk_tag}) "
+  File "D:\玻色\tests\miplib_hard\miplib_sa_test.py", line 69, in log
+    print(line, flush=True)
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2714' in position 83: illegal multibyte sequence

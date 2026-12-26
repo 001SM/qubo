@@ -1,0 +1,17 @@
+{
+ "updated": "2026-09-12T09:21:40.967405",
+ "instance": "ds",
+ "phase": "anneal",
+ "flips": 48041,
+ "elapsed_s": 285.8,
+ "best_feasible_obj": null,
+ "total_viol": 8780.0,
+ "lambda": 8260.0,
+ "T": 0.0009851695650807076,
+ "done": [
+  "s1234",
+  "reblock354",
+  "pythago7824",
+  "neos-4954274-beardy"
+ ]
+}

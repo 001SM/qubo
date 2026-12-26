@@ -1,0 +1,14 @@
+{
+ "updated": "2026-09-12T12:12:50.651338",
+ "elapsed_s": 2426,
+ "tasks_done": 18,
+ "tasks_total": 18,
+ "per_instance": {
+  "f2000": null,
+  "t1722": 135613.0,
+  "pb-gfrd-pnc": null,
+  "ex1010-pi": 243.0,
+  "d20200": 12376.0,
+  "ramos3": 261.0
+ }
+}

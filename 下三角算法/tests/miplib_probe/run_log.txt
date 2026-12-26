@@ -1,0 +1,54 @@
+[09:44:35] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=60s/实例, instances=['qap10']） =====
+[09:44:35] ── qap10: 解析 qap10.mps
+[09:44:36]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.0s obj_const=0 minimize=True cmax=100
+[09:44:36]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:44:36]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[09:44:48]   CBC基线(10s): status=OptimizationStatus.FEASIBLE obj=500.0 解=有
+[09:44:48]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:45:31]   qap10 周期4 lam=6.25e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=44s
+[09:45:48]   [done] qap10: 可行解 obj=340 best_known=339.9999999983871 gap=0.000% flips=0.0M wall=60s
+[09:45:48] ===== 全部完成，结果写入 D:\玻色\tests\miplib_probe\results.md =====
+[09:45:48]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 500.0, "sol_obj": 339.9999999983871, "obj": 340.0, "best_known": 339.9999999983871, "gap_pct": 4.743750490482994e-10, "flips": 0, "wall_s": 60, "repair_ok": true}
+[09:46:22] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=60s/实例, instances=['qap10']） =====
+[09:46:22] ── qap10: 解析 qap10.mps
+[09:46:22]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.1s obj_const=0 minimize=True cmax=100
+[09:46:22]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:46:22]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[09:46:37]   CBC基线(10s): status=OptimizationStatus.FEASIBLE obj=500.0 解=有
+[09:46:37]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:47:23]   qap10 周期4 lam=100 viol=0 best_feas=340.0 翻转=0.0M elapsed=46s
+[09:47:37]   [done] qap10: 可行解 obj=340 best_known=339.9999999983871 gap=0.000% flips=0.0M wall=60s
+[09:47:37] ===== 全部完成，结果写入 D:\玻色\tests\miplib_probe\results.md =====
+[09:47:37]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 500.0, "sol_obj": 339.9999999983871, "obj": 340.0, "best_known": 339.9999999983871, "gap_pct": 4.743750490482994e-10, "flips": 12153, "wall_s": 60, "repair_ok": true}
+[10:00:26] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=90s/实例, instances=['qap10']） =====
+[10:00:26] ── qap10: 解析 qap10.mps
+[10:00:27]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.5s obj_const=0 minimize=True cmax=100
+[10:00:27]   LP松弛: FAIL 取整初值=无 耗时=0.1s
+[10:00:27]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[10:00:53]   CBC基线(10s): status=OptimizationStatus.FEASIBLE obj=500.0 解=有
+[10:00:53]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[10:02:09]   qap10 周期3 lam_scale=10 T0=400 viol=82 best=340.0 stall=3 翻转=0.0M elapsed=77s
+[10:02:23]   qap10 周期4 lam_scale=10 T0=500 viol=0 best=340.0 stall=4 翻转=0.0M elapsed=90s
+[10:02:23]   [done] qap10: 可行解 obj=340 best_known=339.9999999983871 gap=0.000% flips=0.0M wall=90s
+[10:02:23] ===== 全部完成，结果写入 D:\玻色\tests\miplib_probe\results.md =====
+[10:02:23]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 500.0, "sol_obj": 339.9999999983871, "obj": 340.0, "best_known": 339.9999999983871, "gap_pct": 4.743750490482994e-10, "flips": 11452, "wall_s": 90, "repair_ok": true}
+[10:58:24] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=300s/实例, instances=['t1722']） =====
+[10:58:24] ── t1722: 解析 t1722.mps
+[10:58:25]   n=36630 (raw 36630) m=338 nnz=133096 parse=0.6s obj_const=0 minimize=True cmax=4032
+[10:58:27]   LP松弛: obj=98815.4 取整初值=有 耗时=2.2s
+[10:58:27]   官方解校验: 无 .sol 文件
+[10:59:14] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=420s/实例, instances=['t1722']） =====
+[10:59:14] ── t1722: 解析 t1722.mps
+[10:59:15]   n=36630 (raw 36630) m=338 nnz=133096 parse=0.5s obj_const=0 minimize=True cmax=4032
+[10:59:16]   LP松弛: obj=98815.4 取整初值=有 耗时=1.7s
+[10:59:16]   官方解校验: 无 .sol 文件
+[10:59:47]   CBC基线(30s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[11:02:56]   t1722 WalkSAT修复: 可行=False 最好viol=41 耗时=189.0s
+[11:03:47]   t1722 周期1 lam_scale=10 T0=2.02e+03 viol=26 best=None stall=1 翻转=0.0M elapsed=240s
+[11:04:48]   t1722 周期2 lam_scale=100 T0=6.05e+03 viol=25 best=None stall=2 翻转=0.0M elapsed=301s
+[11:05:37]   t1722 周期3 lam_scale=1e+03 T0=8.06e+03 viol=25 best=None stall=3 翻转=0.0M elapsed=350s
+[11:06:26]   t1722 周期4 lam_scale=1e+04 T0=1.01e+04 viol=25 best=None stall=4 翻转=0.0M elapsed=399s
+[11:06:47]   t1722 周期5 lam_scale=1e+05 T0=1.21e+04 viol=25 best=None stall=5 翻转=0.1M elapsed=420s
+[11:06:47]   [done] t1722: 未找到可行解 wall=420s
+[11:06:47] ===== 全部完成，结果写入 D:\玻色\tests\miplib_probe\results.md =====
+[11:06:47]   {"name": "t1722", "n": 36630, "m": 338, "nnz": 133096, "lp": 98815.40761087398, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "sol_obj": null, "obj": null, "best_known": null, "gap_pct": null, "flips": 59482, "wall_s": 420, "repair_ok": false}

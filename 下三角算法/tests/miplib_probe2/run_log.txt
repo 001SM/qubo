@@ -1,0 +1,10 @@
+[15:21:30] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=150s/实例, instances=['eil33-2']） =====
+[15:21:30] ── eil33-2: 解析 eil33-2.mps
+[15:21:30]   n=4516 (raw 4516) m=32 nnz=44243 parse=0.1s obj_const=0 minimize=True cmax=413.3
+[15:21:30]   LP松弛: obj=811.279 取整初值=有 耗时=0.1s
+[15:21:30]   官方解校验: 无 .sol 文件
+[15:22:01]   CBC基线(30s): status=OptimizationStatus.FEASIBLE obj=987.6741330000001 解=有
+[15:22:01]   eil33-2 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[15:22:39]   eil33-2 周期4 lam_scale=1 T0=1.03e+03 viol=0 best=987.674133 stall=4 翻转=0.0M elapsed=38s
+[15:23:18]   eil33-2 周期8 lam_scale=1 T0=1.65e+03 viol=0 best=987.674133 stall=8 翻转=0.0M elapsed=76s
+[15:23:54]   eil33-2 周期12 lam_scale=1 T0=1.65e+03 viol=0 best=987.674133 stall=12 翻转=0.0M elapsed=113s

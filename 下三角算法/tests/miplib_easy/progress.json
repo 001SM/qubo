@@ -1,0 +1,17 @@
+{
+ "updated": "2026-09-12T09:56:20.251694",
+ "instance": "ab71-20-100",
+ "phase": "anneal",
+ "flips": 20317,
+ "elapsed_s": 299.9,
+ "best_feasible_obj": -9975541214.0,
+ "total_viol": 0.0,
+ "lambda": 41535677820.0,
+ "T": 9931190.262274735,
+ "done": [
+  "mod010",
+  "cap6000",
+  "qap10",
+  "neos-1516309"
+ ]
+}

@@ -1,0 +1,10 @@
+[PASS] at_most_one 零罚=={|x|<=1}  总变量=4, 辅助=0
+[PASS] at_least_one 零罚=={|x|>=1}  总变量=7, 辅助=3
+[PASS] at_least_one 辅助变量数==n-1  总变量=7（应为 4+3=7）
+[PASS] equals_one 零罚=={|x|==1}（回归）  总变量=4, 辅助=0
+[PASS] linear le 2x0+3x1<=5 零罚==可行  总变量=5, 辅助=3
+[PASS] linear ge 2x0+3x1>=4 零罚==可行  总变量=5, 辅助=3
+[PASS] linear eq 2x0+3x1==5 零罚==可行  总变量=2, 辅助=0
+[PASS] n_vars 缺失时抛错保护  
+
+===== 总计: 8 PASS / 0 FAIL =====

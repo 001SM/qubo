@@ -1,0 +1,32 @@
+chr12a    n=12  OPT=9552         复算OK 非对称=False 整数=True
+chr15a    n=15  OPT=9896         复算OK 非对称=False 整数=True
+chr20a    n=20  OPT=2192         复算OK 非对称=False 整数=True
+chr22a    n=22  OPT=6156         复算OK 非对称=False 整数=True
+chr25a    n=25  OPT=3796         复算OK 非对称=False 整数=True
+had12     n=12  OPT=1652         复算OK 非对称=False 整数=True
+had16     n=16  OPT=3720         复算OK 非对称=False 整数=True
+had18     n=18  OPT=5358         复算OK 非对称=False 整数=True
+esc16a    n=16  OPT=68           复算OK 非对称=False 整数=True
+esc16d    n=16  OPT=16           复算OK 非对称=False 整数=True
+esc16h    n=16  OPT=996          复算OK 非对称=False 整数=True
+els19     n=19  OPT=17212548     复算OK 非对称=False 整数=True
+rou12     n=12  OPT=235528       复算OK 非对称=False 整数=True
+scr12     n=12  OPT=31410        复算OK 非对称=False 整数=True
+scr15     n=15  OPT=51140        复算OK 非对称=False 整数=True
+tai12a    n=12  OPT=224416       复算OK 非对称=False 整数=True
+tai15a    n=15  OPT=388214       复算OK 非对称=False 整数=True
+tai17a    n=17  OPT=491812       复算OK 非对称=False 整数=True
+nug16a    n=16  OPT=1610         复算OK 非对称=False 整数=True
+nug17     n=17  OPT=1732         复算OK 非对称=False 整数=True
+nug21     n=21  OPT=2438         复算OK 非对称=False 整数=True
+nug28     n=28  OPT=5166         复算OK 非对称=False 整数=True
+bur26a    n=26  OPT=5426670      复算OK 非对称=True  整数=True
+bur26d    n=26  OPT=3821225      复算OK 非对称=True  整数=True
+kra30a    n=30  OPT=88900        复算OK 非对称=False 整数=True
+kra32     n=32  OPT=88700        复算OK 非对称=False 整数=True  (sln头值有误，采用页面值)
+ste36a    n=36  OPT=9526         复算OK 非对称=False 整数=True
+lipa20a   n=20  OPT=3683         复算OK 非对称=True  整数=True
+
+通过 28 / 28
+已写入 qap_opt.json：28 个
+n 范围： 12 ~ 36

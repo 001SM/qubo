@@ -1,0 +1,1251 @@
+[09:49:33] ===== 并行实验启动 jobs=6 cbc=300s sa_budget=1800s/副本 instances=['f2000', 't1722', 'pb-gfrd-pnc', 'ex1010-pi', 'd20200', 'ramos3'] =====
+[09:49:33]   参考值 f2000: =best= 1810.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 t1722: =best= 108953.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 pb-gfrd-pnc: =best= 8844.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 ex1010-pi: =best= 233.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 d20200: =best= 12237.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 ramos3: =best= 186.0（未证明最优，可尝试超越）
+[09:49:33] 任务池：CBC 6 个 + SA 6 个（每实例 1 副本）
+Coin0001I At line 1 NAME          pb-gfrd-pnc
+Coin0001I At line 2 ROWS
+Coin0001I At line 878 COLUMNS
+Coin0001I At line 58750 RHS
+Coin0001I At line 58915 BOUNDS
+Coin0001I At line 86804 ENDATA
+Coin0002I Problem pb-gfrd-pnc has 874 rows, 27888 columns and 60737 elements
+Coin0008I pb-gfrd-pnc read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0001I At line 1 NAME          ramos3
+Coin0001I At line 2 ROWS
+Coin0001I At line 2191 COLUMNS
+Coin0001I At line 37186 RHS
+Coin0001I At line 39374 BOUNDS
+Coin0001I At line 41562 ENDATA
+Coin0002I Problem ramos3 has 2187 rows, 2187 columns and 32805 elements
+Coin0008I ramos3 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0001I At line 1 NAME          t1722
+Coin0001I At line 2 ROWS
+Coin0001I At line 342 COLUMNS
+Coin0001I At line 170071 RHS
+Coin0001I At line 170410 BOUNDS
+Coin0001I At line 207041 ENDATA
+Coin0002I Problem t1722 has 338 rows, 36630 columns and 133096 elements
+Coin0008I t1722 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0001I At line 1 NAME           f2000
+Coin0001I At line 2 ROWS
+Coin0001I At line 10504 COLUMNS
+Coin0001I At line 28266 RHS
+Coin0001I At line 33517 BOUNDS
+Coin0001I At line 37518 ENDATA
+Coin0002I Problem f2000 has 10500 rows, 4000 columns and 29500 elements
+Coin0008I f2000 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0001I At line 1 NAME           ex1010-pi
+Coin0001I At line 2 ROWS
+Coin0001I At line 1472 COLUMNS
+Coin0001I At line 71247 RHS
+Coin0001I At line 71982 BOUNDS
+Coin0001I At line 97183 ENDATA
+Coin0002I Problem ex1010-pi has 1468 rows, 25200 columns and 102114 elements
+Coin0008I ex1010-pi read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 338 (0) rows, 6581 (-30049) columns and 33691 (-99405) elements
+Clp1000I sum of infeasibilities 0.00143139 - average 4.23489e-06, 6071 fixed columns
+Coin0506I Presolve 321 (-17) rows, 499 (-6082) columns and 2971 (-30720) elements
+Clp0029I End of values pass after 496 iterations
+Clp0014I Perturbing problem by 0.001% of 3.1482968 - largest nonzero change 0 ( 0%) - largest zero change 2.6894305e-05
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Coin0511I After Postsolve, objective 98815.408, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0014I Perturbing problem by 0.001% of 3.9629236 - largest nonzero change 0 ( 0%) - largest zero change 2.8167904e-05
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Coin0511I After Postsolve, objective 98815.408, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 98815.40761 - 0 iterations time 0.742, Presolve 0.16, Idiot 0.58
+
+Starting MIP optimization
+Coin0001I At line 1 NAME          d20200
+Coin0001I At line 2 ROWS
+Coin0001I At line 1506 COLUMNS
+Coin0001I At line 99212 RHS
+Coin0001I At line 99964 BOUNDS
+Coin0001I At line 103965 ENDATA
+Coin0002I Problem d20200 has 1502 rows, 4000 columns and 189389 elements
+Coin0008I d20200 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 848 (-26) rows, 17434 (-10454) columns and 39829 (-20908) elements
+Clp0030I 21 infeas 56.773316, obj 6738.2957 - mu 0.0018794197, its 105, 6417 interior
+Clp0030I 31 infeas 0.36020375, obj 9524.7636 - mu 6.9587255e-05, its 105, 8033 interior
+Clp0030I 43 infeas 0.0091335492, obj 9508.3223 - mu 8.5875832e-07, its 105, 9751 interior
+Clp0030I 55 infeas 5.4302961e-05, obj 9507.6099 - mu 1.0597714e-08, its 105, 10202 interior
+Clp1000I sum of infeasibilities 5.03593 - average 0.00593859, 8197 fixed columns
+Coin0506I Presolve 838 (-10) rows, 9236 (-8198) columns and 21595 (-18234) elements
+Clp0006I 0  Obj 9507.5868 Primal inf 0.019731191 (418) Dual inf 8.2690061e+15 (9123)
+Clp0029I End of values pass after 9015 iterations
+Clp0014I Perturbing problem by 0.001% of 45.012469 - largest nonzero change 0 ( 0%) - largest zero change 2.982246e-05
+Clp0000I Optimal - objective value 8417.8136
+Clp0000I Optimal - objective value 8417.8136
+Coin0511I After Postsolve, objective 8417.8136, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 8417.8136 Dual inf 2200.75 (375)
+Clp0014I Perturbing problem by 0.001% of 62.119211 - largest nonzero change 6.9329521e-05 ( 0.0007858757%) - largest zero change 2.982246e-05
+Clp0000I Optimal - objective value 8316.0113
+Clp0000I Optimal - objective value 8316.0113
+Clp0000I Optimal - objective value 8316.0113
+Coin0511I After Postsolve, objective 8316.0113, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 8316.011268 - 0 iterations time 3.972, Presolve 0.09, Idiot 3.88
+
+Starting MIP optimization
+Coin0506I Presolve 1468 (0) rows, 21736 (-3464) columns and 95522 (-6592) elements
+Clp0030I 13 infeas 100.55129, obj 191.93395 - mu 0.45692739, its 52, 1504 interior
+Clp0030I 22 infeas 0.059938053, obj 220.80304 - mu 0.01691816, its 52, 3077 interior
+Clp0030I 36 infeas 0.0011839222, obj 220.79751 - mu 6.9587255e-05, its 52, 4940 interior
+Clp0030I 50 infeas 6.3187338e-05, obj 220.79754 - mu 2.8622415e-07, its 52, 4960 interior
+Clp1000I sum of infeasibilities 2.89483e-06 - average 1.97195e-09, 16776 fixed columns
+Coin0506I Presolve 1468 (0) rows, 4960 (-16776) columns and 30639 (-64883) elements
+Clp0006I 0  Obj 220.79756 Dual inf 496000 (4960)
+Clp0029I End of values pass after 4960 iterations
+Clp0014I Perturbing problem by 0.001% of 1.0228687 - largest nonzero change 2.4120551e-05 ( 0.0012060275%) - largest zero change 2.7276906e-05
+Clp0006I 5064  Obj 220.67617 Dual inf 6.9225305 (206)
+Clp0000I Optimal - objective value 220.67009
+Clp0000I Optimal - objective value 220.67009
+Coin0511I After Postsolve, objective 220.67009, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 220.67009
+Clp0000I Optimal - objective value 220.67009
+Clp0000I Optimal - objective value 220.67009
+Clp0000I Optimal - objective value 220.67009
+Coin0511I After Postsolve, objective 220.67009, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 220.670087 - 0 iterations time 4.202, Presolve 0.11, Idiot 4.06
+
+Starting MIP optimization
+Coin0506I Presolve 1502 (0) rows, 3181 (-819) columns and 169715 (-19674) elements
+Clp0030I 19 infeas 153.50471, obj 7416.0951 - mu 0.01691816, its 105, 1301 interior
+Clp0030I 26 infeas 0.5854521, obj 14302.305 - mu 0.0018794197, its 105, 1447 interior
+Clp0030I 33 infeas 0.65563266, obj 14217.09 - mu 6.9587255e-05, its 105, 2000 interior
+Clp0030I 40 infeas 0.01008019, obj 14244.536 - mu 7.7303709e-06, its 105, 2303 interior
+Clp0030I 47 infeas 0.00020801098, obj 14243.797 - mu 8.5875832e-07, its 105, 2528 interior
+Clp0030I 53 infeas 1.0246935e-05, obj 14243.781 - mu 9.5398509e-08, its 105, 2525 interior
+Clp1000I sum of infeasibilities 9.97837e-05 - average 6.64339e-08, 746 fixed columns
+Coin0506I Presolve 1501 (-1) rows, 2435 (-746) columns and 131655 (-38060) elements
+Clp0006I 0  Obj 14243.773 Primal inf 5.6330131e-05 (32) Dual inf 4.2727606e+14 (2435)
+Clp0029I End of values pass after 2433 iterations
+Clp0014I Perturbing problem by 0.001% of 7.9793603 - largest nonzero change 7.7491056e-05 ( 0.0022224595%) - largest zero change 2.7995267e-05
+Clp0006I 3182  Obj 12243.839
+Clp0000I Optimal - objective value 12243.841
+Clp0000I Optimal - objective value 12243.841
+Coin0511I After Postsolve, objective 12243.841, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 12243.841 Dual inf 33.650547 (24)
+Clp0014I Perturbing problem by 0.001% of 6.9674621 - largest nonzero change 7.478623e-05 ( 0.0022224595%) - largest zero change 2.8696192e-05
+Clp0006I 735  Obj 12229.969 Dual inf 985.60989 (273)
+Clp0000I Optimal - objective value 12229.626
+Clp0000I Optimal - objective value 12229.626
+Clp0000I Optimal - objective value 12229.626
+Coin0511I After Postsolve, objective 12229.626, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 12229.62579 - 0 iterations time 6.942, Presolve 0.07, Idiot 6.86
+
+Starting MIP optimization
+Coin0506I Presolve 10495 (-5) rows, 3995 (-5) columns and 29490 (-10) elements
+Clp0030I 17 infeas 10.313788, obj 1329.2788 - mu 0.050759557, its 52, 3986 interior
+Clp0030I 28 infeas 0.83265206, obj 1330.9942 - mu 0.00062641057, its 72, 3992 interior
+Clp0030I 38 infeas 0.0056888885, obj 1331.4009 - mu 2.3193432e-05, its 72, 3993 interior
+Clp0030I 48 infeas 0.00019201321, obj 1331.4016 - mu 8.5875832e-07, its 105, 3993 interior
+Clp1000I sum of infeasibilities 2.70518e-06 - average 2.57636e-10, 7 fixed columns
+Coin0506I Presolve 10493 (-7) rows, 3993 (-7) columns and 29484 (-16) elements
+Clp0006I 0  Obj 1331.4015 Dual inf 399300 (3993)
+Clp0006I 3682  Obj 1331.3803 Dual inf 24438.556 (1079)
+Clp0006I 3969  Obj 1331.341 Dual inf 2871.1362 (1031)
+Clp0029I End of values pass after 3993 iterations
+Clp0006I 4186  Obj 1331 Dual inf 5015.4176 (1723)
+Clp0006I 4354  Obj 1331 Dual inf 461.95707 (1097)
+Clp0006I 4526  Obj 1331 Dual inf 293.77497 (952)
+Clp0006I 4701  Obj 1331 Dual inf 410.02496 (1078)
+Clp0006I 4871  Obj 1331 Dual inf 412.32356 (1071)
+Clp0006I 5047  Obj 1331 Dual inf 143.5645 (687)
+Clp0006I 5223  Obj 1331 Dual inf 78.184175 (547)
+Clp0006I 5408  Obj 1331 Dual inf 140.17142 (698)
+Clp0006I 5594  Obj 1331 Dual inf 120.15396 (620)
+Clp0006I 5779  Obj 1331 Dual inf 55.978907 (474)
+Clp0006I 5965  Obj 1331 Dual inf 25.754897 (317)
+Clp0006I 6156  Obj 1331 Dual inf 2.9493792 (118)
+Clp0006I 6276  Obj 1331
+Clp0000I Optimal - objective value 1331
+Clp0000I Optimal - objective value 1331
+Coin0511I After Postsolve, objective 1331, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0006I 0  Obj 1331
+Clp0000I Optimal - objective value 1331
+Clp0000I Optimal - objective value 1331
+Clp0000I Optimal - objective value 1331
+Clp0032I Optimal objective 1331 - 0 iterations time 21.942, Idiot 21.60
+
+Starting MIP optimization
+Cgl0004I processed model has 338 rows, 6581 columns (6581 integer (6581 of which binary)) and 33691 elements
+Coin3009W Conflict graph built in 0.454 seconds, density: 1.539%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 0.279
+Cbc0038I Initial state - 321 integers unsatisfied sum - 52.3991
+Cbc0038I Pass   1: suminf.   41.43926 (258) obj. 106456 iterations 1243
+Cbc0038I Pass   2: suminf.   39.23859 (243) obj. 109031 iterations 687
+Cbc0038I Pass   3: suminf.   36.44303 (239) obj. 110480 iterations 569
+Cbc0038I Pass   4: suminf.   33.68492 (243) obj. 113279 iterations 675
+Cbc0038I Pass   5: suminf.   30.98364 (254) obj. 117424 iterations 625
+Cbc0038I Pass   6: suminf.   28.80508 (246) obj. 120127 iterations 540
+Cbc0038I Pass   7: suminf.   26.52050 (228) obj. 122336 iterations 742
+Cbc0038I Pass   8: suminf.   25.41117 (219) obj. 122452 iterations 546
+Cbc0038I Pass   9: suminf.   22.99911 (235) obj. 127882 iterations 1149
+Cbc0038I Pass  10: suminf.   20.68899 (274) obj. 128026 iterations 612
+Cbc0038I Pass  11: suminf.   19.64027 (279) obj. 130143 iterations 502
+Cbc0038I Pass  12: suminf.   19.28387 (276) obj. 130000 iterations 224
+Cbc0038I Pass  13: suminf.   19.06534 (280) obj. 130394 iterations 249
+Cbc0038I Pass  14: suminf.   20.44732 (269) obj. 133791 iterations 1047
+Cbc0038I Pass  15: suminf.   18.70004 (282) obj. 136525 iterations 688
+Cbc0038I Pass  16: suminf.   18.15915 (284) obj. 138530 iterations 332
+Cbc0038I Pass  17: suminf.   17.54465 (280) obj. 139192 iterations 380
+Cbc0038I Pass  18: suminf.   18.43802 (295) obj. 140702 iterations 928
+Cbc0038I Pass  19: suminf.   16.17181 (262) obj. 141237 iterations 962
+Cbc0038I Pass  20: suminf.   17.02387 (298) obj. 141140 iterations 2018
+Cbc0038I Pass  21: suminf.   14.74117 (269) obj. 140873 iterations 878
+Cbc0038I Pass  22: suminf.   14.52638 (293) obj. 142085 iterations 286
+Cbc0038I Pass  23: suminf.   18.23393 (273) obj. 148588 iterations 1317
+Cbc0038I Pass  24: suminf.   14.77491 (288) obj. 148657 iterations 853
+Cbc0038I Pass  25: suminf.   14.49601 (292) obj. 148682 iterations 279
+Cbc0038I Pass  26: suminf.   18.98840 (286) obj. 149989 iterations 1193
+Cbc0038I Pass  27: suminf.   15.79509 (293) obj. 149504 iterations 917
+Cbc0038I Pass  28: suminf.   13.96933 (249) obj. 150301 iterations 595
+Cbc0038I Pass  29: suminf.   11.76623 (284) obj. 152230 iterations 809
+Cbc0038I Pass  30: suminf.   11.48924 (306) obj. 152513 iterations 357
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 4478 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 338 rows 2103 columns
+Cbc0038I Mini branch and bound did not improve solution (21.74 seconds)
+Cbc0038I After 25.34 seconds - Feasibility pump exiting - took 23.78 seconds
+Cbc0031I 76 added rows had average density of 21.486842
+Cbc0013I At root node, 76 cuts changed objective from 98815.408 to 99402.327 in 14 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 2.803 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.721 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.033 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 196 row cuts average 12.5 elements, 0 column cuts (0 active)  in 0.186 seconds - new frequency is 1
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 1.104 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.035 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.008 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.523 seconds - new Coin0506I Presolve 2187 (0) rows, 2187 (0) columns and 32805 (0) elements
+Clp1000I sum of infeasibilities 6.17694e-06 - average 2.82439e-09, 0 fixed columns
+Coin0506I Presolve 2187 (0) rows, 2187 (0) columns and 32805 (0) elements
+Clp0006I 682  Obj 145.80133 Primal inf 7.3538233e-05 (88) Dual inf 1.8733893e+16 (1828)
+Clp0006I 1116  Obj 145.80131 Primal inf 0.0002428711 (121) Dual inf 1.0797094e+16 (1633)
+Clp0006I 1320  Obj 145.80129 Primal inf 0.00024261332 (97) Dual inf 1.9057905e+16 (1519)
+Clp0006I 1435  Obj 145.80125 Primal inf 0.00020643822 (79) Dual inf 5.520228e+15 (1484)
+Clp0006I 1488  Obj 145.80125 Primal inf 0.00020917174 (81) Dual inf 5.6884406e+15 (1447)
+Clp0006I 1565  Obj 145.80125 Primal inf 0.00018762281 (70) Dual inf 3.5776752e+15 (1395)
+Clp0006I 1638  Obj 145.80124 Primal inf 0.00019952034 (54) Dual inf 4.8495584e+15 (1349)
+Clp0006I 1689  Obj 145.80128 Primal inf 0.00017988094 (49) Dual inf 2.3316551e+15 (1367)
+Clp0006I 1775  Obj 145.80124 Primal inf 0.00018149037 (45) Dual inf 2.1498366e+15 (1301)
+Clp0006I 1829  Obj 145.80121 Primal inf 0.00017341772 (35) Dual inf 1.540942e+15 (1276)
+Clp0006I 1882  Obj 145.80122 Primal inf 0.00017012358 (32) Dual inf 1.413023e+15 (1247)
+Clp0006I 1949  Obj 145.80111 Primal inf 0.00014965851 (34) Dual inf 5.2143958e+14 (1204)
+Clp0006I 2034  Obj 145.80104 Primal inf 0.00014226951 (28) Dual inf 6.7928012e+14 (1161)
+Clp0006I 2086  Obj 145.80104 Primal inf 0.00014132079 (30) Dual inf 4.806871e+14 (1140)
+Clp0029I End of values pass after 2187 iterations
+Clp0006I 2187  Obj 145.8 Dual inf 4682.1658 (749)
+Clp0014I Perturbing problem by 0.001% of 1 - largest nonzero change 2.9988748e-05 ( 0.0014994374%) - largest zero change 0
+Clp0006I 2305  Obj 145.79978 Dual inf 1312.8522 (730)
+Clp0006I 2423  Obj 145.79973 Dual inf 393.85088 (666)
+Clp0006I 2541  Obj 145.7997 Dual inf 137.28967 (589)
+Clp0006I 2659  Obj 145.79968 Dual inf 229.45585 (640)
+Clp0006I 2777  Obj 145.79967 Dual inf 103.83172 (530)
+Clp0006I 2895  Obj 145.79967 Dual inf 113.28388 (556)
+Clp0006I 3013  Obj 145.79966 Dual inf 15.866478 (279)
+Clp0006I 3131  Obj 145.79966 Dual inf 1.1021887 (67)
+Clp0006I 3154  Obj 145.79966
+Clp0000I Optimal - objective value 145.8
+Clp0006I 0  Obj 145.8
+Clp0000I Optimal - objective value 145.8
+Clp0006I 0  Obj 145.8
+Clp0000I Optimal - objective value 145.8
+Clp0032I Optimal objective 145.8 - 0 iterations time 46.002, Idiot 44.29
+
+Starting MIP optimization
+Cgl0005I 200 SOS with 3181 members
+Cgl0004I processed model has 1502 rows, 3181 columns (3181 integer (3181 of which binary)) and 169715 elements
+Coin3009W Conflict graph built in 0.011 seconds, density: 0.135%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty sparseSpace 919964 affine 141201 coefficient count 145885
+Cbc0045I Nauty did not find any useful orbits in time 24.186
+Cbc0038I Initial state - 315 integers unsatisfied sum - 62.3393
+Cbc0038I Pass   1: suminf.    6.23593 (22) obj. 12675.4 iterations 6711
+Cbc0038I Pass   2: suminf.    2.11869 (10) obj. 12736.3 iterations 380
+Cbc0038I Pass   3: suminf.    0.98571 (4) obj. 12973.6 iterations 422
+Cbc0038I Pass   4: suminf.    0.82418 (4) obj. 12995.9 iterations 208
+Cbc0038I Solution found of 13130
+Cbc0038I Before mini branch and bound, 2840 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1299 rows 239 columns
+Cbc0038I Mini branch and bound did not improve solution (40.95 seconds)
+Cbc0038I Round again with cutoff of 13039.1
+Cbc0038I Pass   5: suminf.    6.23593 (22) obj. 12675.4 iterations 0
+Cbc0038I Pass   6: suminf.    1.40440 (10) obj. 12747.7 iterations 338
+Cbc0038I Pass   7: suminf.    0.89643 (4) obj. 12991.7 iterations 418
+Cbc0038I Pass   8: suminf.    0.70989 (4) obj. 13013 iterations 41
+Cbc0038I Pass   9: suminf.    0.41797 (2) obj. 13039.1 iterations 262
+Cbc0038I Pass  10: suminf.    0.02151 (2) obj. 13020 iterations 200
+Cbc0038I Pass  11: suminf.    7.17858 (40) obj. 13039.1 iterations 475
+Cbc0038I Pass  12: suminf.    3.76500 (26) obj. 13039.1 iterations 370
+Cbc0038I Pass  13: suminf.    3.76500 (26) obj. 13039.1 iterations 7
+Cbc0038I Pass  14: suminf.    5.17057 (25) obj. 13039.1 iterations 291
+Cbc0038I Pass  15: suminf.    3.35574 (21) obj. 13039.1 iterations 196
+Cbc0038I Pass  16: suminf.    3.27127 (21) obj. 13039.1 iterations 14
+Cbc0038I Pass  17: suminf.    2.54861 (19) obj. 13039.1 iterations 93
+Cbc0038I Pass  18: suminf.    5.86134 (25) obj. 13039.1 iterations 266
+Cbc0038I Pass  19: suminf.    3.35923 (22) obj. 13039.1 iterations 183
+Cbc0038I Pass  20: suminf.    4.44086 (20) obj. 13039.1 iterations 292
+Cbc0038I Pass  21: suminf.    3.26620 (12) obj. 13039.1 iterations 147
+Cbc0038I Pass  22: suminf.    2.29856 (9) obj. 13039.1 iterations 170
+Cbc0038I Pass  23: suminf.    3.85722 (13) obj. 13039.1 iterations 110
+Cbc0038I Pass  24: suminf.    3.43872 (13) obj. 13039.1 iterations 17
+Cbc0038I Pass  25: suminf.    4.40938 (14) obj. 13039.1 iterations 198
+Cbc0038I Pass  26: suminf.    3.03946 (10) obj. 13039.1 iterations 151
+Cbc0038I Pass  27: suminf.    2.34035 (10) obj. 13039.1 iterations 103
+Cbc0038I Pass  28: suminf.    4.62065 (15) obj. 13039.1 iterations 280
+Cbc0038I Pass  29: suminf.    3.30322 (13) obj. 13039.1 iterations 43
+Cbc0038I Pass  30: suminf.    5.56542 (20) obj. 13039.1 iterations 311
+Cbc0038I Pass  31: suminf.    4.02777 (13) obj. 13039.1 iterations 235
+Cbc0038I Pass  32: suminf.    3.21699 (10) obj. 13039.1 iterations 60
+Cbc0038I Pass  33: suminf.    4.04225 (11) obj. 13039.1 iterations 143
+Cbc0038I Pass  34: suminf.    3.12759 (13) obj. 13039.1 iterations 64
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 2660 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1369 rows 433 columns - 48 fixed gives 1296, 313 - still too large
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1296 rows 313 columns - too large
+Cbc0038I Mini branch and bound did not improve solution (43.81 seconds)
+Cbc0038I After 43.81 seconds - Feasibility pump exiting with objective of 13130 - took 18.52 seconds
+Cbc0012I Integer solution of 13130 found by feasibility pump after 0 iterations and 0 nodes (43.82 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1295 rows 225 columns
+Cbc0013I At root node, 0 cuts changed objective from 12229.626 to 12229.626 in 1 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.200 seconds - new freqfrequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 3 row cuts average 316.7 elements, 0 column cuts (0 active)  in 1.448 seconds - new frequency is 2
+Cbc0010I After 0 nodes, 1 on tree, 1e+50 best solution, best possible 99402.327 (40.15 seconds)
+Cbc0010I After 1 nodes, 2 on tree, 1e+50 best solution, best possible 99402.327 (41.98 seconds)
+Cbc0010I After 2 nodes, 3 on tree, 1e+50 best solution, best possible 99402.327 (43.97 seconds)
+Cbc0010I After 3 nodes, 4 on tree, 1e+50 best solution, best possible 99402.327 (45.52 seconds)
+Cbc0010I After 4 nodes, 5 on tree, 1e+50 best solution, best possible 99402.327 (47.30 seconds)
+Cbc0010I After 5 nodes, 6 on tree, 1e+50 best solution, best possible 99402.327 (48.74 seconds)
+Cbc0010I After 6 nodes, 7 on tree, 1e+50 best solution, best possible 99402.327 (49.85 seconds)
+Cbc0010I After 8 nodes, 9 on tree, 1e+50 best solution, best possible 99402.327 (51.19 seconds)
+Cbc0010I After 10 nodes, 10 on tree, 1e+50 best solution, best possible 99402.327 (52.08 seconds)
+Cbc0010I After 12 nodes, 12 on tree, 1e+50 best solution, best possible 99402.327 (53.13 seconds)
+Cbc0010I After 14 nodes, 12 on tree, 1e+50 best solution, best possible 99402.327 (54.36 seconds)
+Cbc0010I After 15 nodes, 13 on tree, 1e+50 best solution, best possible 99402.327 (55.68 seconds)
+Cbc0010I After 16 nodes, 13 on tree, 1e+50 best solution, best possible 99402.327 (56.77 seconds)
+Cbc0010I After 18 nodes, 15 on tree, 1e+50 best solution, best possible 99402.327 (57.68 seconds)
+Cbc0010I After 21 nodes, 18 on tree, 1e+50 best solution, best possible 99402.327 (58.75 seconds)
+Cbc0010I After 22 nodes, 18 on tree, 1e+50 best solution, best possible 99402.327 (59.89 seconds)
+Cbc0010I After 24 nodes, 19 on tree, 1e+50 best solution, best possible 99402.327 (61.70 seconds)
+Cbc0010I After 27 nodes, 21 on tree, 1e+50 best solution, best possible 99402.327 (62.52 seconds)
+Cbc0010I After 30 nodes, 22 on tree, 1e+50 best solution, best possible 99402.327 (63.44 seconds)
+Cbc0010I After 34 nodes, 24 on tree, 1e+50 best solution, best possible 99402.327 (64.65 seconds)
+Cbc0010I After 36 nodes, 25 on tree, 1e+50 best solution, best possible 99402.327 (66.14 seconds)
+Cbc0010I After 39 nodes, 28 on tree, 1e+50 best solution, best possible 99402.327 (66.85 seconds)
+Cbc0010I After 42 nodes, 30 on tree, 1e+50 best solution, best possible 99402.327 (68.08 seconds)
+Cbc0010I After 46 nodes, 32 on tree, 1e+50 best solution, best possible 99402.327 (68.84 seconds)
+Cbc0010I After 50 nodes, 35 on tree, 1e+50 best solution, best possible 99402.327 (69.55 seconds)
+Cbc0010I After 54 nodes, 38 on tree, 1e+50 best solution, best possible 99402.327 (70.56 seconds)
+Cbc0010I After 59 nodes, 40 on tree, 1e+50 best solution, best possible 99402.327 (71.30 seconds)
+Cbc0010I After 65 nodes, 43 on tree, 1e+50 best solution, best possible 99402.327 (72.07 seconds)
+Cbc0010I After 72 nodes, 47 on tree, 1e+50 best solution, best possible 99402.327 (72.79 seconds)
+Cbc0016I Integer solution of 135613 found by strong branching after 33401 iterations and 81 nodes (73.28 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 276 rows 321 columns
+Cbc0010I After 82 nodes, 54 on tree, 135613 best solution, best possible 99402.327 (74.22 seconds)
+Cbc0010I After 84 nodes, 55 on tree, 135613 best solution, best possible 99402.327 (75.72 seconds)
+Cbc0010I After 86 nodes, 56 on tree, 135613 best solution, best possible 99402.327 (77.41 seconds)
+Cbc0010I After 88 nodes, 57 on tree, 135613 best solution, best possible 99402.327 (78.88 seconds)
+Cbc0010I After 91 nodes, 58 on tree, 135613 best solution, best possible 99402.327 (80.19 seconds)
+Cbc0010I After 92 nodes, 59 on tree, 135613 best solution, best possible 99402.327 (81.31 seconds)
+Cbc0010I After 93 nodes, 59 on tree, 135613 best solution, best possible 99402.327 (82.70 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 283 rows 354 columns
+Cbc0010I After 94 nodes, 60 on tree, 135613 best solution, best possible 99402.327 (83.89 seconds)
+Cbc0010I After 96 nodes, 61 on tree, 135613 best solutiuency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.104 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.023 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is 1000
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.039 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.004 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.241 seconds - new frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.206 seconds - new frequency is 1000
+Cbc0010I After 0 nodes, 1 on tree, 13130 best solution, best possible 12229.626 (63.85 seconds)
+Cbc0010I After 1 nodes, 2 on tree, 13130 best solution, best possible 12229.626 (66.29 seconds)
+Cbc0010I After 2 nodes, 3 on tree, 13130 best solution, best possible 12229.626 (72.20 seconds)
+Cbc0010I After 3 nodes, 4 on tree, 13130 best solution, best possible 12229.626 (76.64 seconds)
+Cbc0010I After 4 nodes, 5 on tree, 13130 best solution, best possible 12229.626 (79.20 seconds)
+Cbc0010I After 5 nodes, 6 on tree, 13130 best solution, best possible 12229.626 (80.54 seconds)
+Cbc0010I After 6 nodes, 7 on tree, 13130 best solution, best possible 12229.626 (81.91 seconds)
+Cbc0010I After 8 nodes, 8 on tree, 13130 best solution, best possible 12229.626 (83.76 seconds)
+Cbc0010I After 9 nodes, 9 on tree, 13130 best solution, best possible 12229.626 (85.21 seconds)
+Cbc0010I After 10 nodes, 10 on tree, 13130 best solution, best possible 12229.626 (87.00 seconds)
+Cbc0010I After 13 nodes, 11 on tree, 13130 best solution, best possible 12229.626 (88.02 seconds)
+Cbc0010I After 16 nodes, 13 on tree, 13130 best solution, best possible 12229.626 (90.07 seconds)
+Cbc0010I After 20 nodes, 16 on tree, 13130 best solution, best possible 12229.626 (90.87 seconds)
+Cbc0010I After 23 nodes, 17 on tree, 13130 best solution, best possible 12229.626 (91.75 seconds)
+Cbc0010I After 26 nodes, 19 on tree, 13130 best solution, best possible 12229.626 (92.81 seconds)
+Cbc0010I After 30 nodes, 20 on tree, 13130 best solution, best possible 12229.626 (93.80 seconds)
+Cbc0010I After 33 nodes, 22 on tree, 13130 best solution, best possible 12229.626 (94.79 seconds)
+Cbc0010I After 36 nodes, 23 on tree, 13130 best solution, best possible 12229.626 (95.65 seconds)
+Cbc0010I After 39 nodes, 26 on tree, 13130 best solution, best possible 12229.626 (96.43 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1228 rows 153 columns
+Cbc0012I Integer solution of 12594 found by RINS after 14189 iterations and 41 nodes (104.40 seconds)
+Cbc0010I After 41 nodes, 27 on tree, 12594 best solution, best possible 12229.626 (104.40 seconds)
+Cbc0010I After 45 nodes, 29 on tree, 12594 best solution, best possible 12229.626 (105.52 seconds)
+Cbc0010I After 50 nodes, 32 on tree, 12594 best solution, best possible 12229.626 (106.34 seconds)
+Cbc0010I After 54 nodes, 34 on tree, 12594 best solution, best possible 12229.626 (107.18 seconds)
+Cbc0010I After 59 nodes, 37 on tree, 12594 best solution, best possible 12229.626 (108.11 seconds)
+Cbc0010I After 64 nodes, 41 on tree, 12594 best solution, best possible 12229.626 (108.83 seconds)
+Cbc0010I After 71 nodes, 45 on tree, 12594 best solution, best possible 12229.626 (109.63 seconds)
+Cbc0010I After 77 nodes, 50 on tree, 12594 best solution, best possible 12229.626 (110.39 seconds)
+Cbc0010I After 82 nodes, 52 on tree, 12594 best solution, best possible 12229.626 (111.20 seconds)
+Cbc0010I After 85 nodes, 54 on tree, 12594 best soluton, best possible 99402.327 (84.95 seconds)
+Cbc0010I After 98 nodes, 62 on tree, 135613 best solution, best possible 99402.327 (86.10 seconds)
+Cbc0010I After 99 nodes, 62 on tree, 135613 best solution, best possible 99402.327 (86.93 seconds)
+Cbc0010I After 102 nodes, 64 on tree, 135613 best solution, best possible 99402.327 (87.85 seconds)
+Cbc0010I After 105 nodes, 66 on tree, 135613 best solution, best possible 99402.327 (88.58 seconds)
+Cbc0010I After 107 nodes, 67 on tree, 135613 best solution, best possible 99402.327 (89.67 seconds)
+Cbc0010I After 110 nodes, 68 on tree, 135613 best solution, best possible 99402.327 (90.65 seconds)
+Cbc0010I After 112 nodes, 69 on tree, 135613 best solution, best possible 99402.327 (91.88 seconds)
+Cbc0010I After 114 nodes, 70 on tree, 135613 best solution, best possible 99402.327 (92.89 seconds)
+Cbc0010I After 116 nodes, 71 on tree, 135613 best solution, best possible 99402.327 (94.30 seconds)
+Cbc0010I After 120 nodes, 74 on tree, 135613 best solution, best possible 99402.327 (95.08 seconds)
+Cbc0010I After 124 nodes, 76 on tree, 135613 best solution, best possible 99402.327 (96.41 seconds)
+Cbc0010I After 128 nodes, 77 on tree, 135613 best solution, best possible 99402.327 (97.14 seconds)
+Cbc0010I After 132 nodes, 79 on tree, 135613 best solution, best possible 99402.327 (97.96 seconds)
+Cbc0010I After 136 nodes, 81 on tree, 135613 best solution, best possible 99402.327 (98.69 seconds)
+Cbc0010I After 138 nodes, 82 on tree, 135613 best solution, best possible 99402.327 (99.53 seconds)
+Cbc0010I After 140 nodes, 83 on tree, 135613 best solution, best possible 99402.327 (100.32 seconds)
+Cbc0010I After 143 nodes, 85 on tree, 135613 best solution, best possible 99402.327 (101.29 seconds)
+Cbc0010I After 145 nodes, 85 on tree, 135613 best solution, best possible 99402.327 (102.14 seconds)
+Cbc0010I After 147 nodes, 86 on tree, 135613 best solution, best possible 99402.327 (102.97 seconds)
+Cbc0010I After 150 nodes, 89 on tree, 135613 best solution, best possible 99402.327 (103.97 seconds)
+Cbc0010I After 153 nodes, 90 on tree, 135613 best solution, best possible 99402.327 (104.86 seconds)
+Cbc0010I After 155 nodes, 90 on tree, 135613 best solution, best possible 99402.327 (105.71 seconds)
+Cbc0010I After 158 nodes, 92 on tree, 135613 best solution, best possible 99402.327 (106.61 seconds)
+Cbc0010I After 160 nodes, 93 on tree, 135613 best solution, best possible 99402.327 (107.47 seconds)
+Cbc0010I After 163 nodes, 94 on tree, 135613 best solution, best possible 99402.327 (108.33 seconds)
+Cbc0010I After 168 nodes, 97 on tree, 135613 best solution, best possible 99402.327 (109.60 seconds)
+Cbc0010I After 171 nodes, 98 on tree, 135613 best solution, best possible 99402.327 (110.51 seconds)
+Cbc0010I After 174 nodes, 100 on tree, 135613 best solution, best possible 99402.327 (111.29 seconds)
+Cbc0010I After 176 nodes, 101 on tree, 135613 best solution, best possible 99402.327 (112.03 seconds)
+Cbc0010I After 180 nodes, 103 on tree, 135613 best solution, best possible 99402.327 (113.28 seconds)
+Cbc0010I After 184 nodes, 105 on tree, 135613 best solution, best possible 99402.327 (114.32 seconds)
+Cbc0010I After 186 nodes, 106 on tree, 135613 best solution, best possible 99402.327 (115.26 seconds)
+Cbc0010I After 188 nodes, 107 on tree, 135613 best solution, best possible 99402.327 (116.15 seconds)
+Cbc0010I After 190 nodes, 108 on tree, 135613 best solution, best possible 99402.327 (116.93 seconds)
+Cbc0010I After 193 nodes, 109 on tree, 135613 best solution, best possible 99402.327 (117.67 seconds)
+Cbc0010I After 197 nodes, 111 on tree, 135613 best solution, best possible 99402.327 (118.59 seconds)
+Cbc0010I After 198 nodes, 112 on tree, 135613 best solution, best possible 99402.327 (119.53 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 266 rows 341 columns
+Cbc0010I After 200 nodes, 113 on tree, 135613 best solution, best possible 99402.327 (120.76 seconds)
+Cbc0010I After 203 nodes, 115 on tree, 135613 best solution, best possible 99402.327 (121.52 seconds)
+Cbc0010I After 204 nodes, 115 on tree, 135613 best solution, best possible 99402.327 (122.42 seconds)
+Cbc0010I After 207 nodes, 116 on tree, 135613 best solution, best possible 99402.327 (123.38 seconds)
+Cbc0010I After 211 nodes, 119 on tree, 135613 best solution, best possible 99402.327 (124.52 seconds)
+Cbc0010I After 214 nodes, 121 on tree, 135613 best solution, best possible 99402.327 (125.28 seconds)
+Cbc0010I After 218 nodes, 123 on tree, 135613 best solution, best possible 99402.327 (126.05 seconds)
+Cbc0010I After 220 nodes, 124 on tree, 135613 best solution, best possible 99402.327 (127.08 seconds)
+Cbc0010I After 222 nodes, 125 on tree, 135613 best solution, best possible 99402.327 (127.85 seconds)
+Cbc0010I After 226 nodes, 127 on tree, 135613 best solution, best possible 99402.327 (128.85 seconds)
+Cbc0010I After 228 nodes, 128 on tree, 135613 best solution, best possible 99402.327 (129.76 seconds)
+Cbc0010I After 230 nodes, 129 on tree, 135613 best solution, best possible 99402.327 (130.57 seconds)
+Cbc0010I After 233 nodes, 131 on tree, 135613 best solution, best possible 99402.327 (131.28 seconds)
+Cbc0010I After 235 nodes, 131 on tree, 135613 best solution, best possible 99402.327 (132.10 seconds)
+Cbc0010I After 237 nodes, 132 on tree, 135613 best solution, best possible 99402.327 (132.87 seconds)
+Cbc0010I After 239 nodes, 133 on tree, 135613 best solution, best possible 99402.327 (133.58 seconds)
+Cbc0010I After 241 nodes, 133 on tree, 135613 best solution, best possible 99402.327 (134.36 seconds)
+Cbc0010I After 244 nodes, 135 on tree, 135613 best solution, best possible 99402.327 (135.35 seconds)
+Cbc0010I After 246 nodes, 136 on tree, 135613 best solution, best possible 99402.327 (136.29 seconds)
+Cbc0010I After 248 nodes, 137 on tree, 135613 best solution, best possible 99402.327 (137.34 seconds)
+Cbc0010I After 249 nodes, 137 on tree, 135613 best solution, best possible 99402.327 (138.07 seconds)
+Cbc0010I After 252 nodes, 140 on tree, 135613 best solution, best possible 99402.327 (138.83 seconds)
+Cbc0010I After 254 nodes, 140 on tree, 135613 best solution, best possible 99402.327 (139.92 seconds)
+Cbc0010I After 256 nodes, 141 on tree, 135613 best solution, best possible 99402.327 (141.26 seconds)
+Cbc0010I After 259 nodes, 143 on tree, 135613 best solution, best possible 99402.327 (142.25 seconds)
+Cbc0010I After 260 nodes, 143 on tree, 135613 best solution, best possible 99402.327 (143.06 seconds)
+Cbc0010I After 262 nodes, 144 on tree, 135613 best solution, best possible 99402.327 (143.98 seconds)
+Cbc0010I After 264 nodes, 145 on tree, 135613 best solution, best possible 99402.327 (144.94 seconds)
+Cbc0010I After 267 nodes, 147 on tree, 135613 best solution, best possible 99402.327 (145.74 seconds)
+Cbc0010I After 271 nodes, 149 on tree, 135613 best solution, best possible 99402.327 (146.86 seconds)
+Cbc0010I After 274 nodes, 150 on tree, 135613 best solution, best possible 99402.327 (148.01 seconds)
+Cbc0010I After 278 nodes, 152 on tree, 135613 best solution, best possible 99402.327 (148.82 seconds)
+Cbc0010I After 281 nodes, 153 on tree, 135613 best solution, best possible 99402.327 (149.91 seconds)
+Cbc0010I After 284 nodes, 155 on tree, 135613 best solution, best possible 99402.327 (150.76 seconds)
+Cbc0010I After 287 nodes, 156 on tree, 135613 best solution, best possible 99402.327 (151.71 seconds)
+Cbc0010I After 289 nodes, 157 on tree, 135613 best solution, best possible 99402.327 (152.54 seconds)
+Cbc0010I After 295 nodes, 161 on tree, 135613 best solution, best possible 99402.327 (153.25 seconds)
+Cbc0010I After 298 nodes, 162 on tree, 135613 best solution, best possible 99402.327 (154.25 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 240 rows 277 columns
+Cbc0010I After 301 nodes, 163 on tree, 135613 best solution, best possible 99402.327 (155.02 seconds)
+Cbc0010I After 304 nodes, 165 on tree, 135613 best solution, best possible 99402.327 (155.78 seconds)
+Cbc0010I After 308 nodes, 167 on tree, 135613 best solution, best possible 99402.327 (156.68 seconds)
+Cbc0010I After 311 nodes, 168 on tree, 135613 best solution, best possible 99402.3ion, best possible 12229.626 (111.91 seconds)
+Cbc0010I After 90 nodes, 56 on tree, 12594 best solution, best possible 12229.626 (112.73 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1170 rows 133 columns
+Cbc0012I Integer solution of 12546 found by RINS after 22180 iterations and 91 nodes (119.41 seconds)
+Cbc0010I After 91 nodes, 57 on tree, 12546 best solution, best possible 12229.626 (119.41 seconds)
+Cbc0010I After 96 nodes, 60 on tree, 12546 best solution, best possible 12229.626 (120.16 seconds)
+Cbc0010I After 102 nodes, 63 on tree, 12546 best solution, best possible 12229.626 (120.94 seconds)
+Cbc0010I After 109 nodes, 67 on tree, 12546 best solution, best possible 12229.626 (121.65 seconds)
+Cbc0010I After 118 nodes, 72 on tree, 12546 best solution, best possible 12229.626 (122.46 seconds)
+Cbc0010I After 125 nodes, 75 on tree, 12546 best solution, best possible 12229.626 (123.25 seconds)
+Cbc0010I After 132 nodes, 80 on tree, 12546 best solution, best possible 12229.626 (123.95 seconds)
+Cbc0010I After 139 nodes, 84 on tree, 12546 best solution, best possible 12229.626 (124.73 seconds)
+Cbc0010I After 147 nodes, 87 on tree, 12546 best solution, best possible 12229.626 (125.52 seconds)
+Cbc0010I After 156 nodes, 92 on tree, 12546 best solution, best possible 12229.626 (126.23 seconds)
+Cbc0010I After 163 nodes, 96 on tree, 12546 best solution, best possible 12229.626 (126.94 seconds)
+Cbc0010I After 171 nodes, 100 on tree, 12546 best solution, best possible 12229.626 (127.73 seconds)
+Cbc0010I After 179 nodes, 104 on tree, 12546 best solution, best possible 12229.626 (128.44 seconds)
+Cbc0010I After 187 nodes, 108 on tree, 12546 best solution, best possible 12229.626 (129.19 seconds)
+Cbc0010I After 194 nodes, 112 on tree, 12546 best solution, best possible 12229.626 (129.92 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1016 rows 90 columns
+Cbc0012I Integer solution of 12445 found by RINS after 32580 iterations and 200 nodes (135.29 seconds)
+Cbc0010I After 200 nodes, 115 on tree, 12445 best solution, best possible 12229.626 (135.29 seconds)
+Cbc0010I After 210 nodes, 120 on tree, 12445 best solution, best possible 12229.626 (136.03 seconds)
+Cbc0010I After 219 nodes, 124 on tree, 12445 best solution, best possible 12229.626 (136.80 seconds)
+Cbc0010I After 228 nodes, 130 on tree, 12445 best solution, best possible 12229.626 (137.52 seconds)
+Cbc0010I After 238 nodes, 134 on tree, 12445 best solution, best possible 12229.626 (138.24 seconds)
+Cbc0010I After 251 nodes, 142 on tree, 12445 best solution, best possible 12229.626 (138.96 seconds)
+Cbc0010I After 266 nodes, 149 on tree, 12445 best solution, best possible 12229.626 (139.72 seconds)
+Cbc0010I After 280 nodes, 157 on tree, 12445 best solution, best possible 12229.626 (140.49 seconds)
+Cbc0010I After 297 nodes, 166 on tree, 12445 best solution, best possible 12229.626 (141.20 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1016 rows 85 columns
+Cbc0010I After 300 nodes, 168 on tree, 12445 best solution, best possible 12229.626 (146.61 seconds)
+Cbc0010I After 315 nodes, 175 on tree, 12445 best solution, best possible 12229.626 (147.31 seconds)
+Cbc0010I After 334 nodes, 185 on tree, 12445 best solution, best possible 12229.626 (148.04 seconds)
+Cbc0010I After 353 nodes, 194 on tree, 12445 best solution, best possible 12229.626 (148.76 seconds)
+Cbc0010I After 370 nodes, 203 on tree, 12445 best solution, best possible 12229.626 (149.49 seconds)
+Cbc0010I After 385 nodes, 210 on tree, 12445 best solution, best possible 12229.626 (150.20 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1027 rows 86 columns
+Cbc0012I Integer solution of 12444 found by RINS after 42079 iterations and 400 nodes (155.27 seconds)
+Cbc0010I After 400 nodes, 218 on tree, 12444 best solution, best possible 12229.626 (155.27 seconds)
+Cbc0010I After 417 nodes, 226 on tree, 12444 best solution, best possible 12229.626 (156.00 seconds)
+Cbc0010I After 427 nodes, 232 on tree, 12444 best solution, best possible 12229.626 (156.72 seconds)
+Cbc0010I ACgl0004I processed model has 1468 rows, 21736 columns (21736 integer (19725 of which binary)) and 95522 elements
+Coin3009W Conflict graph built in 0.023 seconds, density: 0.002%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 1.017
+Cbc0038I Initial state - 1047 integers unsatisfied sum - 205.209
+Cbc0038I Pass   1: suminf.   25.50000 (51) obj. 492.5 iterations 5958
+Cbc0038I Pass   2: suminf.   25.50000 (51) obj. 492.5 iterations 135
+Cbc0038I Pass   3: suminf.    5.00000 (10) obj. 495 iterations 91
+Cbc0038I Pass   4: suminf.    5.00000 (10) obj. 495 iterations 9
+Cbc0038I Solution found of 496.5
+Cbc0038I Branch and bound needed to clear up 7 general integers
+Cbc0038I Full problem 1468 rows 21736 columns, reduced to 423 rows 791 columns
+Cbc0038I Cleaned solution of 452
+Cbc0038I Before mini branch and bound, 20255 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1468 rows 21736 columns, reduced to 1443 rows 1481 columns
+Cbc0038I Mini branch and bound improved solution from 452 to 293 (33.64 seconds)
+Cbc0038I Round again with cutoff of 284.867
+Cbc0038I Pass   5: suminf.  166.25999 (736) obj. 284.867 iterations 4306
+Cbc0038I Pass   6: suminf.  106.90084 (455) obj. 284.867 iterations 3056
+Cbc0038I Pass   7: suminf.   72.73512 (289) obj. 284.867 iterations 1480
+Cbc0038I Pass   8: suminf.   43.54142 (155) obj. 284.867 iterations 1459
+Cbc0038I Pass   9: suminf.   31.57647 (115) obj. 284.867 iterations 2052
+Cbc0038I Pass  10: suminf.   22.01446 (63) obj. 284.867 iterations 1720
+Cbc0038I Pass  11: suminf.    0.39870 (3) obj. 284.867 iterations 964
+Cbc0038I Pass  12: suminf.    0.39870 (3) obj. 284.867 iterations 48
+Cbc0038I Pass  13: suminf.    0.13290 (1) obj. 284.867 iterations 1486
+Cbc0038I Solution found of 284.867
+Cbc0038I Branch and bound needed to clear up 1 general integers
+Cbc0038I Full problem 1469 rows 21736 columns, reduced to 239 rows 439 columns
+Cbc0038I Cleaned solution of 284
+Cbc0038I Before mini branch and bound, 20046 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1468 rows 21736 columns, reduced to 1445 rows 1690 columns
+Cbc0038I Mini branch and bound did not improve solution (83.09 seconds)
+Cbc0038I Round again with cutoff of 270.534
+Cbc0038I Pass  14: suminf.  161.11551 (744) obj. 270.534 iterations 1091
+Cbc0038I Pass  15: suminf.  103.20134 (452) obj. 270.534 iterations 3600
+Cbc0038I Pass  16: suminf.   57.81826 (248) obj. 270.534 iterations 2546
+Cbc0038I Pass  17: suminf.   23.20076 (60) obj. 270.534 iterations 2984
+Cbc0038I Pass  18: suminf.   17.56819 (47) obj. 270.534 iterations 284
+Cbc0038I Pass  19: suminf.   12.53410 (27) obj. 270.534 iterations 601
+Cbc0038I Pass  20: suminf.   12.53410 (27) obj. 270.534 iterations 6
+Cbc0038I Pass  21: suminf.    1.39771 (3) obj. 270.534 iterations 1917
+Cbc0038I Pass  22: suminf.    1.39771 (3) obj. 270.534 iterations 15
+Cbc0038I Pass  23: suminf.    1.06819 (4) obj. 270.534 iterations 1204
+Cbc0038I Solution found of 270.534
+Cbc0038I Branch and bound needed to clear up 4 general integers
+Cbc0038I Full problem 1469 rows 21736 columns, reduced to 186 rows 343 columns
+Cbc0038I Cleaned solution of 270
+Cbc0038I Rounding solution of 268 is better than previous of 270
+
+Cbc0038I Before mini branch and bound, 20053 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 1468 rows 21736 columns, reduced to 1447 rows 1683 columns
+Cbc0038I Mini branch and bound did not improve solution (123.55 seconds)
+Cbc0038I Round again with cutoff of 253.101
+Cbc0038I Pass  24: suminf.  155.42956 (772) obj. 253.101 iterations 1716
+Cbc0038I Pass  25: suminf.  113.10602 (493) obj. 253.101 iterations 3643
+Cbc0038I Pass  26: suminf.   58.97392 (297) obj. 253.101 iterations 3612
+Cbc0038I Pass  27: suminf.    5.00000 (25) obj. 253.101 iterations 7467
+Cbc0038I Pass  28: suminf.    3.36338 (12) obj. 253.101 iterations 860
+Cbc0038I Pass  29: suminf.    2.89890 (7) obj. 253.101 iterations 5222
+Cbc0038I Pass  30: suminf.    2.89671 (10) obj. 253.101 iterations 378
+Cbc0038I Pass  31: suminf.    0.101127 (157.49 seconds)
+Cbc0010I After 314 nodes, 170 on tree, 135613 best solution, best possible 99402.327 (158.24 seconds)
+Cbc0010I After 317 nodes, 171 on tree, 135613 best solution, best possible 99402.327 (158.95 seconds)
+Cbc0010I After 320 nodes, 173 on tree, 135613 best solution, best possible 99402.327 (159.85 seconds)
+Cbc0010I After 324 nodes, 175 on tree, 135613 best solution, best possible 99402.327 (160.57 seconds)
+Cbc0010I After 326 nodes, 176 on tree, 135613 best solution, best possible 99402.327 (161.38 seconds)
+Cbc0010I After 328 nodes, 177 on tree, 135613 best solution, best possible 99402.327 (162.10 seconds)
+Cbc0010I After 331 nodes, 178 on tree, 135613 best solution, best possible 99402.327 (162.99 seconds)
+Cbc0010I After 335 nodes, 180 on tree, 135613 best solution, best possible 99402.327 (163.99 seconds)
+Cbc0010I After 337 nodes, 181 on tree, 135613 best solution, best possible 99402.327 (164.71 seconds)
+Cbc0010I After 340 nodes, 183 on tree, 135613 best solution, best possible 99402.327 (166.07 seconds)
+Cbc0010I After 342 nodes, 184 on tree, 135613 best solution, best possible 99402.327 (167.00 seconds)
+Cbc0010I After 344 nodes, 185 on tree, 135613 best solution, best possible 99402.327 (167.81 seconds)
+Cbc0010I After 346 nodes, 186 on tree, 135613 best solution, best possible 99402.327 (168.56 seconds)
+Cbc0010I After 348 nodes, 187 on tree, 135613 best solution, best possible 99402.327 (169.59 seconds)
+Cbc0010I After 351 nodes, 188 on tree, 135613 best solution, best possible 99402.327 (170.38 seconds)
+Cbc0010I After 353 nodes, 189 on tree, 135613 best solution, best possible 99402.327 (171.26 seconds)
+Cbc0010I After 356 nodes, 191 on tree, 135613 best solution, best possible 99402.327 (172.26 seconds)
+Cbc0010I After 358 nodes, 192 on tree, 135613 best solution, best possible 99402.327 (173.21 seconds)
+Cbc0010I After 360 nodes, 193 on tree, 135613 best solution, best possible 99402.327 (174.08 seconds)
+Cbc0010I After 363 nodes, 194 on tree, 135613 best solution, best possible 99402.327 (174.93 seconds)
+Cbc0010I After 367 nodes, 196 on tree, 135613 best solution, best possible 99402.327 (175.77 seconds)
+Cbc0010I After 370 nodes, 198 on tree, 135613 best solution, best possible 99402.327 (176.54 seconds)
+Cbc0010I After 372 nodes, 199 on tree, 135613 best solution, best possible 99402.327 (177.54 seconds)
+Cbc0010I After 375 nodes, 200 on tree, 135613 best solution, best possible 99402.327 (178.55 seconds)
+Cbc0010I After 377 nodes, 201 on tree, 135613 best solution, best possible 99402.327 (179.71 seconds)
+Cbc0010I After 379 nodes, 203 on tree, 135613 best solution, best possible 99402.327 (180.68 seconds)
+Cbc0010I After 381 nodes, 203 on tree, 135613 best solution, best possible 99402.327 (181.72 seconds)
+Cbc0010I After 383 nodes, 204 on tree, 135613 best solution, best possible 99402.327 (182.60 seconds)
+Cbc0010I After 386 nodes, 206 on tree, 135613 best solution, best possible 99402.327 (183.45 seconds)
+Cbc0010I After 390 nodes, 208 on tree, 135613 best solution, best possible 99402.327 (184.29 seconds)
+Cbc0010I After 393 nodes, 210 on tree, 135613 best solution, best possible 99402.327 (185.04 seconds)
+Cbc0010I After 396 nodes, 211 on tree, 135613 best solution, best possible 99402.327 (186.15 seconds)
+Cbc0010I After 398 nodes, 212 on tree, 135613 best solution, best possible 99402.327 (187.39 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 223 rows 273 columns
+Cbc0010I After 400 nodes, 213 on tree, 135613 best solution, best possible 99402.327 (188.28 seconds)
+Cbc0010I After 404 nodes, 216 on tree, 135613 best solution, best possible 99402.327 (189.12 seconds)
+Cbc0010I After 407 nodes, 217 on tree, 135613 best solution, best possible 99402.327 (190.12 seconds)
+Cbc0010I After 410 nodes, 219 on tree, 135613 best solution, best possible 99402.327 (190.88 seconds)
+Cbc0010I After 413 nodes, 220 on tree, 135613 best solution, best possible 99402.327 (191.67 seconds)
+Cbc0010I After 417 nodes, 222 on tree, 135613 best solution, best possible 99402.327 (192.42 seconds)
+Cbc0010I After 422 nofter 437 nodes, 237 on tree, 12444 best solution, best possible 12229.626 (157.44 seconds)
+Cbc0010I After 445 nodes, 241 on tree, 12444 best solution, best possible 12229.626 (158.18 seconds)
+Cbc0010I After 459 nodes, 247 on tree, 12444 best solution, best possible 12229.626 (158.93 seconds)
+Cbc0010I After 473 nodes, 254 on tree, 12444 best solution, best possible 12229.626 (159.66 seconds)
+Cbc0010I After 486 nodes, 261 on tree, 12444 best solution, best possible 12229.626 (160.38 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 688 rows 53 columns
+Cbc0012I Integer solution of 12376 found by RINS after 45877 iterations and 500 nodes (162.90 seconds)
+Cbc0010I After 500 nodes, 268 on tree, 12376 best solution, best possible 12229.626 (162.90 seconds)
+Cbc0010I After 510 nodes, 274 on tree, 12376 best solution, best possible 12229.626 (163.65 seconds)
+Cbc0010I After 526 nodes, 281 on tree, 12376 best solution, best possible 12229.626 (164.35 seconds)
+Cbc0010I After 545 nodes, 290 on tree, 12376 best solution, best possible 12229.626 (165.11 seconds)
+Cbc0010I After 564 nodes, 300 on tree, 12376 best solution, best possible 12229.626 (165.82 seconds)
+Cbc0010I After 581 nodes, 309 on tree, 12376 best solution, best possible 12229.626 (166.56 seconds)
+Cbc0010I After 597 nodes, 317 on tree, 12376 best solution, best possible 12229.626 (167.28 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 607 rows 44 columns
+Cbc0010I After 600 nodes, 318 on tree, 12376 best solution, best possible 12229.626 (168.08 seconds)
+Cbc0010I After 614 nodes, 325 on tree, 12376 best solution, best possible 12229.626 (168.92 seconds)
+Cbc0010I After 620 nodes, 328 on tree, 12376 best solution, best possible 12229.626 (169.70 seconds)
+Cbc0010I After 627 nodes, 332 on tree, 12376 best solution, best possible 12229.626 (170.62 seconds)
+Cbc0010I After 642 nodes, 339 on tree, 12376 best solution, best possible 12229.626 (171.36 seconds)
+Cbc0010I After 654 nodes, 346 on tree, 12376 best solution, best possible 12229.626 (172.08 seconds)
+Cbc0010I After 664 nodes, 351 on tree, 12376 best solution, best possible 12229.626 (172.92 seconds)
+Cbc0010I After 670 nodes, 354 on tree, 12376 best solution, best possible 12229.626 (173.66 seconds)
+Cbc0010I After 680 nodes, 358 on tree, 12376 best solution, best possible 12229.626 (174.45 seconds)
+Cbc0010I After 684 nodes, 361 on tree, 12376 best solution, best possible 12229.626 (175.18 seconds)
+Cbc0010I After 695 nodes, 366 on tree, 12376 best solution, best possible 12229.626 (175.97 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 692 rows 55 columns
+Cbc0010I After 700 nodes, 368 on tree, 12376 best solution, best possible 12229.626 (178.95 seconds)
+Cbc0010I After 716 nodes, 376 on tree, 12376 best solution, best possible 12229.626 (179.68 seconds)
+Cbc0010I After 731 nodes, 384 on tree, 12376 best solution, best possible 12229.626 (180.46 seconds)
+Cbc0010I After 740 nodes, 388 on tree, 12376 best solution, best possible 12229.626 (181.24 seconds)
+Cbc0010I After 749 nodes, 394 on tree, 12376 best solution, best possible 12229.626 (182.09 seconds)
+Cbc0010I After 758 nodes, 398 on tree, 12376 best solution, best possible 12229.626 (182.88 seconds)
+Cbc0010I After 770 nodes, 404 on tree, 12376 best solution, best possible 12229.626 (183.59 seconds)
+Cbc0010I After 786 nodes, 411 on tree, 12376 best solution, best possible 12229.626 (184.35 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 562 rows 46 columns
+Cbc0010I After 800 nodes, 419 on tree, 12376 best solution, best possible 12229.626 (186.15 seconds)
+Cbc0010I After 818 nodes, 429 on tree, 12376 best solution, best possible 12229.626 (186.88 seconds)
+Cbc0010I After 834 nodes, 435 on tree, 12376 best solution, best possible 12229.626 (187.59 seconds)
+Cbc0010I After 849 nodes, 442 on tree, 12376 best solution, best possible 12229.626 (188.31 seconds)
+Cbc0010I After 858 nodes, 446 on tree, 12376 best solution, best possible 12229.626 (189.03 seconds)
+Cbc0010I After 865 nodes, 450 on tree, 12376 best solution,des, 225 on tree, 135613 best solution, best possible 99402.327 (193.86 seconds)
+Cbc0010I After 423 nodes, 225 on tree, 135613 best solution, best possible 99402.327 (194.57 seconds)
+Cbc0010I After 425 nodes, 226 on tree, 135613 best solution, best possible 99402.327 (195.62 seconds)
+Cbc0010I After 427 nodes, 226 on tree, 135613 best solution, best possible 99402.327 (196.63 seconds)
+Cbc0010I After 432 nodes, 229 on tree, 135613 best solution, best possible 99402.327 (197.55 seconds)
+Cbc0010I After 434 nodes, 230 on tree, 135613 best solution, best possible 99402.327 (198.69 seconds)
+Cbc0010I After 438 nodes, 232 on tree, 135613 best solution, best possible 99402.327 (199.60 seconds)
+Cbc0010I After 442 nodes, 235 on tree, 135613 best solution, best possible 99402.327 (200.42 seconds)
+Cbc0010I After 443 nodes, 235 on tree, 135613 best solution, best possible 99402.327 (201.65 seconds)
+Cbc0010I After 445 nodes, 236 on tree, 135613 best solution, best possible 99402.327 (202.71 seconds)
+Cbc0010I After 451 nodes, 239 on tree, 135613 best solution, best possible 99402.327 (203.43 seconds)
+Cbc0010I After 456 nodes, 242 on tree, 135613 best solution, best possible 99402.327 (204.40 seconds)
+Cbc0010I After 459 nodes, 243 on tree, 135613 best solution, best possible 99402.327 (205.23 seconds)
+Cbc0010I After 462 nodes, 244 on tree, 135613 best solution, best possible 99402.327 (206.05 seconds)
+Cbc0010I After 464 nodes, 245 on tree, 135613 best solution, best possible 99402.327 (206.79 seconds)
+Cbc0010I After 466 nodes, 246 on tree, 135613 best solution, best possible 99402.327 (207.55 seconds)
+Cbc0010I After 469 nodes, 248 on tree, 135613 best solution, best possible 99402.327 (208.48 seconds)
+Cbc0010I After 471 nodes, 248 on tree, 135613 best solution, best possible 99402.327 (209.33 seconds)
+Cbc0010I After 474 nodes, 250 on tree, 135613 best solution, best possible 99402.327 (210.30 seconds)
+Cbc0010I After 477 nodes, 252 on tree, 135613 best solution, best possible 99402.327 (211.03 seconds)
+Cbc0010I After 481 nodes, 253 on tree, 135613 best solution, best possible 99402.327 (211.88 seconds)
+Cbc0010I After 486 nodes, 256 on tree, 135613 best solution, best possible 99402.327 (212.98 seconds)
+Cbc0010I After 490 nodes, 258 on tree, 135613 best solution, best possible 99402.327 (213.74 seconds)
+Cbc0010I After 494 nodes, 260 on tree, 135613 best solution, best possible 99402.327 (214.62 seconds)
+Cbc0010I After 497 nodes, 261 on tree, 135613 best solution, best possible 99402.327 (215.50 seconds)
+Cbc0010I After 499 nodes, 262 on tree, 135613 best solution, best possible 99402.327 (216.29 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 264 rows 317 columns
+Cbc0010I After 501 nodes, 263 on tree, 135613 best solution, best possible 99402.327 (217.06 seconds)
+Cbc0010I After 503 nodes, 264 on tree, 135613 best solution, best possible 99402.327 (217.84 seconds)
+Cbc0010I After 505 nodes, 265 on tree, 135613 best solution, best possible 99402.327 (219.26 seconds)
+Cbc0010I After 507 nodes, 267 on tree, 135613 best solution, best possible 99402.327 (220.25 seconds)
+Cbc0010I After 508 nodes, 267 on tree, 135613 best solution, best possible 99402.327 (221.05 seconds)
+Cbc0010I After 510 nodes, 268 on tree, 135613 best solution, best possible 99402.327 (221.91 seconds)
+Cbc0010I After 514 nodes, 270 on tree, 135613 best solution, best possible 99402.327 (222.63 seconds)
+Cbc0010I After 516 nodes, 271 on tree, 135613 best solution, best possible 99402.327 (223.39 seconds)
+Cbc0010I After 522 nodes, 274 on tree, 135613 best solution, best possible 99402.327 (224.44 seconds)
+Cbc0010I After 526 nodes, 276 on tree, 135613 best solution, best possible 99402.327 (225.46 seconds)
+Cbc0010I After 532 nodes, 279 on tree, 135613 best solution, best possible 99402.327 (226.36 seconds)
+Cbc0010I After 535 nodes, 280 on tree, 135613 best solution, best possible 99402.327 (227.15 seconds)
+Cbc0010I After 539 nodes, 282 on tree, 135613 best solution, best possible 99402.327 (227.93 seconds)
+Cbc0010I After 543 nodes, 285 on tree, 135613 best solution, bCgl0003I 284 fixed, 0 tightened bounds, 0 strengthened rows, 0 substitutions
+Cgl0003I 104 fixed, 0 tightened bounds, 174 strengthened rows, 0 substitutions
+Cgl0003I 46 fixed, 0 tightened bounds, 39 strengthened rows, 0 substitutions
+Cgl0003I 12 fixed, 0 tightened bounds, 31 strengthened rows, 0 substitutions
+Cgl0003I 4 fixed, 0 tightened bounds, 27 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 187 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 102 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 74 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 27 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 3 strengthened rows, 0 substitutions
+Cgl0004I processed model has 848 rows, 15810 columns (15810 integer (15000 of which binary)) and 37171 elements
+Coin3009W Conflict graph built in 0.013 seconds, density: 0.004%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty sparseSpace 304268 affine 41266 coefficient count 57925
+Cbc0045I Nauty did not find any useful orbits in time 5.67
+Cbc0038I Initial state - 421 integers unsatisfied sum - 57.6706
+Cbc0038I Pass   1: suminf.   37.65047 (430) obj. 13899.2 iterations 967
+Cbc0038I Pass   2: suminf.   36.35104 (430) obj. 13919.2 iterations 15
+Cbc0038I Pass   3: suminf.   34.21252 (425) obj. 13771.5 iterations 167
+Cbc0038I Pass   4: suminf.   34.95553 (430) obj. 13882.8 iterations 136
+Cbc0038I Pass   5: suminf.   34.23739 (425) obj. 13857.2 iterations 36
+Cbc0038I Pass   6: suminf.   34.34397 (428) obj. 13888.1 iterations 7
+Cbc0038I Pass   7: suminf.   35.17504 (426) obj. 13808.5 iterations 54
+Cbc0038I Pass   8: suminf.   49.94277 (497) obj. 22208.2 iterations 656
+Cbc0038I Pass   9: suminf.   45.49151 (490) obj. 22787.5 iterations 173
+Cbc0038I Pass  10: suminf.   45.50577 (490) obj. 22795.5 iterations 1
+Cbc0038I Pass  11: suminf.   44.59300 (486) obj. 23388.9 iterations 98
+Cbc0038I Pass  12: suminf.   44.95261 (492) obj. 23369 iterations 56
+Cbc0038I Pass  13: suminf.   44.96686 (492) obj. 23377 iterations 1
+Cbc0038I Pass  14: suminf.   44.80655 (484) obj. 23407.1 iterations 91
+Cbc0038I Pass  15: suminf.   44.77530 (493) obj. 23361.1 iterations 59
+Cbc0038I Pass  16: suminf.   44.78956 (493) obj. 23369.1 iterations 1
+Cbc0038I Pass  17: suminf.   44.40985 (488) obj. 23384.6 iterations 67
+Cbc0038I Pass  18: suminf.   44.73052 (494) obj. 23361 iterations 44
+Cbc0038I Pass  19: suminf.   44.74477 (494) obj. 23369 iterations 1
+Cbc0038I Pass  20: suminf.   44.67652 (486) obj. 23314.1 iterations 150
+Cbc0038I Pass  21: suminf.   44.08064 (491) obj. 23354.2 iterations 109
+Cbc0038I Pass  22: suminf.   44.10844 (491) obj. 23362.2 iterations 2
+Cbc0038I Pass  23: suminf.   44.13652 (492) obj. 23350.1 iterations 47
+Cbc0038I Pass  24: suminf.   44.06372 (492) obj. 23360.4 iterations 33
+Cbc0038I Pass  25: suminf.   45.21194 (489) obj. 23407.5 iterations 145
+Cbc0038I Pass  26: suminf.   43.60332 (490) obj. 23393.8 iterations 104
+Cbc0038I Pass  27: suminf.   43.61758 (490) obj. 23401.8 iterations 1
+Cbc0038I Pass  28: suminf.   43.72047 (489) obj. 23374.8 iterations 47
+Cbc0038I Pass  29: suminf.   43.55852 (491) obj. 23392 iterations 34
+Cbc0038I Pass  30: suminf.   43.57277 (491) obj. 23400 iterations 1
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 14176 integers at bound fixed and 0 continuous
+Cbc0038I Mini branch and bound did not improve solution (8.70 seconds)
+Cbc0038I After 8.70 seconds - Feasibility pump exiting - took 1.11 seconds
+Cbc0031I 2636 added rows had average density of 40.674507
+Cbc0013I At root node, 2636 cuts changed objective from 8329.7531 to 8500.1733 in 42 passes
+Cbc0014I Cut generator 0 (Probing) - 1173 row cuts average 4.3 elements, 7 column cuts (149 active)  in 2.293 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 1350 row cuts average 173.0 elements, 0 column cuts (0 active)  in 27.238 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 1238 row cuts average 6.7 eleme best possible 12229.626 (189.76 seconds)
+Cbc0010I After 876 nodes, 455 on tree, 12376 best solution, best possible 12229.626 (190.50 seconds)
+Cbc0010I After 886 nodes, 460 on tree, 12376 best solution, best possible 12229.626 (191.22 seconds)
+Cbc0010I After 894 nodes, 465 on tree, 12376 best solution, best possible 12229.626 (192.00 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 610 rows 46 columns
+Cbc0010I After 900 nodes, 467 on tree, 12376 best solution, best possible 12229.626 (195.12 seconds)
+Cbc0010I After 917 nodes, 476 on tree, 12376 best solution, best possible 12229.626 (195.82 seconds)
+Cbc0010I After 935 nodes, 485 on tree, 12376 best solution, best possible 12229.626 (196.54 seconds)
+Cbc0010I After 951 nodes, 493 on tree, 12376 best solution, best possible 12229.626 (197.27 seconds)
+Cbc0010I After 968 nodes, 501 on tree, 12376 best solution, best possible 12229.626 (198.01 seconds)
+Cbc0010I After 983 nodes, 510 on tree, 12376 best solution, best possible 12229.626 (198.74 seconds)
+Cbc0010I After 999 nodes, 517 on tree, 12376 best solution, best possible 12229.626 (199.49 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 986 rows 108 columns
+Cbc0010I After 1000 nodes, 517 on tree, 12376 best solution, best possible 12229.626 (207.83 seconds)
+Cbc0010I After 1007 nodes, 523 on tree, 12376 best solution, best possible 12229.626 (208.60 seconds)
+Cbc0010I After 1014 nodes, 530 on tree, 12376 best solution, best possible 12229.626 (209.54 seconds)
+Cbc0010I After 1024 nodes, 540 on tree, 12376 best solution, best possible 12229.626 (210.25 seconds)
+Cbc0010I After 1033 nodes, 549 on tree, 12376 best solution, best possible 12229.626 (210.97 seconds)
+Cbc0010I After 1043 nodes, 559 on tree, 12376 best solution, best possible 12229.626 (211.68 seconds)
+Cbc0010I After 1052 nodes, 568 on tree, 12376 best solution, best possible 12229.626 (212.41 seconds)
+Cbc0010I After 1067 nodes, 583 on tree, 12376 best solution, best possible 12229.626 (213.12 seconds)
+Cbc0010I After 1081 nodes, 593 on tree, 12376 best solution, best possible 12229.626 (213.92 seconds)
+Cbc0010I After 1088 nodes, 600 on tree, 12376 best solution, best possible 12229.626 (214.64 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1062 rows 95 columns
+Cbc0010I After 1100 nodes, 610 on tree, 12376 best solution, best possible 12229.626 (224.51 seconds)
+Cbc0010I After 1117 nodes, 625 on tree, 12376 best solution, best possible 12229.626 (225.29 seconds)
+Cbc0010I After 1121 nodes, 629 on tree, 12376 best solution, best possible 12229.626 (226.11 seconds)
+Cbc0010I After 1129 nodes, 636 on tree, 12376 best solution, best possible 12229.626 (226.81 seconds)
+Cbc0010I After 1142 nodes, 645 on tree, 12376 best solution, best possible 12229.626 (227.57 seconds)
+Cbc0010I After 1153 nodes, 643 on tree, 12376 best solution, best possible 12229.626 (228.28 seconds)
+Cbc0010I After 1174 nodes, 643 on tree, 12376 best solution, best possible 12229.626 (229.02 seconds)
+Cbc0010I After 1193 nodes, 643 on tree, 12376 best solution, best possible 12229.626 (229.72 seconds)
+Cbc0038I Full problem 1502 rows 3181 columns, reduced to 1063 rows 99 columns
+Cbc0010I After 1200 nodes, 642 on tree, 12376 best solution, best possible 12229.626 (235.89 seconds)
+Cbc0010I After 1207 nodes, 643 on tree, 12376 best solution, best possible 12229.626 (236.65 seconds)
+Cbc0010I After 1218 nodes, 646 on tree, 12376 best solution, best possible 12229.626 (237.37 seconds)
+Cbc0010I After 1229 nodes, 652 on tree, 12376 best solution, best possible 12229.626 (238.13 seconds)
+Cbc0010I After 1249 nodes, 650 on tree, 12376 best solution, best possible 12229.626 (238.86 seconds)
+Cbc0010I After 1282 nodes, 657 on tree, 12376 best solution, best possible 12229.626 (239.58 seconds)
+Cbc0010I After 1314 nodes, 654 on tree, 12376 best solution, best possible 12229.626 (240.29 seconds)
+Cbc0010I After 1347 nodes, 653 on tree, 12376 best solution, best possible 12229.626 (240.99 seconds)
+Cbc0010I After 1391 nodes, 653 on tree, 12376 best solution, best possible 12229.est possible 99402.327 (228.63 seconds)
+Cbc0010I After 546 nodes, 288 on tree, 135613 best solution, best possible 99402.327 (229.36 seconds)
+Cbc0010I After 548 nodes, 288 on tree, 135613 best solution, best possible 99402.327 (230.70 seconds)
+Cbc0010I After 550 nodes, 289 on tree, 135613 best solution, best possible 99402.327 (232.04 seconds)
+Cbc0010I After 552 nodes, 290 on tree, 135613 best solution, best possible 99402.327 (232.94 seconds)
+Cbc0010I After 555 nodes, 291 on tree, 135613 best solution, best possible 99402.327 (233.76 seconds)
+Cbc0010I After 557 nodes, 292 on tree, 135613 best solution, best possible 99402.327 (234.56 seconds)
+Cbc0010I After 563 nodes, 295 on tree, 135613 best solution, best possible 99402.327 (235.44 seconds)
+Cbc0010I After 568 nodes, 298 on tree, 135613 best solution, best possible 99402.327 (236.16 seconds)
+Cbc0010I After 572 nodes, 301 on tree, 135613 best solution, best possible 99402.327 (237.08 seconds)
+Cbc0010I After 577 nodes, 302 on tree, 135613 best solution, best possible 99402.327 (237.90 seconds)
+Cbc0010I After 581 nodes, 304 on tree, 135613 best solution, best possible 99402.327 (238.63 seconds)
+Cbc0010I After 586 nodes, 307 on tree, 135613 best solution, best possible 99402.327 (239.39 seconds)
+Cbc0010I After 592 nodes, 310 on tree, 135613 best solution, best possible 99402.327 (240.21 seconds)
+Cbc0010I After 596 nodes, 312 on tree, 135613 best solution, best possible 99402.327 (240.92 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 229 rows 277 columns
+Cbc0010I After 600 nodes, 314 on tree, 135613 best solution, best possible 99402.327 (241.99 seconds)
+Cbc0010I After 606 nodes, 318 on tree, 135613 best solution, best possible 99402.327 (242.98 seconds)
+Cbc0010I After 610 nodes, 319 on tree, 135613 best solution, best possible 99402.327 (243.96 seconds)
+Cbc0010I After 616 nodes, 323 on tree, 135613 best solution, best possible 99402.327 (244.92 seconds)
+Cbc0010I After 618 nodes, 323 on tree, 135613 best solution, best possible 99402.327 (245.87 seconds)
+Cbc0010I After 621 nodes, 325 on tree, 135613 best solution, best possible 99402.327 (246.64 seconds)
+Cbc0010I After 625 nodes, 327 on tree, 135613 best solution, best possible 99402.327 (247.35 seconds)
+Cbc0010I After 631 nodes, 331 on tree, 135613 best solution, best possible 99402.327 (248.12 seconds)
+Cbc0010I After 635 nodes, 332 on tree, 135613 best solution, best possible 99402.327 (248.83 seconds)
+Cbc0010I After 642 nodes, 336 on tree, 135613 best solution, best possible 99402.327 (250.09 seconds)
+Cbc0010I After 648 nodes, 338 on tree, 135613 best solution, best possible 99402.327 (250.93 seconds)
+Cbc0010I After 654 nodes, 341 on tree, 135613 best solution, best possible 99402.327 (251.78 seconds)
+Cbc0010I After 658 nodes, 343 on tree, 135613 best solution, best possible 99402.327 (252.57 seconds)
+Cbc0010I After 662 nodes, 345 on tree, 135613 best solution, best possible 99402.327 (253.34 seconds)
+Cbc0010I After 666 nodes, 347 on tree, 135613 best solution, best possible 99402.327 (254.04 seconds)
+Cbc0010I After 669 nodes, 348 on tree, 135613 best solution, best possible 99402.327 (254.78 seconds)
+Cbc0010I After 673 nodes, 351 on tree, 135613 best solution, best possible 99402.327 (255.49 seconds)
+Cbc0010I After 679 nodes, 355 on tree, 135613 best solution, best possible 99402.327 (256.27 seconds)
+Cbc0010I After 684 nodes, 356 on tree, 135613 best solution, best possible 99402.327 (257.06 seconds)
+Cbc0010I After 689 nodes, 358 on tree, 135613 best solution, best possible 99402.327 (257.80 seconds)
+Cbc0010I After 696 nodes, 362 on tree, 135613 best solution, best possible 99402.327 (258.75 seconds)
+Cbc0010I After 699 nodes, 363 on tree, 135613 best solution, best possible 99402.327 (259.47 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 222 rows 251 columns
+Cbc0010I After 701 nodes, 364 on tree, 135613 best solution, best possible 99402.327 (260.22 seconds)
+Cbc0010I After 704 nodes, 366 on tree, 135613 best solution, best possible 99402.327 (260.93 seconds)
+Cbc0010I After 710 nodes, 369 on tree, 135613 best solution, best possible 99402.327 (261.97 seconds)
+Cbc0010I After 712 nodes, 369 on tree, 135613 best solution, best possible 99402.327 (263.01 seconds)
+Cbc0010I After 715 nodes, 370 on tree, 135613 best solution, best possible 99402.327 (263.79 seconds)
+Cbc0010I After 718 nodes, 373 on tree, 135613 best solution, best possible 99402.327 (264.99 seconds)
+Cbc0010I After 720 nodes, 373 on tree, 135613 best solution, best possible 99402.327 (265.97 seconds)
+Cbc0010I After 722 nodes, 374 on tree, 135613 best solution, best possible 99402.327 (267.32 seconds)
+Cbc0010I After 724 nodes, 375 on tree, 135613 best solution, best possible 99402.327 (268.33 seconds)
+Cbc0010I After 726 nodes, 376 on tree, 135613 best solution, best possible 99402.327 (269.78 seconds)
+Cbc0010I After 727 nodes, 376 on tree, 135613 best solution, best possible 99402.327 (270.49 seconds)
+Cbc0010I After 729 nodes, 377 on tree, 135613 best solution, best possible 99402.327 (271.59 seconds)
+Cbc0010I After 734 nodes, 381 on tree, 135613 best solution, best possible 99402.327 (272.71 seconds)
+Cbc0010I After 737 nodes, 382 on tree, 135613 best solution, best possible 99402.327 (273.55 seconds)
+Cbc0010I After 739 nodes, 382 on tree, 135613 best solution, best possible 99402.327 (274.34 seconds)
+Cbc0010I After 743 nodes, 384 on tree, 135613 best solution, best possible 99402.327 (275.09 seconds)
+Cbc0010I After 748 nodes, 387 on tree, 135613 best solution, best possible 99402.327 (275.81 seconds)
+Cbc0010I After 752 nodes, 389 on tree, 135613 best solution, best possible 99402.327 (276.55 seconds)
+Cbc0010I After 755 nodes, 390 on tree, 135613 best solution, best possible 99402.327 (277.51 seconds)
+Cbc0010I After 760 nodes, 393 on tree, 135613 best solution, best possible 99402.327 (278.46 seconds)
+Cbc0010I After 764 nodes, 395 on tree, 135613 best solution, best possible 99402.327 (279.43 seconds)
+Cbc0010I After 768 nodes, 398 on tree, 135613 best solution, best possible 99402.327 (280.51 seconds)
+Cbc0010I After 772 nodes, 399 on tree, 135613 best solution, best possible 99402.327 (281.47 seconds)
+Cbc0010I After 778 nodes, 403 on tree, 135613 best solution, best possible 99402.327 (282.22 seconds)
+Cbc0010I After 781 nodes, 404 on tree, 135613 best solution, best possible 99402.327 (282.96 seconds)
+Cbc0010I After 784 nodes, 405 on tree, 135613 best solution, best possible 99402.327 (283.73 seconds)
+Cbc0010I After 788 nodes, 407 on tree, 135613 best solution, best possible 99402.327 (284.44 seconds)
+Cbc0010I After 791 nodes, 408 on tree, 135613 best solution, best possible 99402.327 (285.49 seconds)
+Cbc0010I After 793 nodes, 409 on tree, 135613 best solution, best possible 99402.327 (286.52 seconds)
+Cbc0010I After 795 nodes, 410 on tree, 135613 best solution, best possible 99402.327 (287.66 seconds)
+Cbc0010I After 798 nodes, 412 on tree, 135613 best solution, best possible 99402.327 (288.45 seconds)
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 230 rows 276 columns
+Cbc0010I After 800 nodes, 413 on tree, 135613 best solution, best possible 99402.327 (289.36 seconds)
+Cbc0010I After 803 nodes, 414 on tree, 135613 best solution, best possible 99402.327 (290.41 seconds)
+Cbc0010I After 812 nodes, 419 on tree, 135613 best solution, best possible 99402.327 (291.28 seconds)
+Cbc0010I After 816 nodes, 421 on tree, 135613 best solution, best possible 99402.327 (292.09 seconds)
+Cbc0010I After 822 nodes, 425 on tree, 135613 best solution, best possible 99402.327 (292.98 seconds)
+Cbc0010I After 828 nodes, 429 on tree, 135613 best solution, best possible 99402.327 (293.79 seconds)
+Cbc0010I After 832 nodes, 430 on tree, 135613 best solution, best possible 99402.327 (294.63 seconds)
+Cbc0010I After 838 nodes, 433 on tree, 135613 best solution, best possible 99402.327 (295.36 seconds)
+Cbc0010I After 842 nodes, 435 on tree, 135613 best solution, best possible 99402.327 (296.14 seconds)
+Cbc0010I After 847 nodes, 437 on tree, 135613 best solution, best possible 99402.327 (296.98 seconds)
+Cbc0010I After 852 nodes, 440 on tree, 135613 best solution, best p[09:54:41]   [CBC] t1722: status=OptimizationStatus.FEASIBLE obj=135613.0 解=有 wall=306s
+[09:54:44]   [CBC] pb-gfrd-pnc: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=310s
+[09:54:49]   [CBC] d20200: status=OptimizationStatus.FEASIBLE obj=12376.0 解=有 wall=314s
+[09:54:53]   t1722 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:54:55]   [CBC] ex1010-pi: status=OptimizationStatus.FEASIBLE obj=243.0 解=有 wall=320s
+[09:56:10]   ex1010-pi WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:57:08]   [CBC] f2000: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=453s
+[09:57:10]   d20200 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:57:17]   ex1010-pi 周期2 补修复成功 obj=409
+[09:57:17]   ex1010-pi 周期2 lam=1 viol=2 best_feas=243.0 翻转=0.1M elapsed=67s
+[09:57:22]   [CBC] ramos3: status=OptimizationStatus.FEASIBLE obj=383.0 解=有 wall=467s
+[09:57:45]   d20200 周期1 补修复成功 obj=14062
+[09:57:45]   d20200 周期1 lam=236 viol=16.5 best_feas=12376.0 翻转=0.0M elapsed=35s
+[09:57:48]   ex1010-pi 周期3 补修复成功 obj=400
+[09:57:48]   ex1010-pi 周期3 lam=1 viol=4 best_feas=243.0 翻转=0.2M elapsed=98s
+[09:58:21]   ex1010-pi 周期4 补修复成功 obj=411
+[09:58:21]   ex1010-pi 周期4 lam=1 viol=1 best_feas=243.0 翻转=0.2M elapsed=131s
+[09:58:22]   d20200 周期2 补修复成功 obj=14100
+[09:58:22]   d20200 周期2 lam=236 viol=13.6 best_feas=12376.0 翻转=0.0M elapsed=71s
+[09:58:57]   ex1010-pi 周期5 补修复成功 obj=410
+[09:58:57]   ex1010-pi 周期5 lam=1 viol=3 best_feas=243.0 翻转=0.3M elapsed=167s
+[09:59:03]   d20200 周期3 补修复成功 obj=14358
+[09:59:03]   d20200 周期3 lam=236 viol=16.2 best_feas=12376.0 翻转=0.0M elapsed=112s
+[09:59:35]   ex1010-pi 周期6 补修复成功 obj=403
+[09:59:35]   ex1010-pi 周期6 lam=1 viol=5 best_feas=243.0 翻转=0.3M elapsed=205s
+[09:59:36]   ramos3 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:59:43]   d20200 周期4 补修复成功 obj=14831
+[09:59:43]   d20200 周期4 lam=236 viol=13.9 best_feas=12376.0 翻转=0.0M elapsed=152s
+[10:00:04]   ex1010-pi 周期7 补修复成功 obj=416
+[10:00:04]   ex1010-pi 周期7 lam=1 viol=3 best_feas=243.0 翻转=0.4M elapsed=234s
+[10:00:13]   d20200 周期5 补修复成功 obj=14376
+[10:00:13]   d20200 周期5 lam=236 viol=17 best_feas=12376.0 翻转=0.0M elapsed=183s
+[10:00:47]   ex1010-pi 周期8 补修复成功 obj=407
+[10:00:47]   ex1010-pi 周期8 lam=1 viol=3 best_feas=243.0 翻转=0.5M elapsed=277s
+[10:01:06]   d20200 周期6 补修复成功 obj=14207
+[10:01:06]   d20200 周期6 lam=236 viol=20.3 best_feas=12376.0 翻转=0.0M elapsed=236s
+[10:01:37]   d20200 周期7 补修复成功 obj=14446
+[10:01:37]   d20200 周期7 lam=236 viol=18.5 best_feas=12376.0 翻转=0.0M elapsed=267s
+[10:01:49]   ex1010-pi 周期10 补修复成功 obj=420
+[10:01:49]   ex1010-pi 周期10 lam=1 viol=2 best_feas=243.0 翻转=0.6M elapsed=339s
+[10:01:51]   ramos3 周期4 lam=1 viol=0 best_feas=247.0 翻转=0.1M elapsed=134s
+[10:02:07]   d20200 周期8 补修复成功 obj=13914
+[10:02:07]   d20200 周期8 lam=236 viol=21.3 best_feas=12376.0 翻转=0.1M elapsed=297s
+[10:02:17]   ex1010-pi 周期11 补修复成功 obj=399
+[10:02:17]   ex1010-pi 周期11 lam=1 viol=4 best_feas=243.0 翻转=0.6M elapsed=367s
+[10:02:42]   d20200 周期9 补修复成功 obj=14156
+[10:02:42]   d20200 周期9 lam=236 viol=21.2 best_feas=12376.0 翻转=0.1M elapsed=332s
+[10:03:00]   ex1010-pi 周期12 lam=1 viol=0 best_feas=243.0 翻转=0.7M elapsed=410s
+[10:03:39]   d20200 周期10 补修复成功 obj=14062
+[10:03:39]   d20200 周期10 lam=236 viol=19 best_feas=12376.0 翻转=0.1M elapsed=389s
+[10:03:48]   ex1010-pi 周期13 补修复成功 obj=405
+[10:03:48]   ex1010-pi 周期13 lam=1 viol=1 best_feas=243.0 翻转=0.7M elapsed=458s
+[10:03:53]   ramos3 周期7 补修复成功 obj=247
+[10:03:53]   ramos3 周期7 lam=1 viol=2 best_feas=247.0 翻转=0.2M elapsed=256s
+[10:04:35]   d20200 周期11 补修复成功 obj=14157
+[10:04:35]   d20200 周期11 lam=236 viol=16.2 best_feas=12376.0 翻转=0.1M elapsed=445s
+[10:04:37]   ex1010-pi 周期14 补修复成功 obj=397
+[10:04:37]   ex1010-pi 周期14 lam=1 viol=1 best_feas=243.0 翻转=0.8M elapsed=507s
+[10:04:46]   ramos3 周期8 补修复成功 obj=251
+[10:04:46]   ramos3 周期8 lam=1 viol=1 best_feas=247.0 翻转=0.2M elapsed=309s
+[10:05:33]   ex1010-pi 周期15 补修复成功 obj=411
+[10:05:33]   ex1010-pi 周期15 lam=1 viol=1 best_feas=243.0 翻转=0.8M elapsed=563s
+[10:05:37]   d20200 周期12 补修复成功 obj=13910
+[10:05:37]   d20200 周期12 lam=236 viol=19.2 best_feas=12376.0 翻转=0.1M elapsed=507s
+[10:06:14]   t1722 周期1 lam=8.06e+03 viol=15 best_feas=135613.0 翻转=0.0M elapsed=681s
+[10:06:19]   ex1010-pi 周期16 补修复成功 obj=399
+[10:06:19]   ex1010-pi 周期16 lam=1 viol=5 best_feas=243.0 翻转=0.9M elapsed=609s
+[10:06:29]   d20200 周期13 补修复成功 obj=14353
+[10:06:29]   d20200 周期13 lam=236 viol=16.9 best_feas=12376.0 翻转=0.1M elapsed=559s
+[10:07:08]   ex1010-pi 周期17 补修复成功 obj=415
+[10:07:08]   ex1010-pi 周期17 lam=1 viol=1 best_feas=243.0 翻转=0.9M elapsed=658s
+[10:07:24]   d20200 周期14 补修复成功 obj=14417
+[10:07:24]   d20200 周期14 lam=236 viol=18.2 best_feas=12376.0 翻转=0.1M elapsed=614s
+[10:08:00]   ex1010-pi 周期18 补修复成功 obj=410
+[10:08:00]   ex1010-pi 周期18 lam=1 viol=1 best_feas=243.0 翻转=1.0M elapsed=710s
+[10:08:05]   ramos3 周期12 补修复成功 obj=252
+[10:08:05]   ramos3 周期12 lam=1 viol=1 best_feas=245.0 翻转=0.3M elapsed=508s
+[10:08:14]   f2000 WalkSAT修复: 可行=False 最好viol=34 耗时=810.0s
+[10:08:19]   d20200 周期15 补修复成功 obj=13995
+[10:08:19]   d20200 周期15 lam=236 viol=22.3 best_feas=12376.0 翻转=0.1M elapsed=669s
+[10:08:21]   pb-gfrd-pnc WalkSAT修复: 可行=False 最好viol=0.2673 耗时=810.0s
+[10:08:49]   ex1010-pi 周期19 补修复成功 obj=393
+[10:08:49]   ex1010-pi 周期19 lam=1 viol=1 best_feas=243.0 翻转=1.1M elapsed=759s
+[10:08:50]   ramos3 周期13 补修复成功 obj=247
+[10:08:50]   ramos3 周期13 lam=1 viol=1 best_feas=245.0 翻转=0.4M elapsed=554s
+[10:09:10]   d20200 周期16 补修复成功 obj=14443
+[10:09:10]   d20200 周期16 lam=236 viol=19.5 best_feas=12376.0 翻转=0.1M elapsed=720s
+[10:09:32]   ex1010-pi 周期20 补修复成功 obj=401
+[10:09:32]   ex1010-pi 周期20 lam=1 viol=1 best_feas=243.0 翻转=1.1M elapsed=802s
+[10:09:49]   d20200 周期17 补修复成功 obj=14093
+[10:09:49]   d20200 周期17 lam=236 viol=12.3 best_feas=12376.0 翻转=0.1M elapsed=759s
+[10:10:01]   t1722 周期2 lam=8.06e+03 viol=293 best_feas=135613.0 翻转=0.0M elapsed=908s
+[10:10:01]   ex1010-pi 周期21 补修复成功 obj=403
+[10:10:01]   ex1010-pi 周期21 lam=1 viol=1 best_feas=243.0 翻转=1.2M elapsed=831s
+[10:10:24]   d20200 周期18 补修复成功 obj=13880
+[10:10:24]   d20200 周期18 lam=236 viol=17.6 best_feas=12376.0 翻转=0.1M elapsed=794s
+[10:10:29]   ramos3 周期16 补修复成功 obj=250
+[10:10:29]   ramos3 周期16 lam=1 viol=1 best_feas=245.0 翻转=0.5M elapsed=652s
+[10:10:30]   ex1010-pi 周期22 补修复成功 obj=409
+[10:10:30]   ex1010-pi 周期22 lam=1 viol=2 best_feas=243.0 翻转=1.2M elapsed=860s
+[10:10:50]   d20200 周期19 补修复成功 obj=13998
+[10:10:50]   d20200 周期19 lam=236 viol=24.7 best_feas=12376.0 翻转=0.1M elapsed=820s
+[10:10:53]   ramos3 周期17 补修复成功 obj=246
+[10:10:53]   ramos3 周期17 lam=1 viol=2 best_feas=245.0 翻转=0.5M elapsed=677s
+[10:10:54]   ex1010-pi 周期23 补修复成功 obj=399
+[10:10:54]   ex1010-pi 周期23 lam=1 viol=3 best_feas=243.0 翻转=1.3M elapsed=884s
+[10:11:17]   d20200 周期20 补修复成功 obj=14229
+[10:11:17]   d20200 周期20 lam=236 viol=15.2 best_feas=12376.0 翻转=0.1M elapsed=846s
+[10:11:17]   ramos3 周期18 补修复成功 obj=247
+[10:11:17]   ramos3 周期18 lam=1 viol=3 best_feas=245.0 翻转=0.5M elapsed=700s
+[10:11:18]   ex1010-pi 周期24 补修复成功 obj=399
+[10:11:18]   ex1010-pi 周期24 lam=1 viol=4 best_feas=243.0 翻转=1.3M elapsed=908s
+[10:11:41]   ramos3 周期19 补修复成功 obj=251
+[10:11:41]   ramos3 周期19 lam=1 viol=2 best_feas=245.0 翻转=0.5M elapsed=725s
+[10:11:43]   ex1010-pi 周期25 补修复成功 obj=409
+[10:11:43]   ex1010-pi 周期25 lam=1 viol=3 best_feas=243.0 翻转=1.4M elapsed=933s
+[10:11:43]   d20200 周期21 补修复成功 obj=13990
+[10:11:43]   d20200 周期21 lam=236 viol=20 best_feas=12376.0 翻转=0.1M elapsed=873s
+[10:11:58]   f2000 周期1 lam=2 viol=34 best_feas=None 翻转=0.0M elapsed=1035s
+[10:12:04]   ramos3 周期20 lam=1 viol=0 best_feas=244.0 翻转=0.6M elapsed=748s
+[10:12:07]   ex1010-pi 周期26 补修复成功 obj=413
+[10:12:07]   ex1010-pi 周期26 lam=1 viol=2 best_feas=243.0 翻转=1.4M elapsed=957s
+[10:12:09]   d20200 周期22 补修复成功 obj=14369
+[10:12:09]   d20200 周期22 lam=236 viol=21.2 best_feas=12376.0 翻转=0.1M elapsed=899s
+[10:12:28]   ramos3 周期21 补修复成功 obj=248
+[10:12:28]   ramos3 周期21 lam=1 viol=2 best_feas=244.0 翻转=0.6M elapsed=771s
+[10:12:31]   ex1010-pi 周期27 补修复成功 obj=396
+[10:12:31]   ex1010-pi 周期27 lam=1 viol=2 best_feas=243.0 翻转=1.5M elapsed=981s
+[10:12:34]   d20200 周期23 补修复成功 obj=14146
+[10:12:34]   d20200 周期23 lam=236 viol=19.9 best_feas=12376.0 翻转=0.1M elapsed=924s
+[10:12:54]   ex1010-pi 周期28 补修复成功 obj=399
+[10:12:54]   ex1010-pi 周期28 lam=1 viol=1 best_feas=243.0 翻转=1.5M elapsed=1004s
+[10:13:01]   d20200 周期24 补修复成功 obj=14733
+[10:13:01]   d20200 周期24 lam=236 viol=20.9 best_feas=12376.0 翻转=0.1M elapsed=950s
+[10:13:27]   d20200 周期25 补修复成功 obj=13978
+[10:13:27]   d20200 周期25 lam=236 viol=16.9 best_feas=12376.0 翻转=0.2M elapsed=977s
+[10:13:39]   ramos3 周期24 lam=1 viol=0 best_feas=244.0 翻转=0.7M elapsed=842s
+[10:13:42]   ex1010-pi 周期30 补修复成功 obj=410
+[10:13:42]   ex1010-pi 周期30 lam=1 viol=1 best_feas=243.0 翻转=1.7M elapsed=1052s
+[10:13:54]   d20200 周期26 补修复成功 obj=13964
+[10:13:54]   d20200 周期26 lam=236 viol=13.9 best_feas=12376.0 翻转=0.2M elapsed=1003s
+[10:14:06]   ex1010-pi 周期31 补修复成功 obj=412
+[10:14:06]   ex1010-pi 周期31 lam=1 viol=3 best_feas=243.0 翻转=1.7M elapsed=1076s
+[10:14:21]   d20200 周期27 补修复成功 obj=14439
+[10:14:21]   d20200 周期27 lam=236 viol=15.9 best_feas=12376.0 翻转=0.2M elapsed=1031s
+[10:14:26]   ramos3 周期26 补修复成功 obj=244
+[10:14:26]   ramos3 周期26 lam=1 viol=1 best_feas=244.0 翻转=0.7M elapsed=890s
+[10:14:29]   ex1010-pi 周期32 补修复成功 obj=410
+[10:14:29]   ex1010-pi 周期32 lam=1 viol=3 best_feas=243.0 翻转=1.8M elapsed=1099s
+[10:14:48]   d20200 周期28 补修复成功 obj=14176
+[10:14:48]   d20200 周期28 lam=236 viol=17.1 best_feas=12376.0 翻转=0.2M elapsed=1057s
+[10:14:53]   ex1010-pi 周期33 补修复成功 obj=410
+[10:14:53]   ex1010-pi 周期33 lam=1 viol=2 best_feas=243.0 翻转=1.8M elapsed=1123s
+[10:15:13]   d20200 周期29 补修复成功 obj=14130
+[10:15:13]   d20200 周期29 lam=236 viol=19.4 best_feas=12376.0 翻转=0.2M elapsed=1083s
+[10:15:13]   ramos3 周期28 lam=1 viol=0 best_feas=242.0 翻转=0.8M elapsed=937s
+[10:15:18]   ex1010-pi 周期34 补修复成功 obj=402
+[10:15:18]   ex1010-pi 周期34 lam=1 viol=4 best_feas=243.0 翻转=1.9M elapsed=1148s
+[10:15:21]   f2000 周期2 lam=2 viol=32 best_feas=None 翻转=0.0M elapsed=1238s
+[10:15:41]   d20200 周期30 补修复成功 obj=14510
+[10:15:41]   d20200 周期30 lam=236 viol=17.4 best_feas=12376.0 翻转=0.2M elapsed=1111s
+[10:15:42]   ex1010-pi 周期35 补修复成功 obj=398
+[10:15:42]   ex1010-pi 周期35 lam=1 viol=4 best_feas=243.0 翻转=1.9M elapsed=1172s
+[10:16:06]   ex1010-pi 周期36 lam=1 viol=0 best_feas=243.0 翻转=2.0M elapsed=1196s
+[10:16:07]   d20200 周期31 补修复成功 obj=14103
+[10:16:07]   d20200 周期31 lam=236 viol=18.6 best_feas=12376.0 翻转=0.2M elapsed=1137s
+[10:16:24]   ramos3 周期31 补修复成功 obj=247
+[10:16:24]   ramos3 周期31 lam=1 viol=1 best_feas=242.0 翻转=0.9M elapsed=1008s
+[10:16:30]   ex1010-pi 周期37 补修复成功 obj=418
+[10:16:30]   ex1010-pi 周期37 lam=1 viol=2 best_feas=243.0 翻转=2.0M elapsed=1220s
+[10:16:34]   d20200 周期32 补修复成功 obj=14274
+[10:16:34]   d20200 周期32 lam=236 viol=21.6 best_feas=12376.0 翻转=0.2M elapsed=1164s
+[10:16:48]   ramos3 周期32 lam=1 viol=0 best_feas=242.0 翻转=0.9M elapsed=1032s
+[10:16:54]   ex1010-pi 周期38 补修复成功 obj=418
+[10:16:54]   ex1010-pi 周期38 lam=1 viol=2 best_feas=243.0 翻转=2.1M elapsed=1244s
+[10:17:00]   d20200 周期33 补修复成功 obj=14144
+[10:17:00]   d20200 周期33 lam=236 viol=25.7 best_feas=12376.0 翻转=0.2M elapsed=1190s
+[10:17:12]   ramos3 周期33 补修复成功 obj=244
+[10:17:12]   ramos3 周期33 lam=1 viol=1 best_feas=242.0 翻转=0.9M elapsed=1055s
+[10:17:17]   ex1010-pi 周期39 补修复成功 obj=396
+[10:17:17]   ex1010-pi 周期39 lam=1 viol=2 best_feas=243.0 翻转=2.1M elapsed=1267s
+[10:17:27]   d20200 周期34 补修复成功 obj=14097
+[10:17:27]   d20200 周期34 lam=236 viol=13.5 best_feas=12376.0 翻转=0.2M elapsed=1217s
+[10:17:42]   ex1010-pi 周期40 lam=1 viol=0 best_feas=243.0 翻转=2.2M elapsed=1292s
+[10:17:54]   d20200 周期35 补修复成功 obj=14415
+[10:17:54]   d20200 周期35 lam=236 viol=15.2 best_feas=12376.0 翻转=0.2M elapsed=1244s
+[10:18:00]   ramos3 周期35 补修复成功 obj=248
+[10:18:00]   ramos3 周期35 lam=1 viol=1 best_feas=242.0 翻转=1.0M elapsed=1103s
+[10:18:23]   d20200 周期36 补修复成功 obj=14223
+[10:18:23]   d20200 周期36 lam=236 viol=20.6 best_feas=12376.0 翻转=0.2M elapsed=1272s
+[10:18:24]   ramos3 周期36 补修复成功 obj=250
+[10:18:24]   ramos3 周期36 lam=1 viol=1 best_feas=242.0 翻转=1.0M elapsed=1127s
+[10:18:44]   f2000 周期3 lam=2 viol=30 best_feas=None 翻转=0.0M elapsed=1441s
+[10:18:52]   ramos3 周期37 补修复成功 obj=246
+[10:18:52]   ramos3 周期37 lam=1 viol=1 best_feas=242.0 翻转=1.0M elapsed=1156s
+[10:18:54]   d20200 周期37 补修复成功 obj=13877
+[10:18:54]   d20200 周期37 lam=236 viol=14.3 best_feas=12376.0 翻转=0.2M elapsed=1304s
+[10:18:59]   ex1010-pi 周期43 补修复成功 obj=409
+[10:18:59]   ex1010-pi 周期43 lam=1 viol=1 best_feas=243.0 翻转=2.4M elapsed=1369s
+[10:19:16]   ramos3 周期38 补修复成功 obj=247
+[10:19:16]   ramos3 周期38 lam=1 viol=1 best_feas=242.0 翻转=1.1M elapsed=1179s
+[10:19:21]   d20200 周期38 补修复成功 obj=14437
+[10:19:21]   d20200 周期38 lam=236 viol=21.1 best_feas=12376.0 翻转=0.2M elapsed=1331s
+[10:19:23]   ex1010-pi 周期44 补修复成功 obj=417
+[10:19:23]   ex1010-pi 周期44 lam=1 viol=1 best_feas=243.0 翻转=2.4M elapsed=1393s
+[10:19:44]   pb-gfrd-pnc 周期1 lam=1.66e+04 viol=0.267 best_feas=None 翻转=0.2M elapsed=1493s
+[10:19:48]   ex1010-pi 周期45 补修复成功 obj=398
+[10:19:48]   ex1010-pi 周期45 lam=1 viol=2 best_feas=243.0 翻转=2.5M elapsed=1418s
+[10:19:48]   d20200 周期39 补修复成功 obj=14453
+[10:19:48]   d20200 周期39 lam=236 viol=21.6 best_feas=12376.0 翻转=0.2M elapsed=1357s
+[10:20:04]   ramos3 周期40 lam=1 viol=0 best_feas=242.0 翻转=1.1M elapsed=1227s
+[10:20:12]   ex1010-pi 周期46 补修复成功 obj=419
+[10:20:12]   ex1010-pi 周期46 lam=1 viol=1 best_feas=243.0 翻转=2.5M elapsed=1442s
+[10:20:15]   d20200 周期40 补修复成功 obj=14197
+[10:20:15]   d20200 周期40 lam=236 viol=15.5 best_feas=12376.0 翻转=0.2M elapsed=1384s
+[10:20:42]   d20200 周期41 补修复成功 obj=14022
+[10:20:42]   d20200 周期41 lam=236 viol=17.2 best_feas=12376.0 翻转=0.3M elapsed=1411s
+[10:20:58]   t1722 周期3 lam=8.06e+03 viol=19 best_feas=135613.0 翻转=0.0M elapsed=1565s
+[10:21:01]   ex1010-pi 周期48 lam=1 viol=0 best_feas=243.0 翻转=2.6M elapsed=1491s
+[10:21:09]   d20200 周期42 补修复成功 obj=14610
+[10:21:09]   d20200 周期42 lam=236 viol=19.2 best_feas=12376.0 翻转=0.3M elapsed=1439s
+[10:21:25]   ex1010-pi 周期49 补修复成功 obj=410
+[10:21:25]   ex1010-pi 周期49 lam=1 viol=3 best_feas=243.0 翻转=2.7M elapsed=1515s
+[10:21:37]   d20200 周期43 补修复成功 obj=14144
+[10:21:37]   d20200 周期43 lam=236 viol=13.8 best_feas=12376.0 翻转=0.3M elapsed=1467s
+[10:21:41]   ramos3 周期44 lam=1 viol=0 best_feas=242.0 翻转=1.2M elapsed=1325s
+[10:22:06]   d20200 周期44 补修复成功 obj=14298
+[10:22:06]   d20200 周期44 lam=236 viol=14.8 best_feas=12376.0 翻转=0.3M elapsed=1495s
+[10:22:09]   f2000 周期4 lam=2 viol=27 best_feas=None 翻转=0.1M elapsed=1645s
+[10:22:14]   ex1010-pi 周期51 补修复成功 obj=417
+[10:22:14]   ex1010-pi 周期51 lam=1 viol=1 best_feas=243.0 翻转=2.8M elapsed=1564s
+[10:22:34]   d20200 周期45 补修复成功 obj=14405
+[10:22:34]   d20200 周期45 lam=236 viol=17.1 best_feas=12376.0 翻转=0.3M elapsed=1523s
+[10:22:38]   ex1010-pi 周期52 补修复成功 obj=416
+[10:22:38]   ex1010-pi 周期52 lam=1 viol=5 best_feas=243.0 翻转=2.8M elapsed=1588s
+[10:23:01]   d20200 周期46 补修复成功 obj=13976
+[10:23:01]   d20200 周期46 lam=236 viol=11.1 best_feas=12376.0 翻转=0.3M elapsed=1550s
+[10:23:02]   ex1010-pi 周期53 补修复成功 obj=407
+[10:23:02]   ex1010-pi 周期53 lam=1 viol=8 best_feas=243.0 翻转=2.9M elapsed=1612s
+[10:23:15]   ramos3 周期48 lam=1 viol=0 best_feas=242.0 翻转=1.3M elapsed=1419s
+[10:23:26]   ex1010-pi 周期54 补修复成功 obj=403
+[10:23:26]   ex1010-pi 周期54 lam=1 viol=2 best_feas=243.0 翻转=3.0M elapsed=1636s
+[10:23:27]   d20200 周期47 补修复成功 obj=14381
+[10:23:27]   d20200 周期47 lam=236 viol=12.3 best_feas=12376.0 翻转=0.3M elapsed=1577s
+[10:23:50]   ex1010-pi 周期55 补修复成功 obj=409
+[10:23:50]   ex1010-pi 周期55 lam=1 viol=2 best_feas=243.0 翻转=3.0M elapsed=1660s
+[10:23:55]   d20200 周期48 补修复成功 obj=14252
+[10:23:55]   d20200 周期48 lam=236 viol=13.3 best_feas=12376.0 翻转=0.3M elapsed=1605s
+[10:24:13]   ex1010-pi 周期56 补修复成功 obj=410
+[10:24:13]   ex1010-pi 周期56 lam=1 viol=1 best_feas=243.0 翻转=3.1M elapsed=1683s
+[10:24:21]   d20200 周期49 补修复成功 obj=14354
+[10:24:21]   d20200 周期49 lam=236 viol=17.9 best_feas=12376.0 翻转=0.3M elapsed=1631s
+[10:24:22]   t1722 周期4 lam=8.06e+03 viol=268 best_feas=135613.0 翻转=0.0M elapsed=1769s
+[10:24:37]   ex1010-pi 周期57 补修复成功 obj=416
+[10:24:37]   ex1010-pi 周期57 lam=1 viol=4 best_feas=243.0 翻转=3.1M elapsed=1707s
+[10:24:44]   f2000 周期5 lam=2 viol=24 best_feas=None 翻转=0.1M elapsed=1800s
+[10:24:44]   [SA ] f2000 副本0 (20260912): 不可行 val=None flips=0.1M wall=1800s
+[10:24:47]   d20200 周期50 补修复成功 obj=13828
+[10:24:47]   d20200 周期50 lam=236 viol=21.3 best_feas=12376.0 翻转=0.3M elapsed=1657s
+[10:24:49]   ramos3 周期52 lam=1 viol=0 best_feas=242.0 翻转=1.4M elapsed=1512s
+[10:24:51]   pb-gfrd-pnc 周期2 lam=1.66e+04 viol=0.261 best_feas=None 翻转=0.3M elapsed=1800s
+[10:24:51]   [SA ] pb-gfrd-pnc 副本0 (20262912): 不可行 val=None flips=0.3M wall=1800s
+[10:24:53]   t1722 周期5 lam=8.06e+03 viol=20 best_feas=135613.0 翻转=0.1M elapsed=1800s
+[10:24:53]   [SA ] t1722 副本0 (20261912): 可行 val=135613.0 flips=0.1M wall=1800s
+[10:24:57]   ex1010-pi 周期58 补修复成功 obj=408
+[10:24:57]   ex1010-pi 周期58 lam=1 viol=2 best_feas=243.0 翻转=3.2M elapsed=1727s
+[10:25:05]   ramos3 周期53 补修复成功 obj=240
+[10:25:05]   ramos3 周期53 lam=1 viol=2 best_feas=240.0 翻转=1.5M elapsed=1529s
+[10:25:06]   d20200 周期51 补修复成功 obj=14188
+[10:25:06]   d20200 周期51 lam=236 viol=16.9 best_feas=12376.0 翻转=0.3M elapsed=1676s
+[10:25:12]   ex1010-pi 周期59 补修复成功 obj=409
+[10:25:12]   ex1010-pi 周期59 lam=1 viol=1 best_feas=243.0 翻转=3.2M elapsed=1742s
+[10:25:24]   d20200 周期52 补修复成功 obj=14212
+[10:25:24]   d20200 周期52 lam=236 viol=11.9 best_feas=12376.0 翻转=0.3M elapsed=1693s
+[10:25:28]   ex1010-pi 周期60 补修复成功 obj=407
+[10:25:28]   ex1010-pi 周期60 lam=1 viol=2 best_feas=243.0 翻转=3.3M elapsed=1758s
+[10:25:35]   ramos3 周期55 补修复成功 obj=249
+[10:25:35]   ramos3 周期55 lam=1 viol=2 best_feas=240.0 翻转=1.5M elapsed=1558s
+[10:25:39]   d20200 周期53 补修复成功 obj=13880
+[10:25:39]   d20200 周期53 lam=236 viol=20.9 best_feas=12376.0 翻转=0.3M elapsed=1709s
+[10:25:43]   ex1010-pi 周期61 补修复成功 obj=415
+[10:25:43]   ex1010-pi 周期61 lam=1 viol=1 best_feas=243.0 翻转=3.3M elapsed=1773s
+[10:25:49]   ramos3 周期56 补修复成功 obj=250
+[10:25:49]   ramos3 周期56 lam=1 viol=3 best_feas=240.0 翻转=1.5M elapsed=1573s
+[10:25:57]   d20200 周期54 补修复成功 obj=13926
+[10:25:57]   d20200 周期54 lam=236 viol=19.7 best_feas=12376.0 翻转=0.3M elapsed=1727s
+[10:25:58]   ex1010-pi 周期62 补修复成功 obj=411
+[10:25:58]   ex1010-pi 周期62 lam=1 viol=2 best_feas=243.0 翻转=3.4M elapsed=1788s
+[10:26:04]   ramos3 周期57 补修复成功 obj=247
+[10:26:04]   ramos3 周期57 lam=1 viol=1 best_feas=240.0 翻转=1.6M elapsed=1588s
+[10:26:10]   ex1010-pi 周期63 lam=10 viol=5 best_feas=243.0 翻转=3.4M elapsed=1800s
+[10:26:10]   [SA ] ex1010-pi 副本0 (20263912): 可行 val=243.0 flips=3.4M wall=1800s
+[10:26:14]   d20200 周期55 补修复成功 obj=14245
+[10:26:14]   d20200 周期55 lam=236 viol=17.8 best_feas=12376.0 翻转=0.3M elapsed=1744s
+[10:26:28]   d20200 周期56 补修复成功 obj=14182
+[10:26:28]   d20200 周期56 lam=236 viol=18.7 best_feas=12376.0 翻转=0.3M elapsed=1758s
+[10:26:42]   ramos3 周期60 补修复成功 obj=250
+[10:26:42]   ramos3 周期60 lam=1 viol=1 best_feas=240.0 翻转=1.7M elapsed=1626s
+[10:26:42]   d20200 周期57 补修复成功 obj=14244
+[10:26:43]   d20200 周期57 lam=236 viol=16.5 best_feas=12376.0 翻转=0.4M elapsed=1772s
+[10:26:57]   d20200 周期58 补修复成功 obj=14503
+[10:26:57]   d20200 周期58 lam=236 viol=16.7 best_feas=12376.0 翻转=0.4M elapsed=1787s
+[10:27:07]   ramos3 周期62 补修复成功 obj=244
+[10:27:07]   ramos3 周期62 lam=1 viol=1 best_feas=240.0 翻转=1.7M elapsed=1650s
+[10:27:10]   d20200 周期59 lam=236 viol=17 best_feas=12376.0 翻转=0.4M elapsed=1800s
+[10:27:10]   [SA ] d20200 副本0 (20264912): 可行 val=12376.0 flips=0.4M wall=1800s
+[10:27:27]   ramos3 周期64 补修复成功 obj=247
+[10:27:27]   ramos3 周期64 lam=1 viol=1 best_feas=240.0 翻转=1.8M elapsed=1670s
+[10:27:37]   ramos3 周期65 补修复成功 obj=249
+[10:27:37]   ramos3 周期65 lam=1 viol=2 best_feas=240.0 翻转=1.8M elapsed=1681s
+[10:27:47]   ramos3 周期66 补修复成功 obj=243
+[10:27:47]   ramos3 周期66 lam=1 viol=1 best_feas=240.0 翻转=1.8M elapsed=1691s
+[10:28:07]   ramos3 周期68 补修复成功 obj=248
+[10:28:07]   ramos3 周期68 lam=1 viol=1 best_feas=240.0 翻转=1.9M elapsed=1710s
+[10:28:27]   ramos3 周期70 补修复成功 obj=251
+[10:28:27]   ramos3 周期70 lam=1 viol=1 best_feas=240.0 翻转=1.9M elapsed=1730s
+[10:28:36]   ramos3 周期71 补修复成功 obj=252
+[10:28:36]   ramos3 周期71 lam=1 viol=1 best_feas=240.0 翻转=2.0M elapsed=1740s
+[10:28:46]   ramos3 周期72 补修复成功 obj=249
+[10:28:46]   ramos3 周期72 lam=1 viol=1 best_feas=240.0 翻转=2.0M elapsed=1750s
+[10:28:56]   ramos3 周期73 补修复成功 obj=245
+[10:28:56]   ramos3 周期73 lam=1 viol=1 best_feas=240.0 翻转=2.0M elapsed=1760s
+[10:29:16]   ramos3 周期75 补修复成功 obj=244
+[10:29:16]   ramos3 周期75 lam=1 viol=1 best_feas=240.0 翻转=2.1M elapsed=1780s
+[10:29:26]   ramos3 周期76 补修复成功 obj=250
+[10:29:26]   ramos3 周期76 lam=1 viol=1 best_feas=240.0 翻转=2.1M elapsed=1789s
+[10:29:36]   ramos3 周期78 lam=10 viol=5 best_feas=240.0 翻转=2.1M elapsed=1800s
+[10:29:36]   [SA ] ramos3 副本0 (20265912): 可行 val=240.0 flips=2.1M wall=1800s
+[10:29:37]   [汇总] f2000: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[10:29:38]   [汇总] t1722: SA最优=135613 纸面=108953.0(=best=) gap=24.469% 独立校验: 违反行数=0 总违约=0
+[10:29:39]   [汇总] pb-gfrd-pnc: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[10:29:40]   [汇总] ex1010-pi: SA最优=243 纸面=233.0(=best=) gap=4.292% 独立校验: 违反行数=0 总违约=0
+[10:29:42]   [汇总] d20200: SA最优=12376 纸面=12237.0(=best=) gap=1.136% 独立校验: 违反行数=0 总违约=3.77e-15
+[10:29:42]   [汇总] ramos3: SA最优=240 纸面=186.0(=best=) gap=29.032% 独立校验: 违反行数=0 总违约=0
+[10:29:42] ===== 完成，结果写入 results_parallel.md（总耗时 40.2 分钟） =====

@@ -1,0 +1,53 @@
+[2026-06-30 20:08:06] === N=100 经典SA 启动 ===
+[2026-06-30 20:08:06] 问题: N=100, density=0.15, seed=42
+
+=== N=100 经典SA 启动 ===
+[2026-06-30 20:13:02] 问题: N=100, density=0.15, seed=42
+问题生成完成
+Traceback (most recent call last):
+  File "D:\玻色\tests\run_cls_n100.py", line 60, in <module>
+    from qaoa_iterative_v3 import build_qubo_graph
+ImportError: cannot import name 'build_qubo_graph' from 'qaoa_iterative_v3' (D:\玻色\qaoa_iterative_v3.py)
+
+=== N=100 经典SA 启动 ===
+[2026-06-30 20:14:52] 问题: N=100, density=0.15, seed=42
+问题生成完成
+图构建完成: 100 节点
+Traceback (most recent call last):
+  File "D:\玻色\tests\run_cls_n100.py", line 66, in <module>
+    result = solve_with_sa_v4(graph, verbose=True)
+TypeError: solve_with_sa_v4() missing 1 required positional argument: 'quadratic'
+
+=== N=100 经典SA 启动 ===
+[2026-06-30 20:17:07] 问题: N=100, density=0.15, seed=42
+问题生成完成
+问题: h shape=(100,), J shape=(100, 100)
+
+============================================================
+SA迭代消元 v4 (指数增强+动态采样)
+  N=100, boost_alpha=1.0
+  投票: 动态  adaptive_intensity=True
+  SA: T=5.0→0.001, base_steps=N*150
+  阈值: base=0.92, offset=0.12
+============================================================
+
+--- 第 1 轮 | 剩余: 100 | SA步数: 15000 | 投票: 20次 ---
+  指数增强: alpha=1.0, 平均放大倍数≈1.79x
+  置信度: 均值=0.991, 中位=1.000
+  阈值=0.920  →  固定94  悬置6
+  分布: conf≥0.92: 94/100
+  常数项累积: -139.9053  耗时: 41.05s
+
+--- 第 2 轮 | 剩余: 6 | SA步数: 15520 | 投票: 15次 ---
+  置信度: 均值=1.000, 中位=1.000
+  阈值=0.920  →  固定6  悬置0
+  分布: conf≥0.92: 6/6
+  常数项累积: -141.0572  耗时: 9.47s
+
+============================================================
+SA-v4 完成! 2轮  总时间=51.41s  常数项=-141.0572
+============================================================
+
+经典SA完成，耗时: 51.7 秒
+最优能量(QUBO): -278.8671
+=== 完成 ===

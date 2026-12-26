@@ -1,0 +1,112 @@
+[10:59:14] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=420s/实例, instances=['t1722']） =====
+[10:59:14] ── t1722: 解析 t1722.mps
+[10:59:15]   n=36630 (raw 36630) m=338 nnz=133096 parse=0.5s obj_const=0 minimize=True cmax=4032
+[10:59:16]   LP松弛: obj=98815.4 取整初值=有 耗时=1.7s
+[10:59:16]   官方解校验: 无 .sol 文件
+Coin0001I At line 1 NAME          t1722
+Coin0001I At line 2 ROWS
+Coin0001I At line 342 COLUMNS
+Coin0001I At line 170071 RHS
+Coin0001I At line 170410 BOUNDS
+Coin0001I At line 207041 ENDATA
+Coin0002I Problem t1722 has 338 rows, 36630 columns and 133096 elements
+Coin0008I t1722 read with 0 errors
+Welcome to the CBC MILP Solver 
+Version: Trunk
+Build Date: Oct 28 2021 
+
+Starting solution of the Linear programming relaxation problem using Primal Simplex
+
+Coin0506I Presolve 338 (0) rows, 6581 (-30049) columns and 33691 (-99405) elements
+Clp1000I sum of infeasibilities 0.00143139 - average 4.23489e-06, 6071 fixed columns
+Coin0506I Presolve 321 (-17) rows, 499 (-6082) columns and 2971 (-30720) elements
+Clp0029I End of values pass after 496 iterations
+Clp0014I Perturbing problem by 0.001% of 3.1482968 - largest nonzero change 0 ( 0%) - largest zero change 2.6894305e-05
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Coin0511I After Postsolve, objective 98815.408, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0014I Perturbing problem by 0.001% of 3.9629236 - largest nonzero change 0 ( 0%) - largest zero change 2.8167904e-05
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Clp0000I Optimal - objective value 98815.408
+Coin0511I After Postsolve, objective 98815.408, infeasibilities - dual 0 (0), primal 0 (0)
+Clp0032I Optimal objective 98815.40761 - 0 iterations time 0.232, Presolve 0.05, Idiot 0.18
+
+Starting MIP optimization
+Cgl0004I processed model has 338 rows, 6581 columns (6581 integer (6581 of which binary)) and 33691 elements
+Coin3009W Conflict graph built in 0.154 seconds, density: 1.539%
+Cgl0015I Clique Strengthening extended 0 cliques, 0 were dominated
+Cbc0045I Nauty did not find any useful orbits in time 0.103
+Cbc0038I Initial state - 321 integers unsatisfied sum - 52.3991
+Cbc0038I Pass   1: suminf.   41.43926 (258) obj. 106456 iterations 1243
+Cbc0038I Pass   2: suminf.   39.23859 (243) obj. 109031 iterations 687
+Cbc0038I Pass   3: suminf.   36.44303 (239) obj. 110480 iterations 569
+Cbc0038I Pass   4: suminf.   33.68492 (243) obj. 113279 iterations 675
+Cbc0038I Pass   5: suminf.   30.98364 (254) obj. 117424 iterations 625
+Cbc0038I Pass   6: suminf.   28.80508 (246) obj. 120127 iterations 540
+Cbc0038I Pass   7: suminf.   26.52050 (228) obj. 122336 iterations 742
+Cbc0038I Pass   8: suminf.   25.41117 (219) obj. 122452 iterations 546
+Cbc0038I Pass   9: suminf.   22.99911 (235) obj. 127882 iterations 1149
+Cbc0038I Pass  10: suminf.   20.68899 (274) obj. 128026 iterations 612
+Cbc0038I Pass  11: suminf.   19.64027 (279) obj. 130143 iterations 502
+Cbc0038I Pass  12: suminf.   19.28387 (276) obj. 130000 iterations 224
+Cbc0038I Pass  13: suminf.   19.06534 (280) obj. 130394 iterations 249
+Cbc0038I Pass  14: suminf.   20.44732 (269) obj. 133791 iterations 1047
+Cbc0038I Pass  15: suminf.   18.70004 (282) obj. 136525 iterations 688
+Cbc0038I Pass  16: suminf.   18.15915 (284) obj. 138530 iterations 332
+Cbc0038I Pass  17: suminf.   17.54465 (280) obj. 139192 iterations 380
+Cbc0038I Pass  18: suminf.   18.43802 (295) obj. 140702 iterations 928
+Cbc0038I Pass  19: suminf.   16.17181 (262) obj. 141237 iterations 962
+Cbc0038I Pass  20: suminf.   17.02387 (298) obj. 141140 iterations 2018
+Cbc0038I Pass  21: suminf.   14.74117 (269) obj. 140873 iterations 878
+Cbc0038I Pass  22: suminf.   14.52638 (293) obj. 142085 iterations 286
+Cbc0038I Pass  23: suminf.   18.23393 (273) obj. 148588 iterations 1317
+Cbc0038I Pass  24: suminf.   14.77491 (288) obj. 148657 iterations 853
+Cbc0038I Pass  25: suminf.   14.49601 (292) obj. 148682 iterations 279
+Cbc0038I Pass  26: suminf.   18.98840 (286) obj. 149989 iterations 1193
+Cbc0038I Pass  27: suminf.   15.79509 (293) obj. 149504 iterations 917
+Cbc0038I Pass  28: suminf.   13.96933 (249) obj. 150301 iterations 595
+Cbc0038I Pass  29: suminf.   11.76623 (284) obj. 152230 iterations 809
+Cbc0038I Pass  30: suminf.   11.48924 (306) obj. 152513 iterations 357
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 4478 integers at bound fixed and 0 continuous
+Cbc0038I Full problem 338 rows 6581 columns, reduced to 338 rows 2103 columns
+Cbc0038I Mini branch and bound did not improve solution (10.28 seconds)
+Cbc0038I After 12.64 seconds - Feasibility pump exiting - took 12.04 seconds
+Cbc0031I 76 added rows had average density of 21.486842
+Cbc0013I At root node, 76 cuts changed objective from 98815.408 to 99402.327 in 14 passes
+Cbc0014I Cut generator 0 (Probing) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 1.597 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.520 seconds - new frequency is 1000
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.016 seconds - new frequency is 1000
+Cbc0014I Cut generator 3 (Clique) - 196 row cuts average 12.5 elements, 0 column cuts (0 active)  in 0.134 seconds - new frequency is 1
+Cbc0014I Cut generator 4 (OddWheel) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.696 seconds - new frequency is 1000
+Cbc0014I Cut generator 5 (MixedIntegerRounding2) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is 1000
+Cbc0014I Cut generator 6 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is 1000
+Cbc0014I Cut generator 7 (TwoMirCuts) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.358 seconds - new [10:59:47]   CBC基线(30s): status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无
+[11:02:56]   t1722 WalkSAT修复: 可行=False 最好viol=41 耗时=189.0s
+[11:03:47]   t1722 周期1 lam_scale=10 T0=2.02e+03 viol=26 best=None stall=1 翻转=0.0M elapsed=240s
+[11:04:48]   t1722 周期2 lam_scale=100 T0=6.05e+03 viol=25 best=None stall=2 翻转=0.0M elapsed=301s
+[11:05:37]   t1722 周期3 lam_scale=1e+03 T0=8.06e+03 viol=25 best=None stall=3 翻转=0.0M elapsed=350s
+[11:06:26]   t1722 周期4 lam_scale=1e+04 T0=1.01e+04 viol=25 best=None stall=4 翻转=0.0M elapsed=399s
+[11:06:47]   t1722 周期5 lam_scale=1e+05 T0=1.21e+04 viol=25 best=None stall=5 翻转=0.1M elapsed=420s
+[11:06:47]   [done] t1722: 未找到可行解 wall=420s
+[11:06:47] ===== 全部完成，结果写入 D:\玻色\tests\miplib_probe\results.md =====
+[11:06:47]   {"name": "t1722", "n": 36630, "m": 338, "nnz": 133096, "lp": 98815.40761087398, "cbc_status": "OptimizationStatus.NO_SOLUTION_FOUND", "cbc_obj": null, "sol_obj": null, "obj": null, "best_known": null, "gap_pct": null, "flips": 59482, "wall_s": 420, "repair_ok": false}
+frequency is 1000
+Cbc0014I Cut generator 8 (ZeroHalf) - 3 row cuts average 316.7 elements, 0 column cuts (0 active)  in 0.782 seconds - new frequency is 2
+Cbc0010I After 0 nodes, 1 on tree, 1e+50 best solution, best possible 99402.327 (21.33 seconds)
+Cbc0010I After 1 nodes, 2 on tree, 1e+50 best solution, best possible 99402.327 (22.42 seconds)
+Cbc0010I After 2 nodes, 3 on tree, 1e+50 best solution, best possible 99402.327 (23.63 seconds)
+Cbc0010I After 3 nodes, 4 on tree, 1e+50 best solution, best possible 99402.327 (24.45 seconds)
+Cbc0010I After 4 nodes, 5 on tree, 1e+50 best solution, best possible 99402.327 (25.31 seconds)
+Cbc0010I After 5 nodes, 6 on tree, 1e+50 best solution, best possible 99402.327 (26.32 seconds)
+Cbc0010I After 7 nodes, 8 on tree, 1e+50 best solution, best possible 99402.327 (27.09 seconds)
+Cbc0010I After 8 nodes, 9 on tree, 1e+50 best solution, best possible 99402.327 (27.89 seconds)
+Cbc0010I After 11 nodes, 11 on tree, 1e+50 best solution, best possible 99402.327 (28.61 seconds)
+Cbc0010I After 13 nodes, 12 on tree, 1e+50 best solution, best possible 99402.327 (29.45 seconds)
+Cbc0020I Exiting on maximum time
+Cbc0005I Partial search - best objective 1e+50 (best possible 99402.327), took 11150 iterations and 15 nodes (30.09 seconds)
+Cbc0032I Strong branching done 134 times (2820 iterations), fathomed 0 nodes and fixed 0 variables
+Cbc0035I Maximum depth 11, 0 variables fixed on reduced cost
+Total time (CPU seconds):       30.11   (Wallclock seconds):       30.11
+

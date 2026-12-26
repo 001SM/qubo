@@ -1,0 +1,6 @@
+=== V6MP N=1000 (v2 复杂QUBO) 启动于 2026-07-07 18:51:23 ===
+参数: n_repeats=20, sub_sa_runs=200, merge_sa_steps=100, 6进程
+
+[18:51:23] 启动 V6MP...
+[23:16:55] 
+完成! energy=-4713.1666  rounds=26  time=15931.6s (265.5min)

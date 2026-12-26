@@ -1,0 +1,12 @@
+{
+ "updated": "2026-09-12T15:24:29.327369",
+ "instance": "eil33-2",
+ "phase": "lns",
+ "flips": 70,
+ "elapsed_s": 147.5,
+ "best_feasible_obj": 987.674133,
+ "total_viol": 0.0,
+ "lambda": 826.502988,
+ "T": 0.0,
+ "done": []
+}

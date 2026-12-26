@@ -1,0 +1,27 @@
+[09:49:33] ===== 并行实验启动 jobs=6 cbc=300s sa_budget=1800s/副本 instances=['f2000', 't1722', 'pb-gfrd-pnc', 'ex1010-pi', 'd20200', 'ramos3'] =====
+[09:49:33]   参考值 f2000: =best= 1810.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 t1722: =best= 108953.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 pb-gfrd-pnc: =best= 8844.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 ex1010-pi: =best= 233.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 d20200: =best= 12237.0（未证明最优，可尝试超越）
+[09:49:33]   参考值 ramos3: =best= 186.0（未证明最优，可尝试超越）
+[09:49:33] 任务池：CBC 6 个 + SA 6 个（每实例 1 副本）
+[09:54:41]   [CBC] t1722: status=OptimizationStatus.FEASIBLE obj=135613.0 解=有 wall=306s
+[09:54:44]   [CBC] pb-gfrd-pnc: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=310s
+[09:54:49]   [CBC] d20200: status=OptimizationStatus.FEASIBLE obj=12376.0 解=有 wall=314s
+[09:54:55]   [CBC] ex1010-pi: status=OptimizationStatus.FEASIBLE obj=243.0 解=有 wall=320s
+[09:57:08]   [CBC] f2000: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=453s
+[09:57:22]   [CBC] ramos3: status=OptimizationStatus.FEASIBLE obj=383.0 解=有 wall=467s
+[10:24:44]   [SA ] f2000 副本0 (20260912): 不可行 val=None flips=0.1M wall=1800s
+[10:24:51]   [SA ] pb-gfrd-pnc 副本0 (20262912): 不可行 val=None flips=0.3M wall=1800s
+[10:24:53]   [SA ] t1722 副本0 (20261912): 可行 val=135613.0 flips=0.1M wall=1800s
+[10:26:10]   [SA ] ex1010-pi 副本0 (20263912): 可行 val=243.0 flips=3.4M wall=1800s
+[10:27:10]   [SA ] d20200 副本0 (20264912): 可行 val=12376.0 flips=0.4M wall=1800s
+[10:29:36]   [SA ] ramos3 副本0 (20265912): 可行 val=240.0 flips=2.1M wall=1800s
+[10:29:37]   [汇总] f2000: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[10:29:38]   [汇总] t1722: SA最优=135613 纸面=108953.0(=best=) gap=24.469% 独立校验: 违反行数=0 总违约=0
+[10:29:39]   [汇总] pb-gfrd-pnc: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[10:29:40]   [汇总] ex1010-pi: SA最优=243 纸面=233.0(=best=) gap=4.292% 独立校验: 违反行数=0 总违约=0
+[10:29:42]   [汇总] d20200: SA最优=12376 纸面=12237.0(=best=) gap=1.136% 独立校验: 违反行数=0 总违约=3.77e-15
+[10:29:42]   [汇总] ramos3: SA最优=240 纸面=186.0(=best=) gap=29.032% 独立校验: 违反行数=0 总违约=0
+[10:29:42] ===== 完成，结果写入 results_parallel.md（总耗时 40.2 分钟） =====

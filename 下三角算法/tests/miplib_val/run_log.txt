@@ -1,0 +1,49 @@
+[14:52:17] ===== 并行实验启动 jobs=6 cbc=120s sa_budget=600s/副本 instances=['graph20-20-1rand', 'cvs16r128-89', 'bnatt400', 'eil33-2', 'air05', 'supportcase18', 'decomp2', 'irp', 'n3div36'] =====
+[14:52:17]   参考值 graph20-20-1rand: =opt= -9.0（已证明最优）
+[14:52:17]   参考值 cvs16r128-89: =opt= -97.0（已证明最优）
+[14:52:17]   参考值 bnatt400: =opt= 1.0（已证明最优）
+[14:52:17]   参考值 eil33-2: =opt= 934.007915999999（已证明最优）
+[14:52:17]   参考值 air05: =opt= 26374.0（已证明最优）
+[14:52:17]   参考值 supportcase18: =opt= 48.0（已证明最优）
+[14:52:17]   参考值 decomp2: =opt= -160.0（已证明最优）
+[14:52:17]   参考值 irp: =opt= 12159.49283539698（已证明最优）
+[14:52:17]   参考值 n3div36: =opt= 130800.0（已证明最优）
+[14:52:17] 任务池：CBC 9 个 + SA 1 轮 × 9×1 副本 = 9 个（每副本 600s）
+[14:54:05]   [CBC] air05: status=OptimizationStatus.OPTIMAL obj=26374.0 解=有 wall=107s
+[14:54:21]   [CBC] supportcase18: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=122s
+[14:54:21]   [CBC] bnatt400: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=123s
+[14:54:21]   [CBC] eil33-2: status=OptimizationStatus.FEASIBLE obj=987.6741330000001 解=有 wall=123s
+[14:54:22]   [CBC] graph20-20-1rand: status=OptimizationStatus.FEASIBLE obj=-8.0 解=有 wall=124s
+[14:54:25]   [CBC] cvs16r128-89: status=OptimizationStatus.FEASIBLE obj=-91.0 解=有 wall=127s
+[14:54:42]   [CBC] decomp2: status=OptimizationStatus.OPTIMAL obj=-160.0 解=有 wall=37s
+[14:54:44]   [CBC] irp: status=OptimizationStatus.OPTIMAL obj=12159.492836 解=有 wall=23s
+[14:56:29]   [CBC] n3div36: status=OptimizationStatus.FEASIBLE obj=131000.0 解=有 wall=128s
+[14:56:29] ── 第 1/1 轮启动（9 个副本，精英共享=首轮）
+[15:06:29]   [SA ] eil33-2 r1 副本0 (20264012): 可行 val=987.674133 flips=0.0M wall=600s
+[15:06:30]   [SA ] supportcase18 r1 副本0 (20266012): 可行 val=61.0 flips=0.0M wall=600s
+[15:06:30]   [SA ] bnatt400 r1 副本0 (20263012): 不可行 val=None flips=0.0M wall=600s
+[15:06:30]   [SA ] air05 r1 副本0 (20265012): 可行 val=26374.0 flips=0.0M wall=600s
+[15:06:30]   [SA ] graph20-20-1rand r1 副本0 (20261012): 可行 val=-8.0 flips=0.3M wall=600s
+[15:06:31]   [SA ] cvs16r128-89 r1 副本0 (20262012): 可行 val=-91.0 flips=0.5M wall=600s
+[15:16:31]   [SA ] irp r1 副本0 (20268012): 可行 val=12159.492836 flips=0.0M wall=600s
+[15:16:31]   [SA ] decomp2 r1 副本0 (20267012): 可行 val=-160.0 flips=0.8M wall=600s
+[15:16:34]   [SA ] n3div36 r1 副本0 (20269012): 可行 val=131000.0 flips=2.2M wall=600s
+[15:16:35]   [汇总] graph20-20-1rand: SA最优=-8 纸面=-9.0(=opt=) gap=11.111% 独立校验: 违反行数=0 总违约=0
+[15:16:35]   [汇总] cvs16r128-89: SA最优=-91 纸面=-97.0(=opt=) gap=6.186% 独立校验: 违反行数=0 总违约=6.66e-16
+[15:16:35]   [汇总] bnatt400: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[15:16:35]   [汇总] eil33-2: SA最优=987.67413 纸面=934.007915999999(=opt=) gap=5.746% 独立校验: 违反行数=0 总违约=0
+[15:26:20] ===== 并行实验启动 jobs=6 cbc=300s sa_budget=900s/副本 instances=['supportcase18', 'decomp2', 'irp', 'n3div36', 'n2seq36q', 'academictimetablesmall'] =====
+[15:26:20]   参考值 supportcase18: =opt= 48.0（已证明最优）
+[15:26:20]   参考值 decomp2: =opt= -160.0（已证明最优）
+[15:26:20]   参考值 irp: =opt= 12159.49283539698（已证明最优）
+[15:26:20]   参考值 n3div36: =opt= 130800.0（已证明最优）
+[15:26:20]   参考值 n2seq36q: =opt= 52200.0（已证明最优）
+[15:26:20]   参考值 academictimetablesmall: =opt= 0.0（已证明最优）
+[15:26:20] 任务池：CBC 6 个 + SA 2 轮 × 6×1 副本 = 12 个（每副本 900s）
+[15:27:02]   [CBC] irp: status=OptimizationStatus.OPTIMAL obj=12159.492836 解=有 wall=41s
+[15:27:13]   [CBC] decomp2: status=OptimizationStatus.OPTIMAL obj=-160.0 解=有 wall=52s
+[15:31:24]   [CBC] supportcase18: status=OptimizationStatus.FEASIBLE obj=51.0 解=有 wall=303s
+[15:31:31]   [CBC] n2seq36q: status=OptimizationStatus.FEASIBLE obj=52200.0 解=有 wall=310s
+[15:31:35]   [CBC] n3div36: status=OptimizationStatus.FEASIBLE obj=131000.0 解=有 wall=314s
+[15:32:00]   [CBC] academictimetablesmall: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=339s
+[15:32:00] ── 第 1/2 轮启动（6 个副本，精英共享=首轮）

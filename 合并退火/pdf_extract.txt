@@ -1,0 +1,533 @@
+总页数: 16
+=== 第1页 ===
+QAOA-in-QAOA: solving large-scale MaxCut problems on small quantum machines
+Zeqiao Zhou,1,2,∗ Yuxuan Du,2,† Xinmei Tian,1,‡ and Dacheng Tao2,§
+1Department of Electronic Engineering and Information Science,
+University of Science and Technology of China, Hefei, Anhui, China, 230027
+2JD Explore Academy, Beijing 101111, China
+(Dated: May 25, 2022)
+The design of fast algorithms for combinatorial optimization greatly contributes to a plethora of
+domains such as logistics, finance, and chemistry. Quantum approximate optimization algorithms
+(QAOAs),whichutilizethepowerofquantummachinesandinheritthespiritofadiabaticevolution,
+are novel approaches to tackle combinatorial problems with potential runtime speedups. However,
+hurdledbythelimitedquantumresourcesnowadays,QAOAsareinfeasibletomanipulatelarge-scale
+problems. To address this issue, here we revisit the MaxCut problem via the divide-and-conquer
+heuristic: seek the solutions of subgraphs in parallel and then merge these solutions to obtain
+the global solution. Due to the Z symmetry in MaxCut, we prove that the merging process can
+2
+be further cast into a new MaxCut problem and thus be addressed by QAOAs or other MaxCut
+solvers. With this regard, we propose QAOA-in-QAOA (QAOA2) to solve arbitrary large-scale
+MaxCut problems using small quantum machines. We also prove that the approximation ratio of
+QAOA2 islowerboundedby1/2. Experimentresultsillustratethatunderdifferentgraphsettings,
+QAOA2 attains a competitive or even better performance over the best known classical algorithms
+whenthenodecountisaround2000. Ourmethodcanbeseamlesslyembeddedintootheradvanced
+strategies to enhance the capability of QAOAs in large-scale combinatorial optimization problems.
+I. INTRODUCTION chines [15], because both theoretical and experimental
+studieshaveexhibitedtheirruntimemeritsovertheclas-
+Combinatorial optimization [1], which aims to search sical counterparts for certain tasks [16–18]. For this rea-
+for maxima or minima of an objective function with dis- son, there is a growing interest in designing NISQ al-
+crete solution space, is an indispensable tool in various gorithms with computational merits. Variational quan-
+application domains such as portfolio investment, ve- tum algorithms (VQAs) [19], which consist of param-
+hicle routing and transportation [2, 3]. Driven by its eterized quantum circuits [20] and classical optimiz-
+fundamental importance, huge efforts have been dedi- ers to adequately leverage accessible quantum resources
+cated to devising efficient algorithms for combinatorial and suppress the system noise, are leading solutions to
+problems during past decades. Representative exam- achieve this goal. Notably, initial studies have exhib-
+ples include using semidefinite programming techniques ited that quantum approximate optimization algorithms
+toapproximatethesolutionofMaxCutandmaximum2- (QAOAs) [21], as one crucial paradigm of VQAs, can be
+satisfiability problems [4, 5], adopting the simulated an- used to
+=== 第2页 ===
+2
+𝑈𝐶(𝛾1) 𝑈𝐶(𝛾p)
+(a) the lower bound of the approximation ratio of QAOA2
+is 1/2. On the experimental side, we first approximate
+the solution of MaxCut instances with 2000 vertices us-
+ing QAOA2 executed on a 10-qubit quantum simulator.
+The achieved results are competitive or even better than
+the best known classical method. Moreover, through a
+(b)
+1-level p-level systematical investigation, we verify that the density of
+graphs and subgraphs, the size of subgraphs and parti-
+|+⟩ 𝑋𝛽1 𝑋𝛽p
+tion strategies are the decisive factors effecting the per-
+|+⟩ 𝑋𝛽1 … 𝑋𝛽p z formanceofQAOA2. TheseresultssuggestthatQAOA2
+providesapotentialandnovelwayofutilizingNISQma-
+|+⟩ 𝑋𝛽1 𝑋𝛽p 𝛾= 𝛾1,…,𝛾𝑝 chines to solve practical learning problems with compu-
+𝛽=(𝛽1,…,𝛽𝑝)
+|+⟩ 𝑋𝛽1 𝑋𝛽p tational advantages.
+FIG.1. MaxCut and QAOA(a)OneinstanceofMaxCut
+with 100 vertices. The left part is the problem graph. In II. PRELIMINARIES
+the right part, two subsets of vertices are distinguished by
+its color as blue or red. (b) For a p-level QAOA, U C (γ i ) and The main focus of this study is solving MaxCut prob-
+U B (β i )arealternatelyappliedtoaninitialstate. Theclassical lems as shown in Fig. 1(a). Formally, let G(V,E) be
+optimizerusesthemeasuredbitstringtoupdatedparameters
+an undirected graph, where the number of vertices is
+of the circuit.
+|V|=N and the edge weight for (i,j)∈E is W =W .
+ij ji
+Define a cut as a partition of the original set V into two
+(cid:83) (cid:84)
+subsets S and T with V = S T and S T = ∅. The
+using adaptive mixing operators [34, 38–40]. Despite the
+aim of MaxCut is to find S maximizing the sum of edge
+remarkable achievements, little progress has been made
+weight connecting vertices in S and T. Denote z = +1
+in overcoming the scalability issue of QAOAs, whereas i
+(z =−1) when the i-th vertex is in S (T), any partition
+the ultimate goal of the most advanced QAOA is solv- i
+of V can be represented by a bitstring z ∈ {+1,−1}n.
+ing a problem with hundreds of vertices [41]. The main
+The optimal solution z∗ of MaxCut maximizes the fol-
+challengescomefromthefactthatmanipulatingagraph
+lowing objective function
+withn-nodesrequiresO(n)qubitsbutthemostadvanced
+quantummachinesnowadayscanonlyprovideaverylim-
+1 (cid:88) 1 (cid:88)
+ited number of qubits with n ≈ 100. Moreover, due to C(z):= 2 W ij (1−z i z j )=c− 2 W ij z i z j ,
+the a high-level noise and barren plateaus, QAOAs may (i,j)∈E (i,j)∈E
+suffer from the trainability issue for the large n [42–46], (1)
+which degrade their performance [28, 47]. Although an where c =
+1(cid:80)
+W only depends on the problem
+2 (i,j)∈E ij
+initialattemptofthescalableQAOAshasbeenaddressed andisindependentofz. Theoreticalstudieshaveproven
+by [48, 49], their approach encounters the sample com- thatfindingz∗isNP-hardsoinmostcaseswearesearch-
+plexity issue [50]. To this end, it still remains obscure ing for an approximation of z∗ [13]. The best-known
+whetherQAOAscanoutperformclassicalapproachesto- classical MaxCut solver is Goemans-Williamson (GW)
+war
+=== 第3页 ===
+3
+(a) (b) (c)
+Input Graph
+① 𝒙
+1
+𝑮 𝑮 𝑮 𝑁>𝑛 NO
+YES
+② 𝒙 2 𝒛=𝒙 1 𝒙 2 𝒙 3 𝒙 4 𝒛=𝒙 1 𝒙 2 𝒙 3 𝒙 4 P G ar r t a it p io h n QAOA
+① ②
+Local Merge
+③ 𝒙 3 MaxC 1 ut 1 QAOA Solution
+𝑮 𝑮
+1 3 2 -1 -1 2 -1 -1 Global
+Reformulate
+Solution
+④ 𝒙 1 1 QAOA
+4
+𝑮 2 𝑮 4 𝒔=(𝒔 1 ,𝒔 2 ,𝒔 3 ,𝒔 4 ) 𝒔=(+1,−1,−1,+1) End
+Divide Conquer Hierarchy
+FIG.2. Scheme of QAOA2. (a)Agraphispartitionedintofourparts,whereeachoneisnolargerthantheavailablenumber
+of qubits (e.g., 4 qubits). Then the adopted MaxCut solvers are applied to all subgraphs in parallel. The green node refers to
+the bit +1 and the orange node refers to the bit −1. The cut edges are in red. (b) The first step highlighted by the brown
+arrow refers to merge local solutions of all subgraphs and calculate the value of cut between subgraphs. Yellow lines refer to
+‘cut’andbluelinesreferto‘uncut’. Thelowerleftplotindicatesthattheaccommodationoflocalsolutionscanbereformulated
+anewMaxcutproblemwithfournodes. ThefirststephighlightedbythebrownarrowmeansthatMaxCutsolversareapplied
+to solve this new problem. Then, local solutions are merged according to solution of s. (c) An extremely large MaxCut can
+be solved by applying QAOA2 in a hierarchy way. When the graph size is above the limitation of qubits, it is partitioned and
+solved locally, and then reformed as a new MaxCut until its size is no larger than the available number of qubits. After all
+optimizations, low-level local solutions are merged according to high-level solutions.
+on NISQ machines with potential advantages. As shown the MaxCut solvers are exploited to seek optimal so-
+in Fig. 1(b), when applied to MaxCut, QAOA approxi- lutions of these subgraphs in parallel. We denote the
+mates the ground state by an ansatz state optimized solutions for all h subgraphs as {x }h with
+i i=1
+x
+i
+∈ {+1,−1}|Vi| for ∀i ∈ [h]. Due to the Z
+2
+symmetry
+|Φ(γ,β)(cid:105)=U B (β p )U C (γ p )...U B (β 1 )U C (γ 1 )|s(cid:105) (3) inMaxCut[36],thebitstringx¯ i ,whichflipsallbitsinx i ,
+√ also corresponds to the solution of G i for ∀i∈[h]. In the
+where |s(cid:105) = (|0(cid:105)⊗n + |1(cid:105)⊗n)/ 2 is the initial state, conquering step, as shown in Fig. 2(b), the obtained so-
+γ,β ∈ (0,2π]p are variational parameters, and U (β) = lutions of all subgraphs are merged to obtain the global
+B
+exp(−iβ
+(cid:80)nX
+) and U (γ) = exp(−iγH ). To find solution z of G. Since there are two solutions for each
+k k C C
+|z∗(cid:105), a classical optimizer is used to update γ and β subgraph, the total number of the possible global solu-
+by minimizing the following objective function tionsis2h,i.e.,z ∈Z :={x ,x¯ }⊕{x ,x¯ }...⊕{x ,x¯ }.
+1 1 2 2 h h
+Takingintoaccounttheconnectionsamonghsubgraphs,
+C(γ,β)=(cid:104)Φ(γ,β)|H C |Φ(γ,β)(cid:105). (4) the global solution yields
+Intheoptimalsetting,theoptimalsolutionyields|z∗(cid:105)= zˆ=argmaxC(z). (5)
+|Φ(γ∗,β∗)(cid:105) with |Φ(γ∗,β∗)(cid:105)=argminC(γ,β). z∈Z
+The following theorem illustrates that seeking zˆ can be
+cast into a new MaxCut problem, where the correspond-
+I
+=== 第4页 ===
+4
+QAOA2 (25%~75%) GW (25%~75%) Range within 1.5IQR Median Line Mean Outliers
+Unweighted Regular Weighted Regular
+0.856
+0.8618
+o ita
+R
+0.864 0.8621
+0.8589
+0.8615 0.8608 o ita
+R
+0.852 0.8483 0.8486 0.8499
+0.8481
+n n 0.8484
+o o
+ita0.860 ita0.848
+0.8526
+m m
+ix
+o rp 0.8598 0.8590 0.8606
+0.8607 ix
+o rp0.844 0.8469 0.8475
+p A0.856 0.8574 p A
+0.8438
+0.8454
+0.840
+G1 G2 G3 G4 G5 G1 G2 G3 G4 G5
+Unweighted ER Weighted ER
+0.866
+0.8629
+o ita
+R
+n o
+0
+0
+.
+.
+8
+8
+6
+6
+2
+4 0.8605 0.8612 0.8603 0.8606 o ita
+R
+n o
+0.852
+0.8481
+0.8482
+0.8477
+0.8493
+0.8486
+ita0.860 ita
+m m
+ix o0.858 0.8604 ix o 0.848
+rp p 0.8594 0.8597 rp p 0.8486 0.8478 0.8456 0.8493
+A0.856 A
+0.8577
+0.8571 0.8457
+0.854 0.844
+G1 G2 G3 G4 G5 G1 G2 G3 G4 G5
+FIG. 3. Approximation ration of QAOA2 and GW over 2000-vertex graph instances under C∗ . Numerical
+SDP
+results on four types of graphs. There are five instances in each type. The number of vertices is fixed to be 2000. The x-axis
+representsthegraphinstanceG1-G5andthey-axisrepresentstheapproximationratio. Ineachpanel,QAOA2 isingreenand
+GW is in yellow. The number beside each box is the mean value of approximation ratios in five trials, which is represented by
+the square symbol in each box.
+corresponding to x(u) and x(v), and c = (cid:80) C (x ) + QAOA2 embraces two attractive theoretical advan-
+i j i i i
+(cid:80) 1(cid:80) (cid:80) W , C (x ) is the optimized value of tages. First, compared with other QAOA solvers,
+cut i< f j or 2 the u sub v grap iu h ,j G v . i i QAOA2 is immune to the scalability issue. This char-
+i
+acteristic is highly desired for NISQ machines, which
+provides the opportunity to attain potential quantum
+The above results hint that MaxCut problems can be
+advantages towards large-scale combinatorial problems.
+tackled in a hierarchical way. According to the refor-
+Moreover, the following theorem whose proof is given in
+mulated MaxCut in the divide-and-conquer manner, we
+Appendix C guarantees that the approximation ratio of
+devise QAOA-in-QAOA, dubbed QAOA2, which allows
+QAOA2 is always better than the random guess.
+us to use an n-qubit quantum machine to solve an N-
+vertex MaxCut with n (cid:28) N. The schematic of QAOA2 Theorem 2. Following notations in Theorem 1, the es-
+is shown in Fig. 2. More specifically, in the partition timated solution zˆ output by QAOA2 always satisfies
+procedure, the graph is divided into several subgraphs
+1 (cid:88)
+that are compatible with quantum devices. This step C(zˆ)≥ 2 W ij . (7)
+can be achieved by using random clustering, community (i,j)∈E
+detection, or other advanced strategies (See Appendix A
+for elaborations). The setting of h is flexible, whereas
+theonlyrequirementisthatthesizeofsubgraphsshould IV. EXPERIMENT RESULTS
+be less than n, i.e., |V | ≤ n, ∀i ∈ [h]. After parti-
+i
+tions, all subgraphs {G }h are solved independently by In this section, we conduct numerical simulation to
+i i=1
+QAOAstocollect{x }h . Last,toobtaintheestimated evaluate the ability of QAOA2 towards large-scale Max-
+i i=1
+glob
+=== 第5页 ===
+5
+Unweighted Regular timalvalueC∗ ofsemidefiniteprogrammingoptimiza-
+0.892 SDP
+tionstepinGW.Anothermetricweadoptforunweighted
+0.8872
+o ita 0.8870 0.8865 0.8855 regular graphs and unweighted ER graphs with degree d
+R
+n o
+0.888
+0.8836
+isanasymptoticvalu
+(cid:113)
+ederiv
+√
+edin[52], wheretheoptimal
+ita valueofcutis(d+P d+o( d))N andP =0.7632isthe
+m 4 4
+ix
+o0.884 constant in Parisi formula. In calculating approximation
+rp p A 0.8846 0.8837 0.8855 0.8854 rate,wesettheoptimalresultasC∗ =(d+P (cid:113) d)N.
+0.8827 asymp 4 4
+0.880 We first apply QAOA2 to 2000-vertex graphs, i.e.,
+G1 G2 G3 G4 G5
+Unweighted ER u100r-2000, w100r-2000, u100e-2000, and w100e-2000.
+0.892 The numerical results are shown in Fig. 3 and Fig. 4 un-
+0.8875 der the measures C∗ and C∗ , respectively. Each
+o ita
+R 0.888 0.8849
+0.8858 0.8845
+0.8846 setting includes 5 gr
+S
+a
+D
+p
+P
+h instan
+a
+c
+s
+e
+y
+s
+m
+.
+p
+Meanwhile, for each
+n o instance, we use 5 different random seeds to initialize
+ita
+m0.884 parameters of QAOA2. In almost all instances, QAOA2
+ix
+o 0.8827 outperformsGW.Forexample,underthemeasureC∗ ,
+rp 0.8836 SDP
+p A0.880 0.8837 the averaged approximation ratio QAOA2 is higher than
+0.8815 0.8821
+thatofGW,exceptfortheinstanceG withu1000r-2000,
+3
+G1 G2 G3 G4 G5 the instance G5 with w1000r-2000, and the instances
+G2, G3, and G5 with w1000e-2000. Under the mea-
+FIG. 4. Approximation ration of QAOA2 and GW sureC∗ ,theaveragedapproximationratioQAOA2 is
+asymp
+over 2000-vertex graph instances under C a ∗ symp . The higherthan thatofGW, exceptforthe instanceG 3 with
+labels follow the same meaning with those used in Fig. 3. u1000r-2000. In this instances, the maximal differences
+Theonlydifferenceisthewayofcalcultingtheapproximation
+oftheapproximationratioisonly0.0001. Moreover,both
+ratio, where the denominator is replaced by C a ∗ symp . QAOA2 andGWcanobtainabetterperformanceonun-
+weighted graphs than weighted graphs. A possible rea-
+son is the intrinsic hardness in finding optimal solution
+the weight of edges. For convenience, an unweighted (or
+for weighted graphs. Besides, since the distribution of
+weighted) d-regular graph with n nodes is abbreviated
+weighted edges is unbalanced and the graph connectiv-
+as “udr-n” (or “wdr-n”). Similarly, for the Erdos-Renyi ity is sparse, random partition used in QAOA2 is not a
+(ER) graph whose degree of each node is randomly as-
+suitable choice, which may leave most edges remained
+signed, an unweighted (or weighted) ER graph with the
+amongsubgraphs. Tothisend, weexhibithowadvanced
+averagedegreebeingdandthenodesizebeingnisabbre-
+partition methods, i.e., community detection algorithm,
+viatedas“ude-n”(or“wde-n”). Fortheweightedgraphs, can further improve the power of QAOA2 in Appendix
+their weights are integers uniformly sampled from [0,5]. E. Note that QAOA2 may attain a better runtime effi-
+Foreachsetting,wegeneratemultipleinstancestoobtain
+ciency than GW, benefiting from its hierarchical scheme
+the statistical results of the employed MaxCut solver.
+andthe
+=== 第6页 ===
+6
+(a) Unweighted Regular Weighted Regular Unweighted ER Weighted ER R
+1.000
+100 0.58360.65680.67520.70450.72520.73740.7469 0.58030.62470.64720.67360.70250.71350.7093 0.64720.64750.68000.71890.70920.75300.7487 0.61160.62350.65410.68640.69920.70580.7438
+0.9000
+80 0.63030.66570.68720.71170.73580.75100.7709 0.61260.63190.68110.69320.69070.73220.7522 0.63150.69100.68540.74290.74630.76300.7797 0.61890.65030.70550.68850.70610.72420.7383
+)N
+(
+ezis
+h
+60 0.68150.70830.72180.76940.78110.81240.8138 0.63160.67320.71040.71130.72930.72890.7655 0.69460.73030.72100.76430.77690.80570.8024 0.62800.66720.68100.69300.73340.72190.7508
+0.8000
+p arG40
+0.71180.77130.78460.83250.83860.86330.8579 0.64330.73360.73600.76720.75610.79360.8098 0.75810.77780.82330.82210.82410.82630.8368 0.68380.71670.74940.74960.75780.77650.8232
+0.7000
+0.6000
+20 0.85940.90280.94180.90950.90820.94350.9488 0.83540.83330.84000.89120.87160.86480.9209 0.86960.89800.88790.94370.91410.92890.9340 0.75630.85590.86360.86280.89560.90450.9040
+0.5000
+3 4 5 6 7 8 9 3 4 5 6 7 8 9 3 4 5 6 7 8 9 3 4 5 6 7 8 9
+Degree (v) Degree (v) Degree (v) Degree (v)
+(b)
+Unweighted Regular Weighted Regular Unweighted ER Weighted ER
+oitaR0 0
+.
+.
+8
+8
+1
+4
+noitam 0.78 p
+p
+=
+=
+1
+2
+ixorppA
+0
+0
+.
+.
+7
+7
+2
+5 p
+p
+p
+=
+=
+=
+3
+4
+5
+0.69
+8 10 12 14 8 10 12 14 8 10 12 14 8 10 12 14
+Qubits (n) Qubits (n) Qubits (n) Qubits (n)
+FIG. 5. (a) Influence of graph density. In heat map, x-axis represents the degree of vertices and the y-axis represents
+the size of graphs. The color of points indicates the approximation ratio of corresponding graph setting. Brighter color means
+higher ratio. (b) QAOA2 with different qubit size. Fix graphs to 60-vertex and 9-degree. The performance grows as the
+qubit size grows from 8 to 15. Five types of curves represents the level of QAOA circuit from 1-5.
+dense as possible. An alternative approach is adopting reformulated MaxCuts. The approximation ratio is al-
+a better graph partition strategy such as the community ways greater than 0.5. The numerical results show that
+detection method discussed in Appendix A. the proposed QAOA2 achieves comparable performance
+Apartfromthepropertyofgraph,thehyperparameter on 2000-vertex graphs against the best known classical
+setting of QAOA2, i.e., the qubit counts n and the num- algorithm. Moreover, numerical results indicates that
+beroflayersp,mayalsoeffectitsperformance. Withthis QAOA2 can attain better performance for denser graphs
+regard,weconsiderthesettingofgraphswith60vertices whicharehardforconventionalQAOAs. Ourworksheds
+and 9 degree i.e. u9r-60, u9e-60, w9r-60, and w9e-60. light on solving large-scale problems with potential ad-
+The number of qubits n is chosen in {8,10,12,15} and vantages in NISQ era.
+the level p is chosen in [1,5]. The results are collected Thereareseveralimportantfutureresearchdirections.
+across10instancesforeachsetting. Theachievedresults First, it is crucial to design more instance-aware par-
+are shown in Fig. 5(b). Specifically, under the measure tit
+=== 第7页 ===
+7
+[1] Bernhard Korte and Jens Vygen. Combinatorial Opti- [14] P.W. Shor. Algorithms for quantum computation: Dis-
+mization: TheoryandAlgorithms. AlgorithmsandCom- crete logarithms and factoring. In Proceedings 35th An-
+binatorics.Springer-Verlag,BerlinHeidelberg,thirdedi- nual Symposium on Foundations of Computer Science,
+tion, 2006. pages 124–134, November 1994.
+[2] A.Juarna. CombinatorialAlgorithmsforPortfolioOpti- [15] JohnPreskill. QuantumComputingintheNISQeraand
+mizationProblems–CaseofRiskModerateInvestor. J. beyond. arXiv:1801.00862 [cond-mat, physics:quant-ph],
+Phys.: Conf. Ser., 820:012028, March 2017. July 2018.
+[3] Abdelkader Sbihi and Richard W. Eglese. Combinato- [16] Han-Sen Zhong, Hui Wang, Yu-Hao Deng, Ming-Cheng
+rialoptimizationandGreenLogistics. 4OR,5(2):99–116, Chen, Li-Chao Peng, Yi-Han Luo, Jian Qin, Dian Wu,
+July 2007. Xing Ding, Yi Hu, Peng Hu, Xiao-Yan Yang, Wei-Jun
+[4] Michel X. Goemans and David P. Williamson. .879- Zhang,HaoLi,YuxuanLi,XiaoJiang,LinGan,Guang-
+approximation algorithms for MAX CUT and MAX wen Yang, Lixing You, Zhen Wang, Li Li, Nai-Le Liu,
+2SAT. In Proceedings of the Twenty-Sixth Annual ACM Chao-Yang Lu, and Jian-Wei Pan. Quantum computa-
+Symposium on Theory of Computing, STOC ’94, pages tionaladvantageusingphotons.Science,370(6523):1460,
+422–431, New York, NY, USA, May 1994. Association December 2020.
+for Computing Machinery. [17] Frank Arute, Kunal Arya, Ryan Babbush, Dave Bacon,
+[5] MichelX.GoemansandDavidP.Williamson. Improved Joseph C. Bardin, Rami Barends, Rupak Biswas, Sergio
+approximation algorithms for maximum cut and satis- Boixo,FernandoG.S.L.Brandao,DavidA.Buell,Brian
+fiability problems using semidefinite programming. J. Burkett, Yu Chen, Zijun Chen, Ben Chiaro, Roberto
+ACM, 42(6):1115–1145, November 1995. Collins, William Courtney, Andrew Dunsworth, Ed-
+[6] S.Kirkpatrick,C.D.Gelatt,andM.P.Vecchi.Optimiza- wardFarhi,BrooksFoxen,AustinFowler,CraigGidney,
+tion by Simulated Annealing. Science, 220(4598):671– MarissaGiustina,RobGraff,KeithGuerin,SteveHabeg-
+680, May 1983. ger, Matthew P. Harrigan, Michael J. Hartmann, Alan
+[7] David S. Johnson. Local optimization and the Travel- Ho, Markus Hoffmann, Trent Huang, Travis S. Humble,
+ing Salesman Problem. In Michael S. Paterson, editor, Sergei V. Isakov, Evan Jeffrey, Zhang Jiang, Dvir Kafri,
+Automata, Languages and Programming, Lecture Notes Kostyantyn Kechedzhi, Julian Kelly, Paul V. Klimov,
+inComputerScience,pages446–461,Berlin,Heidelberg, Sergey Knysh, Alexander Korotkov, Fedor Kostritsa,
+1990. Springer. David Landhuis, Mike Lindmark, Erik Lucero, Dmitry
+[8] Michael Ju¨nger, Gerhard Reinelt, and Giovanni Rinaldi. Lyakh, SalvatoreMandra`, JarrodR.McClean,Matthew
+Chapter 4 The traveling salesman problem. In Hand- McEwen,AnthonyMegrant,XiaoMi,KristelMichielsen,
+books in Operations Research and Management Science, Masoud Mohseni, Josh Mutus, Ofer Naaman, Matthew
+volume 7 of Network Models, pages 225–330. Elsevier, Neeley, Charles Neill, Murphy Yuezhen 
+=== 第8页 ===
+8
+Rev Phys, 3(9):625–644, September 2021. Non-PlanarGraphProblemsonaPlanarSuperconduct-
+[20] MarcelloBenedetti,ErikaLloyd,StefanSack,andMattia ing Processor. Nat. Phys., 17(3):332–336, March 2021.
+Fiorentini. Parameterized quantum circuits as machine [29] Edward Farhi, Jeffrey Goldstone, Sam Gutmann, and
+learning models. Quantum Sci. Technol., 4(4):043001, Michael Sipser. Quantum Computation by Adiabatic
+November 2019. Evolution. arXiv:quant-ph/0001106, January 2000.
+[21] Edward Farhi, Jeffrey Goldstone, and Sam Gutmann. [30] EdwardFarhi,JeffreyGoldstone,SamGutmann,Joshua
+A Quantum Approximate Optimization Algorithm. Lapan, Andrew Lundgren, and Daniel Preda. A Quan-
+arXiv:1411.4028 [quant-ph], November 2014. tum Adiabatic Evolution Algorithm Applied to Ran-
+[22] Edward Farhi and Aram W. Harrow. Quantum dom Instances of an NP-Complete Problem. Science,
+Supremacy through the Quantum Approximate Opti- 292(5516):472–475, April 2001.
+mization Algorithm. arXiv:1602.07674 [quant-ph], Oc- [31] Leo Zhou, Sheng-Tao Wang, Soonwon Choi, Hannes
+tober 2019. Pichler, and Mikhail D. Lukin. Quantum Approximate
+[23] G. G. Guerreschi and A. Y. Matsuura. QAOA for Max- Optimization Algorithm: Performance, Mechanism, and
+Cut requires hundreds of qubits for quantum speed-up. Implementation on Near-Term Devices. Phys. Rev. X,
+Sci Rep, 9(1):6903, December 2019. 10(2):021067, June 2020.
+[24] AndrewLucas. IsingformulationsofmanyNPproblems. [32] Jonathan Wurtz and Peter J. Love. Counterdiabaticity
+Front. Physics, 2, 2014. and the quantum approximate optimization algorithm.
+[25] Fred Glover, Gary Kochenberger, and Yu Du. A arXiv:2106.15645 [quant-ph], June 2021.
+Tutorial on Formulating and Using QUBO Models. [33] FernandoG.S.L.Brandao,MichaelBroughton,Edward
+arXiv:1811.11538 [quant-ph], November 2019. Farhi, Sam Gutmann, and Hartmut Neven. For Fixed
+[26] Ryan Hamerly, Takahiro Inagaki, Peter L. McMahon, Control Parameters the Quantum Approximate Opti-
+Davide Venturelli, Alireza Marandi, Tatsuhiro Onodera, mization Algorithm’s Objective Function Value Concen-
+Edwin Ng, Carsten Langrock, Kensuke Inaba, Toshi- trates for Typical Instances. arXiv:1812.04170 [quant-
+mori Honjo, Koji Enbutsu, Takeshi Umeki, Ryoichi ph], December 2018.
+Kasahara, Shoko Utsunomiya, Satoshi Kako, Ken-ichi [34] Yunlong Yu, Chenfeng Cao, Carter Dewey, Xiang-Bin
+Kawarabayashi, Robert L.Byer, Martin M.Fejer, Hideo Wang, Nic Shannon, and Robert Joynt. Quantum Ap-
+Mabuchi,DirkEnglund,EleanorRieffel,HirokiTakesue, proximate Optimization Algorithm with Adaptive Bias
+and Yoshihisa Yamamoto. Experimental investigation Fields. arXiv:2105.11946 [quant-ph], May 2021.
+of performance differences between Coherent Ising Ma- [35] Panagiotis Kl Barkoutsos, Giacomo Nannicini, Anton
+chinesandaquantumannealer.Sci.Adv.,5(5):eaau0823, Robert,IvanoTavernelli,andStefanWoerner.Improving
+May 2019. Variational Quantum Optimization using CVaR. Quan-
+[27] G. Pagano, A. Bapat, P. Becker, K. S. Collins, A. De, tum, 4:256, April 2020.
+=== 第9页 ===
+9
+physics:physics, physics:quant-ph], February 2022. January 2017.
+[42] Phillip C. Lotshaw, Thien Nguyen, Anthony Santana, [58] Jin-GuoLiu,Yi-HongZhang,YuanWan,andLeiWang.
+Alexander McCaskey, Rebekah Herrman, James Os- Variational Quantum Eigensolver with Fewer Qubits.
+trowski, George Siopsis, and Travis S. Humble. Scal- Phys. Rev. Research, 1(2):023025, September 2019.
+ing Quantum Approximate Optimization on Near-term [59] Changsu Cao, Jiaqi Hu, Wengang Zhang, Xusheng Xu,
+Hardware. arXiv:2201.02247 [quant-ph], January 2022. Dechin Chen, Fan Yu, Jun Li, Hanshi Hu, Dingshun
+[43] JarrodR.McClean,SergioBoixo,VadimN.Smelyanskiy, Lv, and Man-Hong Yung. Towards a Larger Molecu-
+Ryan Babbush, and Hartmut Neven. Barren plateaus lar Simulation on the Quantum Computer: Up to 28
+in quantum neural network training landscapes. Nature Qubits Systems Accelerated by Point Group Symmetry.
+Communications, 9(1):4812, November 2018. arXiv:2109.02110 [quant-ph], September 2021.
+[44] JuneseoLee, AliciaB.Magann,HerschelA.Rabitz,and [60] Johannes Jakob Meyer, Marian Mularski, Elies Gil-
+Christian Arenz. Progress toward favorable landscapes Fuster, Antonio Anna Mele, Francesco Arzani, Alissa
+in quantum combinatorial optimization. Phys. Rev. A, Wilms, and Jens Eisert. Exploiting symmetry in vari-
+104(3):032401, September 2021. ational quantum machine learning. arXiv preprint
+[45] Yuxuan Du, Min-Hsiu Hsieh, Tongliang Liu, Shan You, arXiv:2205.06217, 2022.
+and Dacheng Tao. Learnability of quantum neural net- [61] AndreaSkolik,MicheleCattelan,SheirYarkoni,Thomas
+works. PRX Quantum, 2(4):040337, 2021. Ba¨ck, and Vedran Dunjko. Equivariant quantum cir-
+[46] Kaining Zhang, Min-Hsiu Hsieh, Liu Liu, and Dacheng cuits for learning on weighted graphs. arXiv preprint
+Tao. Toward trainability of deep quantum neural net- arXiv:2205.06109, 2022.
+works. arXiv preprint arXiv:2112.15002, 2021. [62] Junyu Liu, Khadijeh Najafi, Kunal Sharma, Francesco
+[47] Jeffrey Marshall, Filip Wudarski, Stuart Hadfield, and Tacchino, Liang Jiang, and Antonio Mezzacapo. An an-
+Tad Hogg. Characterizing local noise in qaoa circuits. alytic theory for the dynamics of wide quantum neural
+IOP SciNotes, 1(2):025208, 2020. networks, 2022. arXiv:2203.16711v1.
+[48] JundeLi,MahabubulAlam,andSwaroopGhosh. Large- [63] YuxuanDu,ZhuozhuoTu,XiaoYuan,andDachengTao.
+scale Quantum Approximate Optimization via Divide- Efficientmeasurefortheexpressivityofvariationalquan-
+and-Conquer. arXiv:2102.13288 [quant-ph], February tumalgorithms. Physical Review Letters,128(8):080506,
+2021. 2022.
+[49] VishwanathanAkshay,DaniilRabinovich,ErnestoCam- [64] Hsin-Yuan Huang, Richard Kueng, and John Preskill.
+pos, and Jacob Biamonte. Parameter concentrations in Information-theoretic bounds on quantum advantage
+quantum approximate optimization. Physical Review A, in machine learning. Physical Review Letters,
+104(1):L010401, 2021. 126(19):190505, 2021.
+[50] The approach proposed by [48] breaks one graph into [65] Amira Abbas, David Sutter, Chr
+=== 第10页 ===
+10
+Mniszewski, Sergei Tretiak, and Pavel A. Dub. Varia-
+tionalQuantumEigensolverwithReducedCircuitCom-
+plexity. arXiv:2106.07619 [quant-ph], June 2021.
+[74] Ville Bergholm, Josh Izaac, Maria Schuld, Chris-
+tian Gogolin, M. Sohaib Alam, Shahnawaz Ahmed,
+Juan Miguel Arrazola, Carsten Blank, Alain Delgado,
+Soran Jahangiri, Keri McKiernan, Johannes Jakob
+Meyer, Zeyue Niu, Antal Sza´va, and Nathan Killo-
+ran. PennyLane: Automatic differentiation of hy-
+brid quantum-classical computations. arXiv:1811.04968
+[physics, physics:quant-ph], February 2020.
+[75] StevenDiamondandStephenBoyd.CVXPY:APython-
+EmbeddedModelingLanguageforConvexOptimization.
+arXiv:1603.00943 [math], June 2016.
+[76] Brendan O’Donoghue, Eric Chu, Neal Parikh, and
+Stephen Boyd. Conic Optimization via Operator Split-
+ting and Homogeneous Self-Dual Embedding. J Optim
+Theory Appl, 169(3):1042–1068, June 2016.
+[77] https://github.com/networkx/networkx.

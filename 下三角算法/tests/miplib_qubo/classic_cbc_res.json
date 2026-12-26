@@ -1,0 +1,27 @@
+{
+ "d20200|mv40|sd4": {
+  "obj": 16.0,
+  "status": "OptimizationStatus.OPTIMAL",
+  "t": 60
+ },
+ "d20200|mv50|sd4": {
+  "obj": 30.0,
+  "status": "OptimizationStatus.OPTIMAL",
+  "t": 60
+ },
+ "d20200|mv60|sd4": {
+  "obj": 25.0,
+  "status": "OptimizationStatus.OPTIMAL",
+  "t": 60
+ },
+ "d20200|mv80|sd4": {
+  "obj": 0.0,
+  "status": "OptimizationStatus.OPTIMAL",
+  "t": 60
+ },
+ "ex1010-pi|mv20|sd2": {
+  "obj": 1.0,
+  "status": "OptimizationStatus.OPTIMAL",
+  "t": 60
+ }
+}

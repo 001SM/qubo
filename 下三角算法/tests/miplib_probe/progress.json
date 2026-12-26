@@ -1,0 +1,12 @@
+{
+ "updated": "2026-09-12T11:06:41.372458",
+ "instance": "t1722",
+ "phase": "anneal",
+ "flips": 59463,
+ "elapsed_s": 413.6,
+ "best_feasible_obj": null,
+ "total_viol": 157.0,
+ "lambda": 80640000.0,
+ "T": 41.89663698874704,
+ "done": []
+}

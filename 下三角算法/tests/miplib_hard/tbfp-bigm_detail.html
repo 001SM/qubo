@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>tbfp-bigm details</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+<link rel="stylesheet" href="miplib.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">MIPLIB 2017</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    About
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="history.html">History</a>
+    </li>
+    <li>
+      <a href="news.html">News Log</a>
+    </li>
+    <li>
+      <a href="CHANGELOG.html">Changelog</a>
+    </li>
+    <li>
+      <a href="links.html">Links</a>
+    </li>
+    <li>
+      <a href="involved_people.html">Involved People</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="tag_benchmark.html">Benchmark</a>
+</li>
+<li>
+  <a href="tag_collection.html">Collection</a>
+</li>
+<li>
+  <a href="download.html">Download</a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Help
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="Selection_Methodology.html">Selection Methodology</a>
+    </li>
+    <li>
+      <a href="statistics.html">Instance Statistics Guide</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+
+</div>
+
+
+<h1>
+tbfp-bigm
+</h1>
+<h3>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_set_partitioning.html" class="nounderline"><span
+class="label label-set_partitioning">set_partitioning</span></a>
+</h3>
+<div class="row">
+<div class="col-md-9">
+<table>
+<colgroup>
+<col width="30%" />
+<col width="10%" />
+<col width="12%" />
+<col width="10%" />
+<col width="6%" />
+<col width="12%" />
+<col width="5%" />
+<col width="10%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Submitter</th>
+<th>Variables</th>
+<th>Constraints</th>
+<th>Density</th>
+<th>Status</th>
+<th>Group</th>
+<th>Objective</th>
+<th>MPS File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rob Pratt</td>
+<td>2406</td>
+<td>35999</td>
+<td>8.58272e-04</td>
+<td><a href="tag_hard.html" class="nounderline"><span
+class="label label-hard">hard</span></a></td>
+<td>–</td>
+<td>24.163194443</td>
+<td><a
+href="WebData/instances/tbfp-bigm.mps.gz">tbfp-bigm.mps.gz</a></td>
+</tr>
+</tbody>
+</table>
+<p>Two formulations (big-M and network-based) for traveling baseball fan
+problem. Uses data from 2014 Major League Baseball regular season. Paper
+uses 2014 data: <a
+href="https://support.sas.com/resources/papers/proceedings14/SAS101-2014.pdf"
+class="uri">https://support.sas.com/resources/papers/proceedings14/SAS101-2014.pdf</a>
+Blog post uses 2015 data: <a
+href="https://blogs.sas.com/content/operations/2015/04/03/the-traveling-baseball-fan-problem/"
+class="uri">https://blogs.sas.com/content/operations/2015/04/03/the-traveling-baseball-fan-problem/</a></p>
+</div>
+<div class="col-md-3">
+<div class="gallery">
+<a target="_blank" href="instance_locations/tbfp-bigm.png">
+<img src="instance_locations/tbfp-bigm.png" alt="Location of instance in collection" width = "25%" />
+</a>
+<div class="desc">
+<p>Location of instance in collection</p>
+</div>
+</div>
+</div>
+</div>
+<div id="instance-statistics" class="section level1">
+<h1>Instance Statistics</h1>
+<p>Detailed explanation of the following tables can be found <a
+href="statistics.html">here</a>.</p>
+<div class="row">
+<div class="col-md-6">
+<table>
+<caption>Size Related Properties</caption>
+<thead>
+<tr class="header">
+<th align="left"></th>
+<th align="left">Original</th>
+<th align="left">Presolved</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Variables</td>
+<td align="left">2406</td>
+<td align="left">2406</td>
+</tr>
+<tr class="even">
+<td align="left">Constraints</td>
+<td align="left">35999</td>
+<td align="left">35995</td>
+</tr>
+<tr class="odd">
+<td align="left">Binaries</td>
+<td align="left">2404</td>
+<td align="left">2404</td>
+</tr>
+<tr class="even">
+<td align="left">Integers</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Continuous</td>
+<td align="left">2</td>
+<td align="left">2</td>
+</tr>
+<tr class="even">
+<td align="left">Implicit Integers</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Fixed Variables</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Nonzero Density</td>
+<td align="left">0.000858272</td>
+<td align="left">0.000858321</td>
+</tr>
+<tr class="odd">
+<td align="left">Nonzeroes</td>
+<td align="left">74338</td>
+<td align="left">74334</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="col-md-6">
+<table>
+<caption>Constraint Classification Properties</caption>
+<thead>
+<tr class="header">
+<th align="left"></th>
+<th align="left">Original</th>
+<th align="left">Presolved</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Total</td>
+<td align="left">35999</td>
+<td align="left">35995</td>
+</tr>
+<tr class="even">
+<td align="left">Empty</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Free</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Singleton</td>
+<td align="left">4</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Aggregations</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Precedence</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Variable Bound</td>
+<td align="left">35965</td>
+<td align="left">35965</td>
+</tr>
+<tr class="even">
+<td align="left">Set Partitioning</td>
+<td align="left">30</td>
+<td align="left">30</td>
+</tr>
+<tr class="odd">
+<td align="left">Set Packing</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Set Covering</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Cardinality</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Invariant Knapsack</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Equation Knapsack</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Bin Packing</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Knapsack</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">Integer Knapsack</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Mixed Binary</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="even">
+<td align="left">General Linear</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr class="odd">
+<td align="left">Indicator</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div id="structure" class="section level1">
+<h1>Structure</h1>
+<p>Available nonzero structure and decomposition information. Further
+information can be found <a href="statistics.html">here</a>.</p>
+<div align="center">
+<div class="gallery">
+<a target="_blank" href="WebData/matrixplots/tbfp-bigm.png">
+<img src="WebData/matrixplots/tbfp-bigm.png" alt="Nonzero entries of original problem" width = "25%" />
+</a>
+<div class="desc">
+<p>Nonzero entries of original problem</p>
+</div>
+</div>
+<div class="gallery">
+<a target="_blank" href="WebData/presolved_matrixplots/p_tbfp-bigm.png">
+<img src="WebData/presolved_matrixplots/p_tbfp-bigm.png" alt="Matrix after trivial presolving" width = "25%" />
+</a>
+<div class="desc">
+<p>Nonzero entries after trivial presolving</p>
+</div>
+</div>
+</div>
+<div align="center">
+<div class="gallery">
+<a target="_blank" href="WebData/decomps_orig/tbfp-bigm.png">
+<img src="WebData/decomps_orig/tbfp-bigm.png" onerror="this.src='decomposition_unavailable.jpg'" alt="Decomposed structure of original problem" width = "25%" />
+</a>
+<div class="desc">
+<p>Decomposed structure of original problem (<a
+href="WebData/decomps_orig/tbfp-bigm.dec">dec-file</a>)</p>
+</div>
+</div>
+<div class="gallery">
+<a target="_blank" href="WebData/decomps_presolved/tbfp-bigm.png">
+<img src="WebData/decomps_presolved/tbfp-bigm.png" alt="Decomposed structure after trivial presolving" onerror="this.src='decomposition_unavailable.jpg'" width = "45%" />
+</a>
+<div class="desc">
+<p>Decomposed structure after trivial presolving (<a
+href="WebData/decomps_presolved/tbfp-bigm.dec">dec-file</a>)</p>
+</div>
+</div>
+</div>
+<table>
+<thead>
+<tr class="header">
+<th align="left"></th>
+<th align="right">value</th>
+<th align="right">min</th>
+<th align="right">median</th>
+<th align="right">mean</th>
+<th align="right">max</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Components</td>
+<td align="right">1.491362</td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+</tr>
+<tr class="even">
+<td align="left">Constraint %</td>
+<td align="right"></td>
+<td align="right">0.00278</td>
+<td align="right">0.00278</td>
+<td align="right">0.00278</td>
+<td align="right">0.00278</td>
+</tr>
+<tr class="odd">
+<td align="left">Variable %</td>
+<td align="right"></td>
+<td align="right">3.15877</td>
+<td align="right">3.33056</td>
+<td align="right">3.36658</td>
+<td align="right">3.36658</td>
+</tr>
+<tr class="even">
+<td align="left">Score</td>
+<td align="right">0.000806</td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="best-known-solutions" class="section level1">
+<h1>Best Known Solution(s)</h1>
+<p>Find solutions below. Download the archive containing all solutions
+from the <a href="download.html">Download</a> page.</p>
+<table>
+<colgroup>
+<col width="1%" />
+<col width="6%" />
+<col width="5%" />
+<col width="6%" />
+<col width="7%" />
+<col width="6%" />
+<col width="6%" />
+<col width="7%" />
+<col width="52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">ID</th>
+<th align="right">Objective</th>
+<th align="right">Exact</th>
+<th align="right">Int. Viol</th>
+<th align="right">Cons. Viol</th>
+<th align="right">Obj. Viol</th>
+<th align="left">Submitter</th>
+<th align="left">Date</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><a
+href="downloads/solutions/tbfp-bigm/2/tbfp-bigm.sol.gz">2</a></td>
+<td align="right">24.16319</td>
+<td align="right">24.16319</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="left">Rob Pratt</td>
+<td align="left">2018-11-09</td>
+<td align="left">Obtained by transforming an optimal solution of the
+related instance tbfp_network</td>
+</tr>
+<tr class="even">
+<td align="left"><a
+href="downloads/solutions/tbfp-bigm/1/tbfp-bigm.sol.gz">1</a></td>
+<td align="right">25.22917</td>
+<td align="right">25.22917</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="left">-</td>
+<td align="left">2018-10-11</td>
+<td align="left">Solution found during MIPLIB2017 problem
+selection.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="similar-instances-in-collection" class="section level1">
+<h1>Similar instances in collection</h1>
+<p>The following instances are most similar to tbfp-bigm in the
+collection. This similarity analysis is based on 100 scaled instance
+features describing properties of the variables, objective function,
+bounds, constraints, and right hand sides.</p>
+<table>
+<colgroup>
+<col width="1%" />
+<col width="7%" />
+<col width="0%" />
+<col width="0%" />
+<col width="0%" />
+<col width="0%" />
+<col width="1%" />
+<col width="0%" />
+<col width="2%" />
+<col width="2%" />
+<col width="1%" />
+<col width="79%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Instance</th>
+<th align="left">Status</th>
+<th align="right">Variables</th>
+<th align="right">Binaries</th>
+<th align="right">Integers</th>
+<th align="right">Continuous</th>
+<th align="right">Constraints</th>
+<th align="right">Nonz.</th>
+<th align="left">Submitter</th>
+<th align="left">Group</th>
+<th align="left">Objective</th>
+<th align="left">Tags</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><a
+href="instance_details_neos-5041756-cobark.html">neos-5041756-cobark</a></td>
+<td align="left"><a href="tag_easy.html" class="nounderline"><span
+class="label label-easy">easy</span></a></td>
+<td align="right">60301</td>
+<td align="right">60000</td>
+<td align="right">0</td>
+<td align="right">301</td>
+<td align="right">30900</td>
+<td align="right">180900</td>
+<td align="left">Jeff Linderoth</td>
+<td align="left">neos-pseudoapplication-12</td>
+<td align="left">Unbounded</td>
+<td
+align="left"><a href="tag_decomposition.html" class="nounderline"><span
+class="label label-decomposition">decomposition</span></a>
+<a href="tag_precedence.html" class="nounderline"><span
+class="label label-precedence">precedence</span></a>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_set_packing.html" class="nounderline"><span
+class="label label-set_packing">set_packing</span></a>
+<a href="tag_invariant_knapsack.html" class="nounderline"><span
+class="label label-invariant_knapsack">invariant_knapsack</span></a>
+<a href="tag_mixed_binary.html" class="nounderline"><span
+class="label label-mixed_binary">mixed_binary</span></a></td>
+</tr>
+<tr class="even">
+<td align="left"><a
+href="instance_details_pw-myciel4.html">pw-myciel4</a></td>
+<td align="left"><a href="tag_easy.html" class="nounderline"><span
+class="label label-easy">easy</span></a></td>
+<td align="right">1059</td>
+<td align="right">1058</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">8164</td>
+<td align="right">17779</td>
+<td align="left">Arie Koster</td>
+<td align="left">–</td>
+<td align="left">9.999999999999996</td>
+<td
+align="left"><a href="tag_benchmark_suitable.html" class="nounderline"><span
+class="label label-benchmark_suitable">benchmark_suitable</span></a>
+<a href="tag_precedence.html" class="nounderline"><span
+class="label label-precedence">precedence</span></a>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_set_partitioning.html" class="nounderline"><span
+class="label label-set_partitioning">set_partitioning</span></a>
+<a href="tag_general_linear.html" class="nounderline"><span
+class="label label-general_linear">general_linear</span></a></td>
+</tr>
+<tr class="odd">
+<td align="left"><a
+href="instance_details_ns1760995.html">ns1760995</a></td>
+<td align="left"><a href="tag_easy.html" class="nounderline"><span
+class="label label-easy">easy</span></a></td>
+<td align="right">17956</td>
+<td align="right">17822</td>
+<td align="right">0</td>
+<td align="right">134</td>
+<td align="right">615388</td>
+<td align="right">1854012</td>
+<td align="left">NEOS Server Submission</td>
+<td align="left">neos-pseudoapplication-12</td>
+<td align="left">-549.21438505</td>
+<td align="left"><a href="tag_benchmark.html" class="nounderline"><span
+class="label label-benchmark">benchmark</span></a>
+<a href="tag_benchmark_suitable.html" class="nounderline"><span
+class="label label-benchmark_suitable">benchmark_suitable</span></a>
+<a href="tag_precedence.html" class="nounderline"><span
+class="label label-precedence">precedence</span></a>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_set_partitioning.html" class="nounderline"><span
+class="label label-set_partitioning">set_partitioning</span></a>
+<a href="tag_set_packing.html" class="nounderline"><span
+class="label label-set_packing">set_packing</span></a>
+<a href="tag_cardinality.html" class="nounderline"><span
+class="label label-cardinality">cardinality</span></a>
+<a href="tag_mixed_binary.html" class="nounderline"><span
+class="label label-mixed_binary">mixed_binary</span></a></td>
+</tr>
+<tr class="even">
+<td align="left"><a
+href="instance_details_neos-1171448.html">neos-1171448</a></td>
+<td align="left"><a href="tag_easy.html" class="nounderline"><span
+class="label label-easy">easy</span></a></td>
+<td align="right">4914</td>
+<td align="right">2457</td>
+<td align="right">0</td>
+<td align="right">2457</td>
+<td align="right">13206</td>
+<td align="right">131859</td>
+<td align="left">NEOS Server Submission</td>
+<td align="left">neos-pseudoapplication-8</td>
+<td align="left">-309</td>
+<td align="left"><a href="tag_benchmark.html" class="nounderline"><span
+class="label label-benchmark">benchmark</span></a>
+<a href="tag_benchmark_suitable.html" class="nounderline"><span
+class="label label-benchmark_suitable">benchmark_suitable</span></a>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_invariant_knapsack.html" class="nounderline"><span
+class="label label-invariant_knapsack">invariant_knapsack</span></a>
+<a href="tag_mixed_binary.html" class="nounderline"><span
+class="label label-mixed_binary">mixed_binary</span></a></td>
+</tr>
+<tr class="odd">
+<td align="left"><a
+href="instance_details_graphdraw-domain.html">graphdraw-domain</a></td>
+<td align="left"><a href="tag_easy.html" class="nounderline"><span
+class="label label-easy">easy</span></a></td>
+<td align="right">254</td>
+<td align="right">180</td>
+<td align="right">20</td>
+<td align="right">54</td>
+<td align="right">865</td>
+<td align="right">2600</td>
+<td align="left">Cézar Augusto Nascimento e Silva</td>
+<td align="left">graphdraw</td>
+<td align="left">19685.99997550038</td>
+<td align="left"><a href="tag_benchmark.html" class="nounderline"><span
+class="label label-benchmark">benchmark</span></a>
+<a href="tag_benchmark_suitable.html" class="nounderline"><span
+class="label label-benchmark_suitable">benchmark_suitable</span></a>
+<a href="tag_variable_bound.html" class="nounderline"><span
+class="label label-variable_bound">variable_bound</span></a>
+<a href="tag_set_partitioning.html" class="nounderline"><span
+class="label label-set_partitioning">set_partitioning</span></a>
+<a href="tag_invariant_knapsack.html" class="nounderline"><span
+class="label label-invariant_knapsack">invariant_knapsack</span></a>
+<a href="tag_mixed_binary.html" class="nounderline"><span
+class="label label-mixed_binary">mixed_binary</span></a>
+<a href="tag_general_linear.html" class="nounderline"><span
+class="label label-general_linear">general_linear</span></a></td>
+</tr>
+</tbody>
+</table>
+<div id="reference" class="section level2">
+<h2>Reference</h2>
+<pre><code>@INPROCEEDINGS{ChapmanGalatiPratt2014,
+  author = {Tonya Chapman and Matt Galati and Rob Pratt},
+  title = {The Traveling Baseball Fan Problem and the OPTMODEL Procedure},
+  booktitle = {Proceedings of the SAS Global Forum 2014 Conference},
+  year = {2014},
+  address = {Cary, NC},
+  publisher = {SAS Institute Inc.},
+  note = {\url{http://support.sas.com/resources/papers/proceedings14/SAS101-2014.pdf}}
+}</code></pre>
+</div>
+</div>
+
+<hr /><address>Last Update 2025 by <a href="https://www.zib.de/de/members/turner">Mark Turner</a>
+<br /> generated with <a href="https://rmarkdown.rstudio.com/index.html">R Markdown</a>
+<br />&copy;  by Zuse Institute Berlin (ZIB)<br />
+<a href="https://www.zib.de/impressum_datenschutz">Imprint</a> </address>
+<!-- Piwik -->
+<script type="text/javascript">
+  var _paq = _paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u=(("https:" == document.location.protocol) ? "https" : "http") + "://stat.kobv.de/piwik/";
+    _paq.push(['setTrackerUrl', u+'piwik.php']);
+    _paq.push(['setSiteId', 39]);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0]; g.type='text/javascript';
+    g.defer=true; g.async=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<noscript><p><img src="https://stat.kobv.de/piwik/piwik.php?idsite=39" style="border:0;" alt="" /></p></noscript>
+<!-- End Piwik Code -->
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

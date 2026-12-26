@@ -1,0 +1,26 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\57357\AppData\Local\Programs\Python\Python310\lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 247, in _dispatch
+    return task_cbc(payload) if kind == "cbc" else task_sa(payload)
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 45, in task_cbc
+    x = core.cbc_sol_to_x(inst, sol)
+  File "D:\玻色\tests\miplib_hard\miplib_sa_test.py", line 528, in cbc_sol_to_x
+    p = s.split()
+  File "D:\玻色\tests\miplib_hard\miplib_sa_test.py", line 551, in _name2idx
+    obj = float(m.objective_value)
+AttributeError: 'Instance' object has no attribute 'col_names_raw'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 251, in <module>
+    main()
+  File "D:\玻色\tests\miplib_hard\miplib_parallel.py", line 178, in main
+    for r in pool.imap_unordered(
+  File "C:\Users\57357\AppData\Local\Programs\Python\Python310\lib\multiprocessing\pool.py", line 870, in next
+    raise value
+AttributeError: 'Instance' object has no attribute 'col_names_raw'

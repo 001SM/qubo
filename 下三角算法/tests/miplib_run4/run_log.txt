@@ -1,0 +1,43 @@
+[11:32:24] ===== 并行实验启动 jobs=6 cbc=300s sa_budget=900s/副本 instances=['f2000', 't1722', 'pb-gfrd-pnc', 'ex1010-pi', 'd20200', 'ramos3'] =====
+[11:32:24]   参考值 f2000: =best= 1810.0（未证明最优，可尝试超越）
+[11:32:24]   参考值 t1722: =best= 108953.0（未证明最优，可尝试超越）
+[11:32:24]   参考值 pb-gfrd-pnc: =best= 8844.0（未证明最优，可尝试超越）
+[11:32:24]   参考值 ex1010-pi: =best= 233.0（未证明最优，可尝试超越）
+[11:32:24]   参考值 d20200: =best= 12237.0（未证明最优，可尝试超越）
+[11:32:24]   参考值 ramos3: =best= 186.0（未证明最优，可尝试超越）
+[11:32:24] 任务池：CBC 6 个 + SA 2 轮 × 6×1 副本 = 12 个（每副本 900s）
+[11:37:30]   [CBC] t1722: status=OptimizationStatus.FEASIBLE obj=135613.0 解=有 wall=305s
+[11:37:32]   [CBC] pb-gfrd-pnc: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=307s
+[11:37:35]   [CBC] d20200: status=OptimizationStatus.FEASIBLE obj=12376.0 解=有 wall=310s
+[11:37:38]   [CBC] ex1010-pi: status=OptimizationStatus.FEASIBLE obj=243.0 解=有 wall=313s
+[11:37:52]   [CBC] f2000: status=OptimizationStatus.NO_SOLUTION_FOUND obj=None 解=无 wall=327s
+[11:39:06]   [CBC] ramos3: status=OptimizationStatus.FEASIBLE obj=364.0 解=有 wall=401s
+[11:39:06] ── 第 1/2 轮启动（6 个副本，精英共享=首轮）
+[11:54:08]   [SA ] pb-gfrd-pnc r1 副本0 (20263012): 不可行 val=None flips=0.3M wall=900s
+[11:54:09]   [SA ] d20200 r1 副本0 (20265012): 可行 val=12376.0 flips=0.2M wall=900s
+[11:54:12]   [SA ] t1722 r1 副本0 (20262012): 可行 val=135613.0 flips=0.1M wall=900s
+[11:55:00]   [SA ] ex1010-pi r1 副本0 (20264012): 可行 val=243.0 flips=2.8M wall=900s
+[11:56:00]   [SA ] f2000 r1 副本0 (20261012): 不可行 val=None flips=0.0M wall=900s
+[11:56:01]   [SA ] ramos3 r1 副本0 (20266012): 可行 val=262.0 flips=1.6M wall=900s
+[11:56:01] ── 第 2/2 轮启动（6 个副本，精英共享=开）
+[12:11:02]   [SA ] pb-gfrd-pnc r2 副本0 (20263112): 不可行 val=None flips=0.3M wall=900s
+[12:11:04]   [SA ] d20200 r2 副本0 (20265112): 可行 val=12376.0 flips=0.2M wall=900s
+[12:11:06]   [SA ] t1722 r2 副本0 (20262112): 可行 val=135613.0 flips=0.2M wall=900s
+[12:11:57]   [SA ] ex1010-pi r2 副本0 (20264112): 可行 val=243.0 flips=3.7M wall=900s
+[12:12:49]   [SA ] f2000 r2 副本0 (20261112): 不可行 val=None flips=0.0M wall=900s
+[12:12:50]   [SA ] ramos3 r2 副本0 (20266112): 可行 val=261.0 flips=2.3M wall=900s
+[12:12:51]   [汇总] f2000: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[12:12:52]   [汇总] t1722: SA最优=135613 纸面=108953.0(=best=) gap=24.469% 独立校验: 违反行数=0 总违约=0
+[12:12:52]   [汇总] pb-gfrd-pnc: 无可行解（CBC status=OptimizationStatus.NO_SOLUTION_FOUND）
+[12:12:53]   [汇总] ex1010-pi: SA最优=243 纸面=233.0(=best=) gap=4.292% 独立校验: 违反行数=0 总违约=0
+[12:12:55]   [汇总] d20200: SA最优=12376 纸面=12237.0(=best=) gap=1.136% 独立校验: 违反行数=0 总违约=3.77e-15
+[12:12:55]   [汇总] ramos3: SA最优=261 纸面=186.0(=best=) gap=40.323% 独立校验: 违反行数=0 总违约=0
+[12:12:55] ===== 完成，结果写入 results_parallel.md（总耗时 40.5 分钟） =====
+[12:12:59]   [校验] [f2000] no best_*.npy, skip
+[12:12:59]   [校验] [t1722] obj=135613 nbad=0 viol=0 exit=0
+[12:12:59]   [校验] [pb-gfrd-pnc] no best_*.npy, skip
+[12:12:59]   [校验] [ex1010-pi] obj=243 nbad=0 viol=0 exit=0
+[12:12:59]   [校验] [d20200] obj=12376 nbad=0 viol=0 exit=0
+[12:12:59]   [校验] [ramos3] obj=261 nbad=0 viol=0 exit=0
+[12:12:59]   [校验] report: D:\玻色\tests\miplib_run4\verification_report.md
+[12:12:59]   独立校验报告: D:\玻色\tests\miplib_run4\verification_report.md

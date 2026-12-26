@@ -1,0 +1,29 @@
+# ── 数据与二进制（不入版本库）──────────────────────────
+*.mps
+*.gz
+*.npy
+*.npz
+*.zip
+*.exe
+*.dat
+*.sln
+*.sol
+*.solu
+*.sample
+*.pdf
+*.doc
+*.docx
+*.jpg
+*.png
+*.ipynb
+
+# ── 法务（私密，绝不入库）──────────────────────────────
+docs/contracts/
+
+# ── DSH 运行态（每台机器各自生成）─────────────────────
+.dsh-memory-scope/
+.dsh-memory-scope.json
+
+# ── 运行日志 / 输出（可重生成）────────────────────────
+*.log
+*.out

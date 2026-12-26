@@ -1,0 +1,191 @@
+[09:27:42] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=60s/实例, instances=['mod010']） =====
+[09:27:42] ── mod010: 解析 mod010.mps
+[09:27:42]   n=2655 (raw 2655) m=146 nnz=11203 parse=0.0s obj_const=0 minimize=True cmax=266
+[09:27:42]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:27:42]   官方解校验: 报出obj=6548.0 复算obj=6548 违反行数=0/146 总违约=5.55e-16
+[09:27:44]   CBC基线(20s): status=OptimizationStatus.OPTIMAL obj=6548.0 解=有
+[09:27:44]   mod010 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:28:09]   mod010 周期4 lam=1.66e+04 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=25s
+[09:28:33]   mod010 周期8 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=49s
+[09:28:44]   [done] mod010: 可行解 obj=6548 best_known=6548.0 gap=0.000% flips=0.0M wall=60s
+[09:28:44] ===== 全部完成，结果写入 D:\玻色\tests\miplib_easy\results.md =====
+[09:28:44]   {"name": "mod010", "n": 2655, "m": 146, "nnz": 11203, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": 6548.0, "sol_obj": 6548.0, "obj": 6548.0, "best_known": 6548.0, "gap_pct": 0.0, "flips": 0, "wall_s": 60, "repair_ok": true}
+[09:29:02] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=300s/实例, instances=['mod010', 'cap6000', 'qap10', 'neos-1516309', 'ab71-20-100']） =====
+[09:29:02] ── mod010: 解析 mod010.mps
+[09:29:03]   n=2655 (raw 2655) m=146 nnz=11203 parse=0.0s obj_const=0 minimize=True cmax=266
+[09:29:03]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:29:03]   官方解校验: 报出obj=6548.0 复算obj=6548 违反行数=0/146 总违约=5.55e-16
+[09:29:05]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=6548.0 解=有
+[09:29:05]   mod010 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:29:37]   mod010 周期4 lam=1.66e+04 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=32s
+[09:30:00]   mod010 周期8 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=55s
+[09:30:23]   mod010 周期12 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=78s
+[09:30:46]   mod010 周期16 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=101s
+[09:31:09]   mod010 周期20 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=125s
+[09:31:32]   mod010 周期24 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=147s
+[09:31:55]   mod010 周期28 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=170s
+[09:32:18]   mod010 周期32 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=194s
+[09:32:42]   mod010 周期36 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=217s
+[09:33:05]   mod010 周期40 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=240s
+[09:33:28]   mod010 周期44 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=263s
+[09:33:51]   mod010 周期48 lam=2.66e+03 viol=5.55e-16 best_feas=6548.0 翻转=0.0M elapsed=286s
+[09:34:05]   [done] mod010: 可行解 obj=6548 best_known=6548.0 gap=0.000% flips=0.0M wall=300s
+[09:34:05] ── cap6000: 解析 cap6000.mps
+[09:34:05]   n=6000 (raw 6000) m=2176 nnz=48243 parse=0.1s obj_const=0 minimize=True cmax=9.111e+04
+[09:34:05]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:34:05]   官方解校验: 报出obj=-2451377.0 复算obj=-2.45138e+06 违反行数=0/2176 总违约=0
+[09:34:07]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=-2451265.0 解=有
+[09:34:07]   cap6000 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:34:21]   cap6000 周期1 补修复成功 obj=-2.29055e+06
+[09:34:21]   cap6000 周期1 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.0M elapsed=14s
+[09:34:31]   cap6000 周期2 补修复成功 obj=-2.26729e+06
+[09:34:31]   cap6000 周期2 lam=9.11e+07 viol=0.00969 best_feas=-2451265.0 翻转=0.0M elapsed=24s
+[09:34:43]   cap6000 周期3 补修复成功 obj=-2.29939e+06
+[09:34:43]   cap6000 周期3 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.1M elapsed=36s
+[09:34:54]   cap6000 周期4 补修复成功 obj=-2.30729e+06
+[09:34:54]   cap6000 周期4 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.1M elapsed=47s
+[09:35:06]   cap6000 周期5 补修复成功 obj=-2.26157e+06
+[09:35:06]   cap6000 周期5 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.1M elapsed=59s
+[09:35:18]   cap6000 周期6 补修复成功 obj=-2.3033e+06
+[09:35:18]   cap6000 周期6 lam=9.11e+07 viol=0.0118 best_feas=-2451265.0 翻转=0.1M elapsed=71s
+[09:35:26]   cap6000 周期7 补修复成功 obj=-2.28639e+06
+[09:35:26]   cap6000 周期7 lam=9.11e+07 viol=0.0101 best_feas=-2451265.0 翻转=0.1M elapsed=79s
+[09:35:33]   cap6000 周期8 补修复成功 obj=-2.29215e+06
+[09:35:33]   cap6000 周期8 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.2M elapsed=86s
+[09:35:39]   cap6000 周期9 补修复成功 obj=-2.29867e+06
+[09:35:39]   cap6000 周期9 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.2M elapsed=93s
+[09:35:46]   cap6000 周期10 补修复成功 obj=-2.27558e+06
+[09:35:46]   cap6000 周期10 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.2M elapsed=99s
+[09:35:52]   cap6000 周期11 补修复成功 obj=-2.29262e+06
+[09:35:52]   cap6000 周期11 lam=9.11e+07 viol=0.011 best_feas=-2451265.0 翻转=0.2M elapsed=106s
+[09:35:59]   cap6000 周期12 补修复成功 obj=-2.26118e+06
+[09:35:59]   cap6000 周期12 lam=9.11e+07 viol=0.0103 best_feas=-2451265.0 翻转=0.2M elapsed=112s
+[09:36:05]   cap6000 周期13 补修复成功 obj=-2.28415e+06
+[09:36:05]   cap6000 周期13 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.3M elapsed=119s
+[09:36:12]   cap6000 周期14 补修复成功 obj=-2.30686e+06
+[09:36:12]   cap6000 周期14 lam=9.11e+07 viol=0.0103 best_feas=-2451265.0 翻转=0.3M elapsed=125s
+[09:36:18]   cap6000 周期15 补修复成功 obj=-2.3011e+06
+[09:36:18]   cap6000 周期15 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.3M elapsed=132s
+[09:36:25]   cap6000 周期16 补修复成功 obj=-2.29382e+06
+[09:36:25]   cap6000 周期16 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.3M elapsed=138s
+[09:36:31]   cap6000 周期17 补修复成功 obj=-2.30926e+06
+[09:36:31]   cap6000 周期17 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.4M elapsed=144s
+[09:36:38]   cap6000 周期18 补修复成功 obj=-2.28106e+06
+[09:36:38]   cap6000 周期18 lam=9.11e+07 viol=0.0112 best_feas=-2451265.0 翻转=0.4M elapsed=151s
+[09:36:44]   cap6000 周期19 补修复成功 obj=-2.27495e+06
+[09:36:44]   cap6000 周期19 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.4M elapsed=157s
+[09:36:51]   cap6000 周期20 补修复成功 obj=-2.29723e+06
+[09:36:51]   cap6000 周期20 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.4M elapsed=164s
+[09:36:57]   cap6000 周期21 补修复成功 obj=-2.28699e+06
+[09:36:57]   cap6000 周期21 lam=9.11e+07 viol=0.0097 best_feas=-2451265.0 翻转=0.4M elapsed=170s
+[09:37:04]   cap6000 周期22 补修复成功 obj=-2.28221e+06
+[09:37:04]   cap6000 周期22 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.5M elapsed=177s
+[09:37:10]   cap6000 周期23 补修复成功 obj=-2.27876e+06
+[09:37:10]   cap6000 周期23 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.5M elapsed=183s
+[09:37:17]   cap6000 周期24 补修复成功 obj=-2.31024e+06
+[09:37:17]   cap6000 周期24 lam=9.11e+07 viol=0.0108 best_feas=-2451265.0 翻转=0.5M elapsed=190s
+[09:37:23]   cap6000 周期25 补修复成功 obj=-2.3066e+06
+[09:37:23]   cap6000 周期25 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.5M elapsed=196s
+[09:37:30]   cap6000 周期26 补修复成功 obj=-2.27482e+06
+[09:37:30]   cap6000 周期26 lam=9.11e+07 viol=0.0113 best_feas=-2451265.0 翻转=0.5M elapsed=203s
+[09:37:36]   cap6000 周期27 补修复成功 obj=-2.28289e+06
+[09:37:36]   cap6000 周期27 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.6M elapsed=209s
+[09:37:43]   cap6000 周期28 补修复成功 obj=-2.27485e+06
+[09:37:43]   cap6000 周期28 lam=9.11e+07 viol=0.0107 best_feas=-2451265.0 翻转=0.6M elapsed=216s
+[09:37:49]   cap6000 周期29 补修复成功 obj=-2.29651e+06
+[09:37:49]   cap6000 周期29 lam=9.11e+07 viol=0.012 best_feas=-2451265.0 翻转=0.6M elapsed=222s
+[09:37:56]   cap6000 周期30 补修复成功 obj=-2.2953e+06
+[09:37:56]   cap6000 周期30 lam=9.11e+07 viol=0.0111 best_feas=-2451265.0 翻转=0.6M elapsed=229s
+[09:38:02]   cap6000 周期31 补修复成功 obj=-2.31252e+06
+[09:38:02]   cap6000 周期31 lam=9.11e+07 viol=0.0109 best_feas=-2451265.0 翻转=0.6M elapsed=235s
+[09:38:09] ===== 并行实验启动 jobs=2 cbc=20s sa_budget=60s/副本 instances=['mod010', 'qap10'] =====
+[09:38:09] 任务池：CBC 2 个 + SA 2 个（每实例 1 副本）
+[09:38:12]   cap6000 周期32 补修复成功 obj=-2.31094e+06
+[09:38:12]   cap6000 周期32 lam=9.11e+07 viol=0.0106 best_feas=-2451265.0 翻转=0.7M elapsed=245s
+[09:38:12]   [CBC] mod010: status=OptimizationStatus.OPTIMAL obj=6548.0 解=有 wall=2s
+[09:38:22]   cap6000 周期33 补修复成功 obj=-2.2675e+06
+[09:38:22]   cap6000 周期33 lam=9.11e+07 viol=0.0104 best_feas=-2451265.0 翻转=0.7M elapsed=255s
+[09:38:31]   cap6000 周期34 补修复成功 obj=-2.29597e+06
+[09:38:31]   cap6000 周期34 lam=9.11e+07 viol=0.0121 best_feas=-2451265.0 翻转=0.7M elapsed=265s
+[09:38:34]   [CBC] qap10: status=OptimizationStatus.FEASIBLE obj=432.0 解=有 wall=24s
+[09:38:42]   cap6000 周期35 补修复成功 obj=-2.30459e+06
+[09:38:42]   cap6000 周期35 lam=9.11e+07 viol=0.0114 best_feas=-2451265.0 翻转=0.7M elapsed=275s
+[09:38:51]   cap6000 周期36 补修复成功 obj=-2.28806e+06
+[09:38:51]   cap6000 周期36 lam=9.11e+07 viol=0.0116 best_feas=-2451265.0 翻转=0.7M elapsed=285s
+[09:39:01]   cap6000 周期37 补修复成功 obj=-2.28933e+06
+[09:39:01]   cap6000 周期37 lam=9.11e+07 viol=0.0105 best_feas=-2451265.0 翻转=0.8M elapsed=294s
+[09:39:07]   cap6000 周期38 lam=9.11e+08 viol=0.0109 best_feas=-2451265.0 翻转=0.8M elapsed=300s
+[09:39:07]   [done] cap6000: 可行解 obj=-2.45126e+06 best_known=-2451377.0 gap=0.005% flips=0.8M wall=300s
+[09:39:07] ── qap10: 解析 qap10.mps
+[09:39:07]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.1s obj_const=0 minimize=True cmax=100
+[09:39:07]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:39:07]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[09:39:12]   [SA ] mod010 副本0 (20260912): 可行 val=6548.0 flips=0.0M wall=60s
+[09:39:34]   [SA ] qap10 副本0 (20261912): 可行 val=432.0 flips=0.0M wall=60s
+[09:39:34]   [汇总] mod010: SA最优=6548 官方=6548.0 gap=0.0% 独立校验: 违反行数=0 总违约=5.55e-16
+[09:39:35]   [汇总] qap10: SA最优=432 官方=339.9999999983871 gap=27.059% 独立校验: 违反行数=0 总违约=0
+[09:39:35] ===== 完成，结果写入 results_parallel.md（总耗时 1.4 分钟） =====
+[09:40:12] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=90s/实例, instances=['qap10']） =====
+[09:40:12] ── qap10: 解析 qap10.mps
+[09:40:12]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.1s obj_const=0 minimize=True cmax=100
+[09:40:12]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:40:12]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[09:40:15]   CBC基线(60s): status=OptimizationStatus.FEASIBLE obj=432.0 解=有
+[09:40:15]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:40:43]   CBC基线(20s): status=OptimizationStatus.FEASIBLE obj=432.0 解=有
+[09:40:43]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:40:47]   qap10 周期4 lam=6.25e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=32s
+[09:41:14]   qap10 周期4 lam=6.25e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=30s
+[09:41:17]   qap10 周期8 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=62s
+[09:41:44]   qap10 周期8 lam=1e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=60s
+[09:41:47]   qap10 周期12 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=92s
+[09:42:13]   qap10 周期12 lam=1e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=90s
+[09:42:13]   [done] qap10: 可行解 obj=340 best_known=339.9999999983871 gap=0.000% flips=0.0M wall=90s
+[09:42:13] ===== 全部完成，结果写入 D:\玻色\tests\miplib_easy\results.md =====
+[09:42:13]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 432.0, "sol_obj": 339.9999999983871, "obj": 340.0, "best_known": 339.9999999983871, "gap_pct": 4.743750490482994e-10, "flips": 0, "wall_s": 90, "repair_ok": true}
+[09:42:17]   qap10 周期16 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=123s
+[09:42:20] ===== MIPLIB hard × 一元松弛编码 SA 测试启动 （budget=90s/实例, instances=['qap10']） =====
+[09:42:20] ── qap10: 解析 qap10.mps
+[09:42:20]   n=4150 (raw 4150) m=1820 nnz=18200 parse=0.1s obj_const=0 minimize=True cmax=100
+[09:42:20]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:42:20]   官方解校验: 报出obj=339.9999999983871 复算obj=340 违反行数=0/1820 总违约=0
+[09:42:49]   qap10 周期20 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=154s
+[09:42:49]   CBC基线(20s): status=OptimizationStatus.FEASIBLE obj=432.0 解=有
+[09:42:49]   qap10 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:43:18]   qap10 周期24 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=184s
+[09:43:33]   qap10 周期4 lam=6.25e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=44s
+[09:43:47]   qap10 周期28 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=212s
+[09:44:16]   qap10 周期32 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=241s
+[09:44:17]   qap10 周期8 lam=1e+03 viol=0 best_feas=340.0 翻转=0.0M elapsed=87s
+[09:44:19]   [done] qap10: 可行解 obj=340 best_known=339.9999999983871 gap=0.000% flips=0.0M wall=90s
+[09:44:19] ===== 全部完成，结果写入 D:\玻色\tests\miplib_easy\results.md =====
+[09:44:19]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 432.0, "sol_obj": 339.9999999983871, "obj": 340.0, "best_known": 339.9999999983871, "gap_pct": 4.743750490482994e-10, "flips": 0, "wall_s": 90, "repair_ok": true}
+[09:44:49]   qap10 周期36 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=274s
+[09:45:15]   qap10 周期40 lam=1e+03 viol=0 best_feas=432.0 翻转=0.0M elapsed=300s
+[09:45:15]   [done] qap10: 可行解 obj=432 best_known=339.9999999983871 gap=27.059% flips=0.0M wall=300s
+[09:45:15] ── neos-1516309: 解析 neos-1516309.mps
+[09:45:15]   n=4500 (raw 4500) m=489 nnz=30400 parse=0.1s obj_const=0 minimize=True cmax=3700
+[09:45:15]   LP松弛: FAIL 取整初值=无 耗时=0.0s
+[09:45:15]   官方解校验: 报出obj=35954.0 复算obj=35954 违反行数=0/489 总违约=0
+[09:45:17]   CBC基线(60s): status=OptimizationStatus.OPTIMAL obj=35954.0 解=有
+[09:45:17]   neos-1516309 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:45:47]   neos-1516309 周期4 lam=2.31e+05 viol=0 best_feas=35954.0 翻转=0.0M elapsed=30s
+[09:47:53]   neos-1516309 周期6 lam=1.16e+05 viol=0.133 best_feas=35954.0 翻转=0.0M elapsed=156s
+[09:49:50]   neos-1516309 周期7 lam=1.16e+05 viol=1.27 best_feas=35954.0 翻转=0.0M elapsed=273s
+[09:50:17]   neos-1516309 周期8 lam=1.16e+05 viol=0.267 best_feas=35954.0 翻转=0.0M elapsed=300s
+[09:50:17]   [done] neos-1516309: 可行解 obj=35954 best_known=35954.0 gap=0.000% flips=0.0M wall=300s
+[09:50:17] ── ab71-20-100: 解析 ab71-20-100.mps
+[09:50:18]   n=6689 (raw 6689) m=6380 nnz=41961 parse=0.4s obj_const=0 minimize=True cmax=4.154e+09
+[09:50:18]   LP松弛: obj=0 取整初值=有 耗时=0.1s
+[09:50:18]   官方解校验: 报出obj=-10420305975.0 复算obj=-1.04203e+10 违反行数=0/6380 总违约=0
+[09:51:20]   CBC基线(60s): status=OptimizationStatus.FEASIBLE obj=-9897609181.0 解=有
+[09:51:20]   ab71-20-100 WalkSAT修复: 可行=True 最好viol=0 耗时=0.0s
+[09:52:45]   ab71-20-100 周期4 lam=2.6e+11 viol=0 best_feas=-9897609181.0 翻转=0.0M elapsed=85s
+[09:55:00]   ab71-20-100 周期8 lam=4.15e+10 viol=0 best_feas=-9968341181.0 翻转=0.0M elapsed=220s
+[09:56:20]   [done] ab71-20-100: 可行解 obj=-9.97554e+09 best_known=-10420305975.0 gap=4.268% flips=0.0M wall=300s
+[09:56:20] ===== 全部完成，结果写入 D:\玻色\tests\miplib_easy\results.md =====
+[09:56:20]   {"name": "mod010", "n": 2655, "m": 146, "nnz": 11203, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": 6548.0, "sol_obj": 6548.0, "obj": 6548.0, "best_known": 6548.0, "gap_pct": 0.0, "flips": 0, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "cap6000", "n": 6000, "m": 2176, "nnz": 48243, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": -2451265.0, "sol_obj": -2451377.0, "obj": -2451265.0, "best_known": -2451377.0, "gap_pct": 0.0045688606852393576, "flips": 789368, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "qap10", "n": 4150, "m": 1820, "nnz": 18200, "lp": null, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": 432.0, "sol_obj": 339.9999999983871, "obj": 432.0, "best_known": 339.9999999983871, "gap_pct": 27.058823530014497, "flips": 0, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "neos-1516309", "n": 4500, "m": 489, "nnz": 30400, "lp": null, "cbc_status": "OptimizationStatus.OPTIMAL", "cbc_obj": 35954.0, "sol_obj": 35954.0, "obj": 35954.0, "best_known": 35954.0, "gap_pct": 0.0, "flips": 2661, "wall_s": 300, "repair_ok": true}
+[09:56:20]   {"name": "ab71-20-100", "n": 6689, "m": 6380, "nnz": 41961, "lp": 0.0, "cbc_status": "OptimizationStatus.FEASIBLE", "cbc_obj": -9897609181.0, "sol_obj": -10420305975.0, "obj": -9975541214.0, "best_known": -10420305975.0, "gap_pct": 4.268250491560062, "flips": 20319, "wall_s": 300, "repair_ok": true}
