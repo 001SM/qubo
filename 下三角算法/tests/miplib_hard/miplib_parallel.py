@@ -178,8 +178,11 @@ def main():
                 cur = best[r["name"]]
                 if cur is None or r["val"] < cur["val"]:
                     best[r["name"]] = r
-                    np.save(os.path.join(core.DIR, "best_%s.npy" % r["name"]),
-                            r["x"])
+                    # 原子写：子进程可能正在 np.load 同一文件，先写临时再 replace，避免读坏
+                    bp = os.path.join(core.DIR, "best_%s.npy" % r["name"])
+                    tmp = bp + ".tmp%d" % os.getpid()
+                    np.save(tmp, r["x"])
+                    os.replace(tmp, bp)
         with open(os.path.join(core.DIR, "progress.json"), "w",
                   encoding="utf-8") as f:
             json.dump({
@@ -228,7 +231,7 @@ def main():
         gap = None if bk in (None, 0) else (val - bk) / abs(bk) * 100
         beat = (bk is not None) and (val < bk - 1e-9) and bk_tag == "=best="
         # 准确性判定：对 =opt= 实例，是否命中已知最优（相对误差 < 1e-6）
-        hit = (bk not in (None, 0)) and bk_tag == "=opt=" \
+        hit = (bk is not None) and bk_tag == "=opt=" \
             and abs(val - bk) <= 1e-6 * max(1.0, abs(bk))
         rows.append(dict(name=n, n=inst.n, m=inst.m, nnz=inst.nnz,
                          lp=b.get("lp"), cbc=cbc_info.get(n, {}).get("obj"),
