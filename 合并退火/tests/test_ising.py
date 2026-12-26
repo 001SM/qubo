@@ -4,7 +4,7 @@ sys.path.insert(0, r"D:\玻色\合并退火")
 from qaoa_iterative_v3 import *
 import time, numpy as np
 
-DATA_DIR = r"D:\玻色\合并退火"
+DATA_DIR = r"D:\玻色\合并退火\data"
 
 # ── 测试1: 60变量 Ising 子问题 (~1700参数) ──
 print("=" * 60)

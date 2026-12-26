@@ -36,8 +36,8 @@ def count_monomials(w, K, cap=5_000_000):
 
 def side_counts(name, d):
     inst = core.Instance(name, os.path.join(d, name + ".mps"))
-    order = np.lexsort((inst.ci, inst.ri))
-    ri_, ci_, av_ = inst.ri[order], inst.ci[order], inst.av_orig[order]
+    ri_, ci_ = inst.ri_r, inst.ci_r
+    av_ = inst.av_r * inst.scale[inst.ri_r]
     sc = inst.scale
     lb_, ub_ = inst.lb * sc, inst.ub * sc
     rs = np.searchsorted(ri_, np.arange(inst.m))

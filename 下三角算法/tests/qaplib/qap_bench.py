@@ -151,7 +151,7 @@ def main():
         n_task = len(ORDER) * len(MODES) * len(SOLVERS) * len(SOLVER_SEEDS)
         print("已完成 %d/%d 任务（%s）" % (len(done), n_task, ROWS_F))
         if os.path.exists(LOG_F):
-            os.system("tail -5 " + LOG_F.replace("\\", "/"))
+            print("\n".join(open(LOG_F, encoding="utf-8").read().splitlines()[-5:]))
         return
     budget = 5.0 if a.smoke else a.budget
     if a.smoke and not a.instances:

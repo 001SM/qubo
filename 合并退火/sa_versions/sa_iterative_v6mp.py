@@ -294,21 +294,23 @@ def sa_iterative_v6mp(
     与 v6 算法完全相同，唯一区别：
       partition_vote_round → partition_vote_round_mp（ProcessPoolExecutor）
     """
-    graph = QuboGraph.from_matrix(linear_orig, quadratic_orig)
     n_total = len(linear_orig)
 
     if boost_alpha > 1e-12:
-        boosted_linear, boosted_quad = boost_importance(
+        use_linear_orig, use_quad_orig = boost_importance(
             linear_orig, quadratic_orig, alpha=boost_alpha
         )
         if verbose:
             scale = np.mean(
-                np.abs(boosted_linear) / (np.abs(linear_orig) + 1e-12)
+                np.abs(use_linear_orig) / (np.abs(linear_orig) + 1e-12)
             )
             print(f"  指数增强: alpha={boost_alpha}, 平均放大={scale:.2f}x")
     else:
-        boosted_linear = linear_orig
-        boosted_quad   = quadratic_orig
+        use_linear_orig = linear_orig
+        use_quad_orig   = quadratic_orig
+
+    # 图必须用增强后的矩阵构建（修复：此前 boost 结果被丢弃、指数增强静默失效）
+    graph = QuboGraph.from_matrix(use_linear_orig, use_quad_orig)
 
     cpu_used = min(n_workers or os.cpu_count() or 4, n_repeats)
 

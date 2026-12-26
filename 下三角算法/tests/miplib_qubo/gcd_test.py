@@ -71,8 +71,8 @@ def count_monomials(w, K, cap=CAP):
 
 def row_stats(inst, use_gcd):
     """逐行 canonical_rows + DP 计数，返回统计。"""
-    order = np.lexsort((inst.ci, inst.ri))
-    ri_, ci_, av_ = inst.ri[order], inst.ci[order], inst.av_orig[order]
+    ri_, ci_ = inst.ri_r, inst.ci_r
+    av_ = inst.av_r * inst.scale[inst.ri_r]
     sc = inst.scale
     lb_, ub_ = inst.lb * sc, inst.ub * sc
     rs = np.searchsorted(ri_, np.arange(inst.m))

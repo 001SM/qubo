@@ -78,8 +78,10 @@ def build_hybrid_hubo(inst, mode="strict", slack="binary", lam_scale=1.0,
 
     use_raw = hasattr(inst, "av_orig")
     if use_raw:
-        order = np.lexsort((inst.ci, inst.ri))
-        ri_, ci_, av_ = inst.ri[order], inst.ci[order], inst.av_orig[order]
+        # 修复：av_orig 是 MPS 文件序、与排序后的 ri/ci 不对齐；
+        # 用 av_r（行序、已归一化）乘回行尺度，得到与行序对齐的原始系数。
+        ri_, ci_ = inst.ri_r, inst.ci_r
+        av_ = inst.av_r * inst.scale[inst.ri_r]
         sc_all = inst.scale
         lb_, ub_ = inst.lb * sc_all, inst.ub * sc_all
     else:

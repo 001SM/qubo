@@ -1247,9 +1247,10 @@ def main():
         wall = time.time() - t0
         bk = sol_obj if sol_obj is not None else BEST_KNOWN.get(name)
         if res["feasible"]:
-            val = res["obj"] + inst.obj_const
+            val = float(res["obj"])
             if not inst.minimize:
                 val = -val
+            val = val + inst.obj_const
             gap = (val - bk) / max(1e-9, abs(bk)) * 100 if bk is not None else None
             log(f"  [done] {name}: 可行解 obj={val:.6g} best_known={bk} "
                 f"gap={gap:.3f}% flips={res['flips']/1e6:.1f}M wall={wall:.0f}s")

@@ -316,7 +316,6 @@ def sa_iterative_v6(
     外层迭代框架与 V4 相同（boost、阈值、死锁、消元）。
     内层投票改为 partition_vote_round。
     """
-    graph = QuboGraph.from_matrix(linear_orig, quadratic_orig)
     n_total = len(linear_orig)
 
     # ── 指数增强（与V4相同，对原始矩阵做一次，后续子图复用增强后的线性/二次项）──
@@ -334,6 +333,9 @@ def sa_iterative_v6(
     else:
         use_linear_orig = linear_orig
         use_quad_orig   = quadratic_orig
+
+    # 图必须用增强后的矩阵构建（修复：此前 boost 结果被丢弃、指数增强静默失效）
+    graph = QuboGraph.from_matrix(use_linear_orig, use_quad_orig)
 
     constant_term  = 0.0
     all_fixed      : Dict[int, int] = {}

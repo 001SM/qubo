@@ -644,8 +644,6 @@ def iterative_elimination(
                 avg = np.mean(vote_map[vid])
                 val = 1 if avg >= 0.5 else 0
                 newly_fixed.append((vid, val))
-                current_graph.nodes[vid].fix(val)
-            break
 
         # ── 固定 + 消元 ──
         for vid, val in newly_fixed:
@@ -890,8 +888,8 @@ def load_from_npz(npz_dir: str) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.
     if constraints and objectives:
         A = constraints[0]
         Q = objectives[0]
-        linear = Q.diagonal()
-        return linear.toarray().flatten(), Q.toarray(), A.toarray(), np.array([])
+        linear = np.asarray(Q.diagonal()).ravel()
+        return linear, Q.toarray(), A.toarray(), np.array([])
 
     return None, None, None, None
 

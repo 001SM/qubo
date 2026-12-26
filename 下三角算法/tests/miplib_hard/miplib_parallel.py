@@ -92,9 +92,10 @@ def task_sa(payload):
                         x_warm=x_cbc, x_known=x_known)
     val = None
     if res["feasible"]:
-        val = res["obj"] + inst.obj_const
+        val = float(res["obj"])
         if not inst.minimize:
             val = -val
+        val = val + inst.obj_const
     return dict(kind="sa", name=name, rep=rep, seed=seed, round=rnd,
                 feasible=res["feasible"], val=val, flips=res["flips"],
                 repair_ok=res["repair_ok"], wall=round(time.time() - t0),
@@ -109,9 +110,10 @@ def verify(core, name, x, obj_const, minimize):
     lhs = inst.lhs_init(x)
     v = inst.viol(lhs)
     nbad = int((v > inst.tol).sum())
-    val = float(inst.c @ x) + obj_const
+    val = float(inst.c @ x)
     if not minimize:
         val = -val
+    val = val + obj_const
     return nbad, float(v.sum()), val
 
 

@@ -85,7 +85,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
                consensus_threshold=CONSENSUS_THRESHOLD_BASE,
                confidence_offset=CONFIDENCE_OFFSET, seed=42, verbose=True,
                log=print, x0=None, warm_frac=0.75, warm_flip=0.0,
-               warm_T_scale=0.05):
+               const=0.0, warm_T_scale=0.05):
     """
     x0         : 热启动 0/1 向量（长度 = len(h)），来自 LP 取整 / CBC / 已知解。
                  给定后，每轮约 warm_frac 比例的 SA 以 x0 为初值做**低温局部精修**
@@ -114,7 +114,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
             last_votes = locals().get("last_vote_val", {})
             for vid in remaining:
                 node = graph.nodes[vid]
-                val = int(last_votes.get(vid, 0))
+                val = int(last_votes.get(id_map.get(vid, vid), 0))
                 node.fix(val)
                 const_term += graph.eliminate_fixed(node)
                 all_fixed[id_map.get(vid, vid)] = val
@@ -137,7 +137,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
         votes = {v: [] for v in ids}
         n_warm = 0
         if x0 is not None:                     # 超时兜底也优先于热启动值
-            last_vote_val = {v: int(x0[id_map.get(v, v)]) for v in ids}
+            last_vote_val = {id_map.get(v, v): int(x0[id_map.get(v, v)]) for v in ids}
             n_warm = max(1, int(round(rounds * warm_frac)))
         for r in range(rounds):
             if time.time() - t0 > budget_s:      # 轮内也要检查预算
@@ -166,7 +166,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
             for i, v in enumerate(ids):
                 votes[v].append(int(bits[i]))
 
-        last_vote_val = {v: (1 if np.mean(vs) >= 0.5 else 0)
+        last_vote_val = {id_map.get(v, v): (1 if np.mean(vs) >= 0.5 else 0)
                          for v, vs in votes.items() if vs}
         stats = {}
         for v, vs in votes.items():
@@ -178,7 +178,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
         confs = np.array([s[0] for s in stats.values()])
         med = float(np.median(confs))
         thr = consensus_threshold if med >= consensus_threshold else \
-            max(consensus_threshold, med + confidence_offset)
+            min(1.0, max(consensus_threshold, med + confidence_offset))
         newly = [(v, s[1]) for v, s in stats.items() if s[0] >= thr]
         if not newly:                      # 死锁：全部按投票固定
             newly = [(v, s[1]) for v, s in stats.items()]
@@ -196,7 +196,7 @@ def solve_qubo(h, Q, budget_s=300, vote_scale=3.0, min_rounds=15,
             id_map = {nv: id_map.get(ov, ov) for ov, nv in old2new.items()}
             graph = new_graph
     bits = np.array([all_fixed.get(i, 0) for i in range(n_total)], dtype=np.int8)
-    energy = float(bits @ (Q @ bits) + h @ bits)
+    energy = float(bits @ (Q @ bits) + h @ bits) + const
     return bits, energy, const_term, rnd, time.time() - t0
 
 
@@ -242,21 +242,22 @@ def main():
         bits, energy, const_term, rnd, wall = solve_qubo(
             q["h"], q["Q"], budget_s=a.budget, seed=a.seed,
             max_rounds=a.max_rounds, steps_cap=a.steps_cap,
-            boost_alpha=a.boost, log=plog)
+            boost_alpha=a.boost, const=q["const"], log=plog)
         # ── 还原原始变量并**独立校验** ──
         x_orig = bits[:q["n_orig"]]
         lhs = inst.lhs_init(x_orig)
         vv = inst.viol(lhs)
         nbad = int((vv > inst.tol).sum())
-        obj_val = float(inst.c @ x_orig) + inst.obj_const
+        obj_val = float(inst.c @ x_orig)
         if not inst.minimize:
             obj_val = -obj_val
+        obj_val = obj_val + inst.obj_const
         ref = solu.get(name)
         gap = None
         if ref and ref[1]:
             gap = (obj_val - ref[1]) / abs(ref[1]) * 100
         feas = "严格可行" if nbad == 0 else f"不可行（违反 {nbad}/{inst.m} 行）"
-        plog(f"  SA 能量 {energy:.6g}（+常数 {const_term:.6g}）轮数 {rnd} "
+        plog(f"  SA 能量 {energy:.6g}（含常数；消元常数 {const_term:.6g}）轮数 {rnd} "
               f"耗时 {wall:.0f}s")
         plog(f"  原始空间目标 = {obj_val:.8g}  纸面 {ref[1] if ref else '-'}"
               f"({ref[0] if ref else '-'})  gap "

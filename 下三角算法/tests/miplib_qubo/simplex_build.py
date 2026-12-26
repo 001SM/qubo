@@ -295,8 +295,10 @@ def build_simplex_qubo(inst, mode="strict", lam_scale=1.0, cap_terms=2_000_000,
     lam_quad = lam_scale * 4.0 * cmax
 
     if use_raw and hasattr(inst, "av_orig"):
-        order = np.lexsort((inst.ci, inst.ri))
-        ri_, ci_, av_ = inst.ri[order], inst.ci[order], inst.av_orig[order]
+        # 修复：av_orig 是 MPS 文件序、与排序后的 ri/ci 不对齐；
+        # 用 av_r（行序、已归一化）乘回行尺度，得到与行序对齐的原始系数。
+        ri_, ci_ = inst.ri_r, inst.ci_r
+        av_ = inst.av_r * inst.scale[inst.ri_r]
         sc = inst.scale
         lb_, ub_ = inst.lb * sc, inst.ub * sc      # 还原原始右端
     else:

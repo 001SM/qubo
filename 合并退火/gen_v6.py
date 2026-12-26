@@ -509,6 +509,7 @@ if __name__ == "__main__":
 '''
 
 if __name__ == "__main__":
-    with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6.py', 'w', encoding='utf-8') as f:
+    print("警告: 本生成器内嵌代码已过时（SUB_SA_RUNS=3 等），只输出到 *_generated.py，不覆盖现役 sa_iterative_v6.py")
+    with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6_generated.py', 'w', encoding='utf-8') as f:
         f.write(code)
-    print('V6 写入完成')
+    print('V6 已写入 sa_iterative_v6_generated.py')

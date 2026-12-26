@@ -44,9 +44,8 @@ def main():
             continue
         inst = core.Instance(name, p)
         ri, ci = inst.ri, inst.ci
-        av_o = inst.av_orig
-        order = np.lexsort((ci, ri))
-        ri_o, ci_o, av_o = ri[order], ci[order], av_o[order]
+        ri_o, ci_o = inst.ri_r, inst.ci_r
+        av_o = inst.av_r * inst.scale[inst.ri_r]
         rs = np.searchsorted(ri_o, np.arange(inst.m))
         re_ = np.searchsorted(ri_o, np.arange(inst.m), side="right")
 

@@ -230,7 +230,6 @@ def sa_iterative_v5(
                     break
 
         n_fixed_this = len(newly_fixed)
-        still_unfixed = [vid for vid in vote_stats if (vid, stats["val"]) not in newly_fixed]
 
         if verbose:
             high_conf = sum(1 for s in vote_stats.values() if s["conf"] >= conf_thresh)
@@ -243,32 +242,31 @@ def sa_iterative_v5(
             if verbose:
                 print(f"  [死锁] 连续{consecutive_zero}轮未固定变量")
 
-            if consecutive_zero >= 2:
-                # 策略1: 对哈密顿量做指数变换（增强boost_alpha）
-                boost_alpha_cur *= BOOST_SCALE_ON_DEADLOCK
-                boost_applied = True
-                if verbose:
-                    print(f"  [哈密顿变换] boost_alpha -> {boost_alpha_cur:.2f}")
-
-                # 重新跑本轮（不增加round_num，重新执行）
-                # 通过continue重新进入循环（需要把round_num减回去）
-                round_num -= 1  # 抵消开头的 +1
-                continue  # 重新跑本轮
-
-            # 策略2: 如果boost后还是0固定（会在下一轮boost后重试），
-            # 如果boost_alpha已经很大还是不行，降低置信度门槛
-            if boost_alpha_cur > boost_alpha * 16:  # 已经boost了4次（2^4=16）
+            # 策略2（先判）: boost 已到上限（16x = 4次×2）仍无固定 → 降低门槛重试
+            if boost_alpha_cur >= boost_alpha * 16:
                 old_thresh = conf_thresh
-                conf_thresh = max(MIN_CONFIDENCE_THRESH, conf_thresh * CONFIDENCE_REDUCE_FACTOR)
+                conf_thresh = max(MIN_CONFIDENCE_THRESH,
+                                  conf_thresh * CONFIDENCE_REDUCE_FACTOR)
                 if verbose and conf_thresh != old_thresh:
                     print(f"  [降低门槛] conf_thresh: {old_thresh:.3f} -> {conf_thresh:.3f}")
                 # 重置boost，用降低后的门槛重试
                 boost_alpha_cur = boost_alpha
                 consecutive_zero = 0
-                continue  # 重新跑本轮（round_num已减1）
+                round_num -= 1  # 抵消开头的 +1，重新跑本轮
+                continue
+
+            # 策略1: 连续2轮0固定 → 指数增强重试（封顶16x，防溢出/死循环）
+            if consecutive_zero >= 2:
+                boost_alpha_cur = min(boost_alpha_cur * BOOST_SCALE_ON_DEADLOCK,
+                                      boost_alpha * 16)
+                boost_applied = True
+                if verbose:
+                    print(f"  [哈密顿变换] boost_alpha -> {boost_alpha_cur:.2f}")
+                round_num -= 1  # 抵消开头的 +1
+                continue
 
             # 如果只连续1次0固定，强行固定最可信的1个变量（防止死循环）
-            if consecutive_zero == 1 and sorted_vars:
+            if sorted_vars:
                 vid = sorted_vars[0][0]
                 val = sorted_vars[0][1]["val"]
                 newly_fixed.append((vid, val))

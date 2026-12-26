@@ -146,9 +146,10 @@ def main():
         best_obj, best_x, moves = lns(inst, x0.copy(), a.budget, rng, lamv,
                                       prog=prog, name=name)
         wall = time.time() - t0
-        val = best_obj + inst.obj_const
+        val = float(best_obj)
         if not inst.minimize:
             val = -val
+        val = val + inst.obj_const
         # 独立复算可行性
         lhs = inst.lhs_init(best_x)
         vv = inst.viol(lhs)
