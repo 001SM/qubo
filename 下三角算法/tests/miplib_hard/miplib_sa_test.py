@@ -511,13 +511,14 @@ def load_solu():
     out = {}
     if not os.path.exists(path):
         return out
-    for line in open(path, encoding="utf-8", errors="ignore"):
-        p = line.split()
-        if len(p) >= 3 and p[0] in ("=opt=", "=best="):
-            try:
-                out[p[1]] = (p[0], float(p[2]))
-            except Exception:
-                pass
+    with open(path, encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            p = line.split()
+            if len(p) >= 3 and p[0] in ("=opt=", "=best="):
+                try:
+                    out[p[1]] = (p[0], float(p[2]))
+                except Exception:
+                    pass
     return out
 
 
@@ -527,48 +528,76 @@ def load_known_sol(inst):
     if not os.path.exists(path):
         return None, None
     obj, vals = None, {}
-    for line in open(path, encoding="utf-8", errors="ignore"):
-        s = line.strip()
-        if not s:
-            continue
-        if s.startswith("="):
-            try:
-                obj = float(s.replace("=", " ").split()[1])
-            except Exception:
-                pass
-            continue
-        p = s.split()
-        if len(p) == 2:
-            try:
-                vals[p[0]] = float(p[1])
-            except Exception:
-                pass
+    with open(path, encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            s = line.strip()
+            if not s:
+                continue
+            if s.startswith("="):
+                try:
+                    obj = float(s.replace("=", " ").split()[1])
+                except Exception:
+                    pass
+                continue
+            p = s.split()
+            if len(p) == 2:
+                try:
+                    vals[p[0]] = float(p[1])
+                except Exception:
+                    pass
     x = cbc_sol_to_x(inst, vals)
     return obj, x
 
 
+_CBC_WORKER = r"""
+import json, sys
+name, path, secs, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
+try:
+    import mip
+    m = mip.Model()
+    m.verbose = 0
+    m.read(path)
+    m.max_seconds = secs
+    st = m.optimize(max_seconds=secs)
+    if m.num_solutions:
+        res = {"st": str(st), "obj": float(m.objective_value),
+               "sol": {v.name: float(v.x) for v in m.vars if v.x > 0.5}}
+    else:
+        res = {"st": str(st), "obj": None, "sol": None}
+except Exception as e:
+    res = {"st": "error: %s" % e, "obj": None, "sol": None}
+with open(out, "w", encoding="utf-8") as f:
+    json.dump(res, f)
+"""
+
+
 def cbc_baseline(name, secs):
-    """用 python-mip 自带的 CBC 限时求解，返回 (status, obj, x_raw_dict)"""
+    """用 python-mip 自带的 CBC 限时求解，返回 (status, obj, x_raw_dict)。
+    在独立子进程里跑并加硬超时（secs + 60s 余量）：CBC 原生崩溃/卡死只会杀子进程，
+    不会拖垮主进程（修复 t1722 段错误、sorrell7 预处理超时两类事故）。"""
     path = os.path.join(ASCII_DIR, name + ".mps")
     if not os.path.exists(path):
         path = os.path.join(DIR, name + ".mps")
+    import subprocess
+    import tempfile
+    fd, out = tempfile.mkstemp(suffix=".json", dir=DIR)
+    os.close(fd)
     try:
-        import mip
-        m = mip.Model()
-        m.verbose = 0
-        m.read(path)
-        m.max_seconds = secs
-        st = m.optimize(max_seconds=secs)
-        if m.num_solutions:
-            obj = float(m.objective_value)
-            sol = {}
-            for v in m.vars:
-                if v.x > 0.5:
-                    sol[v.name] = v.x
-            return str(st), obj, sol
-        return str(st), None, None
-    except Exception as e:
-        return "error: %s" % e, None, None
+        r = subprocess.run(
+            [sys.executable, "-c", _CBC_WORKER, name, path, str(secs), out],
+            timeout=float(secs) + 60.0, capture_output=True)
+        if r.returncode != 0 or not os.path.exists(out):
+            return "error: cbc subprocess rc=%d" % r.returncode, None, None
+        with open(out, encoding="utf-8") as f:
+            d = json.load(f)
+        return d.get("st"), d.get("obj"), d.get("sol")
+    except subprocess.TimeoutExpired:
+        return "error: cbc timeout (hard-kill)", None, None
+    finally:
+        try:
+            os.remove(out)
+        except OSError:
+            pass
 
 
 def cbc_sol_to_x(inst, sol):
