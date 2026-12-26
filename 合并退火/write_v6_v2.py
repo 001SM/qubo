@@ -284,7 +284,8 @@ if __name__ == "__main__":
     print(f"energy={e:.4f}, time={time.time()-t0:.2f}s, rounds={len(res.round_records)}")
 '''
 
-with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6.py', 'w', encoding='utf-8') as f:
-    f.write(content)
+if __name__ == "__main__":
+    with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6.py', 'w', encoding='utf-8') as f:
+        f.write(content)
 
-print('V6文件重写完成')
+    print('V6文件重写完成')

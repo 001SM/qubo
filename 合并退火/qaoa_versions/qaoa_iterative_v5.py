@@ -445,8 +445,6 @@ def iterative_elimination_v5(
                 avg = np.mean(vote_map[vid])
                 val = 1 if avg >= 0.5 else 0
                 newly_fixed.append((vid, val))
-                current_graph.nodes[vid].fix(val)
-            break
 
         # ═══════════════════════════════════════════════════════════════
         # 步骤5: 固定 + 消元

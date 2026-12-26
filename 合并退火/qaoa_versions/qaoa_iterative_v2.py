@@ -21,7 +21,7 @@ from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 from scipy.sparse import csr_matrix, load_npz
-from scipy.optimize import differentil_evolution
+from scipy.optimize import differential_evolution
 
 # ── MindSpore / MindQuantum ──────────────────────────────────────────
 import mindspore as ms
@@ -243,7 +243,7 @@ def solve_classical(linear: np.ndarray, quadratic: np.ndarray, maxiter: int = 20
 
     # 差分进化搜索
     bounds = [(0.0, 1.0)] * n
-    result = differentil_evolution(
+    result = differential_evolution(
         energy,
         bounds,
         maxiter=maxiter,
@@ -354,8 +354,6 @@ def iterative_elimination(
                 avg = np.mean(vote_map[vid])
                 val = 1 if avg >= 0.5 else 0
                 newly_fixed.append((vid, val))
-                current_graph.nodes[vid].fix(val)
-            break
 
         # ── 固定 + 消元 ───────────────────────────────────────
         for vid, val in newly_fixed:

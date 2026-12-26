@@ -508,6 +508,7 @@ if __name__ == "__main__":
     print(f"\nenergy={energy:.4f}  time={time.time()-t0:.2f}s  rounds={len(res.round_records)}")
 '''
 
-with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6.py', 'w', encoding='utf-8') as f:
-    f.write(code)
-print('V6 写入完成')
+if __name__ == "__main__":
+    with open(r'D:\玻色\合并退火\sa_versions\sa_iterative_v6.py', 'w', encoding='utf-8') as f:
+        f.write(code)
+    print('V6 写入完成')

@@ -48,6 +48,7 @@ def build_qubo(inst: core.Instance, slack: str = "unary",
     slack_rows = []      # (行号, 编码类型, 系数向量 [(var, coef)], 常数 d, λ)
     nxt = n_orig
     n_slack = 0
+    n_skip = 0
     for r in range(inst.m):
         s, e = row_slice[r], row_end[r]
         if e <= s:
@@ -62,7 +63,7 @@ def build_qubo(inst: core.Instance, slack: str = "unary",
 
         def add_slack(bound, sign):
             """sign=+1: lhs + s = bound (≤行); sign=-1: lhs − s = bound (≥行)"""
-            nonlocal nxt, n_slack
+            nonlocal nxt, n_slack, n_skip
             coefs = [(int(c), float(v)) for c, v in zip(cols, vals)]
             if sign > 0:
                 S = bound - float(np.minimum(vals, 0).sum())
@@ -70,7 +71,9 @@ def build_qubo(inst: core.Instance, slack: str = "unary",
                 S = float(np.maximum(vals, 0).sum()) - bound
             S = int(np.floor(S + 1e-9))
             if S < 0:
-                return None                      # 该行本身不可行
+                n_skip += 1
+                print(f"[qubo_build] 警告: 行松弛量 S={S:.3f}<0，该侧不可行，已跳过")
+                return None
             if slack == "unary":
                 weights = [1] * S
             else:
@@ -132,7 +135,7 @@ def build_qubo(inst: core.Instance, slack: str = "unary",
     else:
         Q = coo_matrix((n_total, n_total)).tocsr()
     return dict(h=h, Q=Q, const=const, n_orig=n_orig, n_total=n_total,
-                n_slack=n_slack, n_cons=len(slack_rows), slack=slack,
+                n_slack=n_slack, n_skip=n_skip, n_cons=len(slack_rows), slack=slack,
                 nnz=int(Q.nnz))
 
 

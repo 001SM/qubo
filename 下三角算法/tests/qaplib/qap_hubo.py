@@ -56,7 +56,8 @@ if os.path.exists(_OPT_F):
 def parse_dat(path):
     """QAPLIB .dat：n，随后 n² 个 A，再 n² 个 B（空白分隔；
     个别实例（ste36a 等）用逗号分隔，统一替换掉）"""
-    toks = open(path).read().replace(",", " ").split()
+    with open(path) as f:
+        toks = f.read().replace(",", " ").split()
     n = int(toks[0])
     vals = np.array([int(t) for t in toks[1:]], dtype=np.float64)
     A = vals[:n * n].reshape(n, n)
@@ -66,7 +67,8 @@ def parse_dat(path):
 
 def parse_sln(path):
     """QAPLIB .sln：n，目标值，随后 n 个 1-based 排列（可跨行；容忍逗号分隔）"""
-    toks = open(path).read().replace(",", " ").split()
+    with open(path) as f:
+        toks = f.read().replace(",", " ").split()
     n = int(toks[0])
     obj = float(toks[1])
     perm = np.array([int(t) - 1 for t in toks[2:2 + n]], dtype=np.int64)

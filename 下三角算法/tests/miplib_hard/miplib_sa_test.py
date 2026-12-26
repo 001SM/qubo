@@ -154,7 +154,12 @@ def parse_mps(path):
             elif section == "BOUNDS":
                 btype = parts[0].upper()
                 cname = parts[2] if len(parts) > 2 else parts[1]
-                val = float(parts[3]) if len(parts) > 3 and parts[3].lstrip("-").replace(".", "").isdigit() else None
+                val = None
+                if len(parts) > 3:
+                    try:
+                        val = float(parts[3])
+                    except ValueError:
+                        val = None
                 b = bounds.setdefault(cname, {})
                 if btype == "BV":
                     b["bin"] = True
@@ -441,7 +446,7 @@ class Instance:
                 k = min(len(w), x.size - first)
                 v = lo + float(np.dot(x[first:first + k], w[:k])) if k > 0 else lo
             else:
-                idx = int(self.remap[j])
+                idx = int(self.col_map[j])
                 v = float(x[idx]) if idx < x.size else 0.0
             if v:
                 vals[nm] = v
@@ -579,8 +584,9 @@ def cbc_sol_to_x(inst, sol):
         if j in inst.expand_info:
             lo, first, w = inst.expand_info[j]
             rest = int(round(val - lo))
-            for k, wk in enumerate(w):
-                wk = int(wk)
+            # 位权 w=[1,2,...,2^(nb-2),余量]，须从大到小贪心（升序对余量权重会解错）
+            for k in range(len(w) - 1, -1, -1):
+                wk = int(w[k])
                 if rest >= wk:
                     x[first + k] = 1
                     rest -= wk
@@ -1055,6 +1061,9 @@ def sa_solve(inst, budget_s, seed=12345, prog=None, x_init=None, x_warm=None,
             stall = 0
         else:
             stall += 1
+        # λ 回落：恢复可行后持续停滞说明 λ 过高冻结搜索，逐步降回基线（1.0）
+        if tv <= inst.tol and stall >= 3:
+            lam_scale = max(1.0, lam_scale * LAMBDA_SHRINK)
         # ① 不可行：先回到已有最优解，再做**有界**修复（修复不得吃光预算）
         if tv > inst.tol and time.time() < t_sa_end:
             if best_f_x[0] is not None and tv > best_repair_v:

@@ -245,6 +245,8 @@ def build_hybrid_hubo(inst, mode="strict", slack="binary", lam_scale=1.0,
                 if abs(v) > 1e-12:
                     i2, j2 = ids[ii], ids[jj]
                     bump((int(min(i2, j2)), int(max(i2, j2))), v)
+        if len(terms) > expand_cap:
+            raise RuntimeError("兜底行二次装配超过 expand_cap=%d" % expand_cap)
 
     terms = {k: v for k, v in terms.items() if abs(v) > 1e-12}
     degs = [len(k) for k in terms]

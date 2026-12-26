@@ -170,7 +170,7 @@ def main():
         xv = xval.get(c, 0.0)
         b = bounds.get(c, {})
         lo = b.get("lo", 0.0)
-        hi = b.get("up", 1.0)
+        hi = b.get("up", float("inf"))
         if "fx" in b:
             lo = hi = b["fx"]
         if xv < lo - a.tol or xv > hi + a.tol:

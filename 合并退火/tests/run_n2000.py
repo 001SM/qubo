@@ -97,5 +97,5 @@ log(f"  能量差:  {gap:+.4f}  ({gap_pct:.1f}%)")
 log(f"  胜者:    {winner}")
 log(f"  时间比:  V6/经典 = {v6_t/cls_t:.2f}x")
 
-LOG.close()
 log("\n结果已保存到 D:\\玻色\\合并退火\\tests\\n2000_log.txt")
+LOG.close()

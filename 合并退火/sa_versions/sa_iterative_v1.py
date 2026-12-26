@@ -412,7 +412,7 @@ def sa_iterative_v1(
         if median_conf >= consensus_threshold:
             effective_threshold = consensus_threshold
         else:
-            effective_threshold = max(consensus_threshold, median_conf + confidence_offset)
+            effective_threshold = min(1.0, max(consensus_threshold, median_conf + confidence_offset))
 
         # 5. 筛选可固定变量
         newly_fixed = [

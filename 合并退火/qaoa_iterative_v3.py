@@ -755,7 +755,7 @@ def iterative_elimination(
             effective_threshold = consensus_threshold
         else:
             # 全局置信度低（对称瓶颈），提高门槛
-            effective_threshold = max(consensus_threshold, median_conf + confidence_offset)
+            effective_threshold = min(1.0, max(consensus_threshold, median_conf + confidence_offset))
 
         # 筛选出达到自适应阈值的变量
         newly_fixed = []
@@ -805,8 +805,6 @@ def iterative_elimination(
                 avg = np.mean(vote_map[vid])
                 val = 1 if avg >= 0.5 else 0
                 newly_fixed.append((vid, val))
-                current_graph.nodes[vid].fix(val)
-            break
 
         # ── 步骤5: 固定 + 消元（边权重传播） ────────────────────────
         for vid, val in newly_fixed:
@@ -912,7 +910,7 @@ def iterative_elimination(
 # ═══════════════════════════════════════════════════════════════════════════
 
 def load_ising_data(
-    data_dir: str = r"D:\玻色\合并退火",
+    data_dir: str = r"D:\玻色\合并退火\data",
     constraint_name: str = "A_constraint_old.npz",
     obj_name: str = "A_obj1.npz"
 ) -> Tuple[np.ndarray, csr_matrix]:
@@ -987,10 +985,11 @@ def extract_subproblem(
     quad_constraint = (quad_constraint + quad_constraint.T) * 0.5
 
     # 组合：QUBO = 目标（线性） + penalty * 约束（二次）
-    linear_sub = sub_linear
+    # 约束对角项 C_ii·x_i² = C_ii·x_i（x∈{0,1}），归入线性项而非丢弃
+    linear_sub = sub_linear + penalty * np.diag(quad_constraint)
     quad_sub = penalty * quad_constraint
 
-    # 对角线从二次矩阵中移除（已包含在线性项中，或应归入线性项）
+    # 对角线从二次矩阵中移除（已并入线性项）
     np.fill_diagonal(quad_sub, 0.0)
 
     # 统计
@@ -1085,7 +1084,7 @@ def test_random_qubo(n_vars: int = 30, verbose: bool = True):
 
 
 def test_ising_subproblem(
-    data_dir: str = r"D:\玻色\合并退火",
+    data_dir: str = r"D:\玻色\合并退火\data",
     n_vars: int = 60,
     start_idx: int = 0,
     penalty: float = 1.0,
