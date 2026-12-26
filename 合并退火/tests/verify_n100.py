@@ -37,16 +37,9 @@ def qubo_ising_constant(h, J):
     const1 = np.sum(Q) / 4.0       # (1/4) 1·J·1，即所有元素之和/4
     const2 = np.sum(h) / 2.0        # (1/2) h·1
     constant = const1 + const2
-    # Ising J: J_iising = Q/4
-    # Ising h: h_iising = (1/2) * (J·1)_i + (1/2) h_i = Q行和/4 + h/2... 
-    # 不对，从上面推导:
-    # (1/2) s·J·1 ... 项中，对 s_i 的系数是 (1/2) sum_j Q_ij = np.sum(Q, axis=1)[i] / 2
-    # 还有 (1/2)h·s项，系数是 h_i/2
-    # 所以 Ising h_i = (1/2) sum_j Q_ij + (1/2) h_i
-    # 这与脚本中的 h_ising = np.sum(J, axis=1)/4.0 + h/2.0 不同！
-    # 脚本中: h_ising = sum(Q, axis=1)/4 + h/2 = sum(Q, axis=1)/(2*2) + h/2? 不，/4 + /2
-    # 我的推导: h_ising = sum(Q, axis=1)/2 + h/2
-    # 差异就在这里！脚本中除以4而非除以2！
+    # 与 solve_bnb 的能量约定 (0.5*s^T*J*s + h*s) 对齐:
+    #   (1/4) s·J·s = 0.5 * s·(J/2)·s  → J_ising = J/2
+    #   (1/2) s·(J·1) + (1/2) h·s      → h_ising = rowsum(J)/2 + h/2
     return constant
 
 h, J = generate_problem(100, density=0.15, seed=42)
@@ -94,12 +87,13 @@ bits_sa_signed = 2 * bits_sa - 1  # 假设 bits_sa 实际是 {0,1} 但被内部�
 print(f"\nSA bits 唯一值: {np.unique(bits_sa)}")
 
 # === 5. 验证 Ising 转换常数 ===
-J_ising = J / 4.0
-h_ising = np.sum(J, axis=1) / 4.0 + h / 2.0
+# 与 solve_bnb (0.5*s^T J s + h*s) 一致的换算：J_I = J/2，h_I = rowsum(J)/2 + h/2
+J_ising = J / 2.0
+h_ising = np.sum(J, axis=1) / 2.0 + h / 2.0
 
 # 用转换公式验证
 s = best_s  # {-1,+1}
-e_ising_from_s = float(s @ J_ising @ s + h_ising @ s)
+e_ising_from_s = float(0.5 * s @ J_ising @ s + h_ising @ s)
 print(f"\n=== Ising 验证 ===")
 print(f"从 s 反算 Ising 能量: {e_ising_from_s:.4f}")
 print(f"BNB 日志 Ising 能量: -196.7995")

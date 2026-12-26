@@ -90,10 +90,10 @@ try:
     rounds_info = []
     for rr in res_v1.round_records:
         rounds_info.append({
-            'round': rr['round'],
-            'n_remaining': rr['n_remaining'],
-            'best_energy': float(rr['best_energy']),
-            'fixed_count': rr['fixed_count']
+            'round': getattr(rr, 'round_num', getattr(rr, 'round', 0)),
+            'n_remaining': getattr(rr, 'n_remaining', 0),
+            'best_energy': getattr(rr, 'best_energy', None),
+            'fixed_count': getattr(rr, 'n_fixed_this', getattr(rr, 'fixed_count', 0)),
         })
     results['methods']['sa_v1'] = {
         'energy': float(e_v1), 'time': t_v1, 'rounds': n_rounds, 'rounds_info': rounds_info
@@ -116,10 +116,10 @@ try:
     rounds_info = []
     for rr in res_v4.round_records:
         rounds_info.append({
-            'round': rr['round'],
-            'n_remaining': rr['n_remaining'],
-            'best_energy': float(rr['best_energy']),
-            'fixed_count': rr['fixed_count']
+            'round': getattr(rr, 'round_num', getattr(rr, 'round', 0)),
+            'n_remaining': getattr(rr, 'n_remaining', 0),
+            'best_energy': getattr(rr, 'best_energy', None),
+            'fixed_count': getattr(rr, 'n_fixed_this', getattr(rr, 'fixed_count', 0)),
         })
     results['methods']['sa_v4'] = {
         'energy': float(e_v4), 'time': t_v4, 'rounds': n_rounds, 'rounds_info': rounds_info

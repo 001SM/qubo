@@ -30,7 +30,7 @@ def run_ising_test(n_vars=60, label="", offset=None):
 
     # 加载真实拓扑
     objective_diag, constraint_sparse = load_ising_data(
-        r"D:\玻色\合并退火", "A_constraint_old.npz", "A_obj1.npz"
+        r"D:\玻色\合并退火\data", "A_constraint_old.npz", "A_obj1.npz"
     )
 
     # 提取子问题：取前 n_vars 变量，offset 控制起始位置

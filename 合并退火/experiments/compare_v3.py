@@ -104,8 +104,9 @@ print("\n[2/4] SA-v1 (iterative, q=100)...")
 t0 = time.time()
 s_v1, e_v1_raw, res_v1 = solve_with_sa_v1(h, J, verbose=False)
 t_v1 = time.time() - t0
-e_v1 = ising_energy(s_v1, J, h)
-acc_v1 = float(np.mean(s_v1 == s_exact))
+s_v1_spin = 2 * np.asarray(s_v1, dtype=np.int8) - 1
+e_v1 = ising_energy(s_v1_spin, J, h)
+acc_v1 = float(np.mean(s_v1_spin == s_exact))
 gap_v1 = (e_v1 - e_exact) / max(abs(e_exact), 1.0) * 100
 print("  SA-v1:  energy=%.6f (raw=%.6f), gap=%+.2f%%, acc=%.2f%%, time=%.2fs" % (e_v1, e_v1_raw, gap_v1, acc_v1*100, t_v1))
 
@@ -124,8 +125,9 @@ print("\n[4/4] SA-v4 (iterative enhanced)...")
 t0 = time.time()
 s_v4, e_v4_raw, res_v4 = solve_with_sa_v4(h, J, verbose=False)
 t_v4 = time.time() - t0
-e_v4 = ising_energy(s_v4, J, h)
-acc_v4 = float(np.mean(s_v4 == s_exact))
+s_v4_spin = 2 * np.asarray(s_v4, dtype=np.int8) - 1
+e_v4 = ising_energy(s_v4_spin, J, h)
+acc_v4 = float(np.mean(s_v4_spin == s_exact))
 gap_v4 = (e_v4 - e_exact) / max(abs(e_exact), 1.0) * 100
 print("  SA-v4:  energy=%.6f (raw=%.6f), gap=%+.2f%%, acc=%.2f%%, time=%.2fs" % (e_v4, e_v4_raw, gap_v4, acc_v4*100, t_v4))
 

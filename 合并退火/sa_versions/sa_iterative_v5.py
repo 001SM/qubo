@@ -331,6 +331,17 @@ def sa_iterative_v5(
             id_mapping = new_mapping
             graph = new_graph
 
+    # ── max_iter 耗尽仍有未固定变量：按当前图对角线做贪心固定，避免静默置 0 ──
+    while graph.unfixed_count > 0:
+        unf = graph.get_unfixed_ids()
+        vid = min(unf, key=lambda v: graph.nodes[v].diagonal)
+        node = graph.nodes[vid]
+        val = 1 if node.diagonal < 0 else 0
+        node.fix(val)
+        constant_term += graph.eliminate_fixed(node)
+        all_fixed[id_mapping.get(vid, vid)] = val
+        total_fixed += 1
+
     total_time = time.time() - t_start_total
 
     if verbose:

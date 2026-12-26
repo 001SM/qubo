@@ -149,7 +149,8 @@ def simulated_annealing(
             diff = new_bits[flip_idx] - current_bits[flip_idx]
             for j in range(n):
                 if j != flip_idx:
-                    delta += diff * quadratic[flip_idx, j] * current_bits[j]
+                    # x^T Q x 中每对边 (k,j) 与 (j,k) 各计一次，Δ 需乘 2
+                    delta += 2 * diff * quadratic[flip_idx, j] * current_bits[j]
 
             # Metropolis 准则
             if delta < 0 or rng.random() < np.exp(-delta / max(T, 1e-12)):

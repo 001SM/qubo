@@ -746,9 +746,13 @@ def walksat(inst, x, lhs, v, deadline, rng, noise=0.3, max_cand=24):
     best_v = float(v.sum())
     best_x = x.copy()
     since_imp = 0
+    since_restart = 0
     while bad.n > 0 and time.time() < deadline:
         r = int(bad.idx[rng.integers(bad.n)])
         cand = inst.ci_r[cs[r]:ce[r]]
+        if cand.size == 0:
+            # 该行支撑全被固定折叠成常量但仍违约 → 翻转空间内无解
+            return False, flips, best_v, best_x
         if cand.size > max_cand:
             cand = rng.choice(cand, max_cand, replace=False)
         best_d, best_k = 1e18, -1
@@ -773,17 +777,19 @@ def walksat(inst, x, lhs, v, deadline, rng, noise=0.3, max_cand=24):
         v[rws] = nv
         flips += 1
         since_imp += 1
+        since_restart += 1
         tv = float(v.sum())
         if tv < best_v - 1e-12:
             best_v = tv
             best_x = x.copy()
             since_imp = 0
+            since_restart = 0
             noise = max(0.15, noise - 0.05)
         elif since_imp > 4000:
             noise = min(0.7, noise + 0.1)
             since_imp = 0
-        if since_imp and since_imp % 20_000 == 0 and bad.n > 0:
-            # 全局停滞：从 best_x 扰动少量变量重启（扰动过大破坏结构）
+        if since_restart >= 20_000 and bad.n > 0:
+            # 全局停滞 2 万步：从 best_x 扰动少量变量重启（扰动过大破坏结构）
             x[:] = best_x
             pert = rng.choice(inst.n, size=max(1, inst.n // 25), replace=False)
             x[pert] ^= 1
@@ -792,7 +798,8 @@ def walksat(inst, x, lhs, v, deadline, rng, noise=0.3, max_cand=24):
             bad = BadRows(inst.m)
             for rr in np.nonzero(v > inst.tol)[0]:
                 bad.update(int(rr), True)
-    return bad.n == 0, flips, best_v, best_x
+            since_restart = 0
+    return float(v.sum()) <= inst.tol, flips, best_v, best_x
 
 
 def sa_cycle(inst, x, lhs, v, obj, lamv, T0, Tmin, iters, deadline, rng,

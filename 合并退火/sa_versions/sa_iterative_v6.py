@@ -497,6 +497,29 @@ def sa_iterative_v6(
             }
             graph = new_graph
 
+    # ── 常数项/能量历史统一为原始空间口径 ──
+    # 搜索用增强矩阵建图，但报告口径必须与 final_energy（原矩阵）一致：
+    # 按固定顺序在原始矩阵图上重放消元，得到原空间的 constant_term 与每轮历史。
+    _g_orig = QuboGraph.from_matrix(linear_orig, quadratic_orig)
+    _fixed_order = list(all_fixed.items())
+    _idx = 0
+    _orig_const = 0.0
+    _orig_hist = []
+    for _rec in round_records:
+        for _ in range(_rec.n_fixed_this):
+            if _idx >= len(_fixed_order):
+                break
+            _ovid, _oval = _fixed_order[_idx]
+            _idx += 1
+            _onode = _g_orig.nodes.get(_ovid)
+            if _onode is None:
+                continue
+            _onode.fix(_oval)
+            _orig_const += _g_orig.eliminate_fixed(_onode)
+        _orig_hist.append(_orig_const)
+    constant_term = _orig_const
+    energy_history = _orig_hist
+
     total_time = time.time() - t_start_total
 
     if verbose:

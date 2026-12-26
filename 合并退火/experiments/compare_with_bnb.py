@@ -85,7 +85,7 @@ for cfg in configs:
     s_bnb, e_bnb, nodes, t_bnb = solve_bnb_iterative(
         J, h, time_limit=bnb_time, verbose=True
     )
-    bnb_exact = (nodes > 0)  # 简单判断：如果探索了节点，认为是精确解
+    bnb_exact = (nodes > 0) and (t_bnb < bnb_time - 1e-6)  # 探索了节点且未触超时才算精确解
     print(f"  分支定界: energy={e_bnb:.4f}, 时间={t_bnb:.2f}s, 节点数={nodes}")
 
     # 以分支定界结果为参考（精确解）
@@ -109,7 +109,7 @@ for cfg in configs:
     s_v1, e_v1, res_v1 = solve_with_sa_v1(h, J, verbose=False)
     t_v1 = time.time() - t0
     rounds_v1 = len(res_v1.round_records)
-    acc_v1 = variable_accuracy(s_v1, s_ref)
+    acc_v1 = variable_accuracy(2 * np.asarray(s_v1, dtype=np.int8) - 1, s_ref)
     gap_v1 = (e_v1 - e_ref) / max(abs(e_ref), 1.0) * 100
     print(f"  SA-v1:   energy={e_v1:.4f}, gap={gap_v1:+.2f}%, 变量准确率={acc_v1:.2%}, 时间={t_v1:.2f}s, 轮数={rounds_v1}")
 
@@ -120,7 +120,7 @@ for cfg in configs:
     s_v4, e_v4, res_v4 = solve_with_sa_v4(h, J, verbose=False)
     t_v4 = time.time() - t0
     rounds_v4 = len(res_v4.round_records)
-    acc_v4 = variable_accuracy(s_v4, s_ref)
+    acc_v4 = variable_accuracy(2 * np.asarray(s_v4, dtype=np.int8) - 1, s_ref)
     gap_v4 = (e_v4 - e_ref) / max(abs(e_ref), 1.0) * 100
     print(f"  SA-v4:   energy={e_v4:.4f}, gap={gap_v4:+.2f}%, 变量准确率={acc_v4:.2%}, 时间={t_v4:.2f}s, 轮数={rounds_v4}")
 

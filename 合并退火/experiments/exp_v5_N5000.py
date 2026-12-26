@@ -101,10 +101,10 @@ def run_experiment():
         rounds_info = []
         for rr in res_v1.round_records:
             rounds_info.append({
-                'round': rr['round'],
-                'n_remaining': rr['n_remaining'],
-                'best_energy': float(rr['best_energy']),
-                'fixed_count': rr['fixed_count']
+                'round': getattr(rr, 'round_num', getattr(rr, 'round', 0)),
+                'n_remaining': getattr(rr, 'n_remaining', 0),
+                'best_energy': getattr(rr, 'best_energy', None),
+                'fixed_count': getattr(rr, 'n_fixed_this', getattr(rr, 'fixed_count', 0)),
             })
         
         results['methods']['sa_v1'] = {

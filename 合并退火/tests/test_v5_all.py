@@ -40,7 +40,7 @@ def build_problem(n_vars: int, offset: int = 0):
     random.seed(42)
 
     objective_diag, constraint_sparse = load_ising_data(
-        r"D:\玻色\合并退火", "A_constraint_old.npz", "A_obj1.npz"
+        r"D:\玻色\合并退火\data", "A_constraint_old.npz", "A_obj1.npz"
     )
 
     sub_linear, sub_constraint_quad = extract_subproblem(

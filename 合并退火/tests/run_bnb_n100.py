@@ -50,9 +50,10 @@ if __name__ == '__main__':
     h, J = generate_problem(100, density=0.15, seed=42)
     print(f"问题生成完成: N=100, density=0.15, seed=42")
 
-    # 转换 QUBO → Ising（solve_bnb 用 s in {-1,+1}）
-    J_ising = J / 4.0
-    h_ising = np.sum(J, axis=1) / 4.0 + h / 2.0
+    # 转换 QUBO → Ising（solve_bnb 用 s in {-1,+1}，能量 0.5*s^T J s + h*s）
+    # 对应 QUBO 的 x^T J x + h x：J_I = J/2，h_I = rowsum(J)/2 + h/2
+    J_ising = J / 2.0
+    h_ising = np.sum(J, axis=1) / 2.0 + h / 2.0
 
     from branch_and_bound import solve_bnb
 

@@ -69,25 +69,22 @@ def solve_bnb_exact(J, h, time_limit=18000):
     
     # 下界估计（宽松）
     def lower_bound(fixed_mask, fixed_vals):
-        # 未固定变量的贡献下界
+        # 有效下界：固定部分精确 + 每个未固定变量 -|局部场| + 未固定-未固定耦合 -|J_ij|
+        # （修复：旧版把未固定变量按 +1 计入完整能量当基值，系统性高估，不合法）
         unfixed = ~fixed_mask
-        n_unfixed = np.sum(unfixed)
-        if n_unfixed == 0:
+        fixed = fixed_mask
+        if not unfixed.any():
             return energy(J, h, fixed_vals)
-        # 简单下界：假设未固定变量取使能量最小的值
-        lb = energy(J, h, fixed_vals)
-        for i in np.where(unfixed)[0]:
-            # 计算变量i的局部场
-            field = h[i]
-            for j in range(n):
-                if j != i:
-                    if fixed_mask[j]:
-                        field += J[i, j] * fixed_vals[j]
-                    else:
-                        # 未固定：取J[i,j]*s_j的最小可能值
-                        field += -abs(J[i, j])
-            # 变量i取-1或1，取使能量更小的
-            lb += min(-field, field)  # 如果field>0，取s_i=-1；否则取s_i=1
+        lb = 0.0
+        if fixed.any():
+            sF = fixed_vals[fixed].astype(np.float64)
+            lb += float(h[fixed] @ sF)
+            lb += float(0.5 * sF @ J[np.ix_(fixed, fixed)] @ sF)
+            field = h[unfixed].astype(np.float64) + J[np.ix_(unfixed, fixed)] @ sF
+        else:
+            field = h[unfixed].astype(np.float64)
+        lb += -float(np.abs(field).sum())
+        lb += -0.5 * float(np.abs(J[np.ix_(unfixed, unfixed)]).sum())
         return lb
     
     fixed_mask = np.zeros(n, dtype=bool)

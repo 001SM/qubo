@@ -303,7 +303,7 @@ def solve_tabu(m: HuboModel, budget_s, seed, tenure_frac=0.12):
         stag = 0
         while time.time() - t0 < budget_s:
             d = m.delta_all(x)
-            allowed = (np.arange(m.n) > tabu_until) | \
+            allowed = (clock > tabu_until) | \
                       (E + d < best_E - 1e-12)          # aspiration
             if not allowed.any():
                 allowed = np.ones(m.n, dtype=bool)

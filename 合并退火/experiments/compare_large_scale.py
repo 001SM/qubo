@@ -152,7 +152,7 @@ for cfg in configs:
         s_bnb, e_bnb, nodes, t_bnb = solve_bnb_iterative(
             J, h, time_limit=bnb_time, verbose=True
         )
-        has_exact = (nodes > 0)
+        has_exact = (nodes > 0) and (t_bnb < bnb_time - 1e-6)
         if has_exact:
             print("  [OK] 精确解: energy=%.4f, 节点数=%d, 时间=%s" % (e_bnb, nodes, fmt_time(t_bnb)))
         else:

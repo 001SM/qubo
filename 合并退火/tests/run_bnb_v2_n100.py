@@ -48,24 +48,19 @@ if __name__ == '__main__':
     h, J = generate_problem(100, density=0.15, seed=42)
     print(f"问题生成: N=100, density=0.15, seed=42")
 
-    # QUBO -> Ising
-    J_ising = J / 4.0
-    h_ising = np.sum(J, axis=1) / 4.0 + h / 2.0
+    # QUBO -> Ising（bnb_v2 能量约定 0.5*s^T J s + h*s → J/2、rowsum/2 + h/2）
+    J_ising = J / 2.0
+    h_ising = np.sum(J, axis=1) / 2.0 + h / 2.0
 
     # 先跑 SA 获取初始上界
     print("\n--- 运行 SA 获取初始上界 ---")
     sys.path.insert(0, r'D:\玻色\合并退火\sa_versions')
     try:
         from sa_iterative_v4 import solve_with_sa_v4
-        sa_result = solve_with_sa_v4(J, h, n_reads=1000, verbose=True)
-        sa_bits = sa_result.get('bits', sa_result.get('best_x'))
-        if sa_bits is not None:
-            sa_bits = np.array(sa_bits)
-            sa_s = 2 * sa_bits - 1  # QUBO bits -> Ising spins
-            print(f"SA 完成, QUBO energy = {qubo_energy(sa_bits, h, J):.4f}")
-        else:
-            sa_s = None
-            print("SA 未返回有效解, 使用贪心初始上界")
+        sa_bits, sa_e, _res = solve_with_sa_v4(h, J, verbose=True)
+        sa_bits = np.asarray(sa_bits, dtype=np.int8)
+        sa_s = 2 * sa_bits - 1  # QUBO bits -> Ising spins
+        print(f"SA 完成, QUBO energy = {qubo_energy(sa_bits, h, J):.4f}")
     except Exception as e:
         print(f"SA 运行失败: {e}, 使用贪心初始上界")
         sa_s = None

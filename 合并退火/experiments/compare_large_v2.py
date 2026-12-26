@@ -225,7 +225,7 @@ for cfg in configs:
     rounds_v1 = 0
     if res_v1 is not None and hasattr(res_v1, 'round_records'):
         rounds_v1 = len(res_v1.round_records)
-    e_v1 = ising_energy(s_v1, J, h)
+    e_v1 = ising_energy(2 * np.asarray(s_v1, dtype=np.int8) - 1, J, h)
     print("  SA-v1: energy=%.4f, time=%s, rounds=%d" % (e_v1, fmt_time(t_v1), rounds_v1))
     result['sa_v1'] = {'energy': e_v1, 'time': t_v1, 'rounds': rounds_v1}
 
@@ -248,7 +248,7 @@ for cfg in configs:
     rounds_v4 = 0
     if res_v4 is not None and hasattr(res_v4, 'round_records'):
         rounds_v4 = len(res_v4.round_records)
-    e_v4 = ising_energy(s_v4, J, h)
+    e_v4 = ising_energy(2 * np.asarray(s_v4, dtype=np.int8) - 1, J, h)
     print("  SA-v4: energy=%.4f, time=%s, rounds=%d" % (e_v4, fmt_time(t_v4), rounds_v4))
     result['sa_v4'] = {'energy': e_v4, 'time': t_v4, 'rounds': rounds_v4}
 
@@ -284,8 +284,8 @@ for cfg in configs:
     # Accuracy
     if has_exact and s_exact is not None:
         acc_pure = variable_accuracy(s_pure, s_exact)
-        acc_v1   = variable_accuracy(s_v1, s_exact)
-        acc_v4   = variable_accuracy(s_v4, s_exact)
+        acc_v1   = variable_accuracy(2 * np.asarray(s_v1, dtype=np.int8) - 1, s_exact)
+        acc_v4   = variable_accuracy(2 * np.asarray(s_v4, dtype=np.int8) - 1, s_exact)
         gap_pure = (e_pure - e_exact) / max(abs(e_exact), 1.0) * 100
         gap_v1   = (e_v1 - e_exact) / max(abs(e_exact), 1.0) * 100
         gap_v4   = (e_v4 - e_exact) / max(abs(e_exact), 1.0) * 100

@@ -129,9 +129,10 @@ def main():
             continue
         lamv = inst.lam_row
         ref = solu.get(name)
-        base_obj = float(inst.c @ x0) + inst.obj_const
+        base_obj = float(inst.c @ x0)
         if not inst.minimize:
             base_obj = -base_obj
+        base_obj = base_obj + inst.obj_const
         print("[%s] 初值 %.8g  纸面 %s  预算 %ds"
               % (name, base_obj, (ref[1] if ref else "-"), a.budget))
 

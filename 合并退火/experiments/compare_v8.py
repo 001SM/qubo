@@ -54,7 +54,7 @@ print('\n[1/4] Pure-SA（增量能量更新，N*100步）...')
 sa_steps = N * 100  # 10万步
 t0 = time.time()
 s_sa = np.random.choice([-1, 1], size=N).astype(np.int8)
-e_sa = energy(quadratic, None, s_sa)
+e_sa = ising_energy(quadratic, linear, s_sa)
 best_s = s_sa.copy()
 best_e = e_sa
 local_fields = linear + quadratic.dot(s_sa.astype(float))

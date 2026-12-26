@@ -42,13 +42,13 @@ sa_bits = np.array([1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0, 
                      1, 1, 1, 0])
 sa_qubo = qubo_energy(sa_bits, h, J)
 
-# 转到Ising空间比较
-J_ising = J / 4.0
-h_ising = np.sum(J, axis=1) / 4.0 + h / 2.0
+# 转到Ising空间比较（与 solve_bnb 0.5*s^T J s + h*s 一致）
+J_ising = J / 2.0
+h_ising = np.sum(J, axis=1) / 2.0 + h / 2.0
 
 def ising_energy(s):
     s2 = s.astype(np.float64)
-    return float(s2 @ J_ising @ s2 + h_ising @ s2)
+    return float(0.5 * s2 @ J_ising @ s2 + h_ising @ s2)
 
 sa_s = 2 * sa_bits - 1  # {0,1} -> {-1,+1}
 sa_ising = ising_energy(sa_s)
